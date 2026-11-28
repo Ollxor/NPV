@@ -1,6 +1,26 @@
 {
   "items": [
     {
+      "title": "Hormones, plasticity and rapid antidepressant response in women: a neuroendocrine framework for ketamine and esketamine.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43103547/",
+      "source": "PubMed",
+      "date": "2026-11-27",
+      "authors": [
+        "Rescalli Maria Beatrice",
+        "Fagiolini Andrea",
+        "Pinzi Mario"
+      ],
+      "doi": "10.1016/j.yfrne.2026.101298",
+      "summary_en": "Narrative review examining how reproductive hormones may influence ketamine and esketamine response in women. Animal studies suggest context-dependent hormone sensitivity, but human evidence from baseline endocrine tests and reproductive-stage subgroups remains inconclusive. The authors propose a Reproductive Endocrine Response Framework to guide future research, emphasizing that current evidence does not support hormone-guided prescribing protocols.",
+      "notable": false,
+      "notable_reason": null,
+      "study_type": "review",
+      "substances": [
+        "ketamine"
+      ],
+      "added_at": "2026-11-28T15:43:57.257409+00:00"
+    },
+    {
       "title": "Efficacy, location and kinetics at the 5-HT₂A receptor: A narrative review and testable framework for psychoplastogen design.",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43098249/",
       "source": "PubMed",

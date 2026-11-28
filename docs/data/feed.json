@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-27T16:54:07.485929+00:00",
+  "generated_at": "2026-11-28T15:44:11.277468+00:00",
   "items": [
     {
       "title": "Determination of Tryptamines in Biological Specimens.",
@@ -32,6 +32,37 @@
         "other"
       ],
       "added_at": "2026-11-02T16:23:16.533919+00:00"
+    },
+    {
+      "title": "Hormones, plasticity and rapid antidepressant response in women: a neuroendocrine framework for ketamine and esketamine.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43103547/",
+      "source": "PubMed",
+      "date": "2026-11-27",
+      "authors": [
+        "Rescalli Maria Beatrice",
+        "Fagiolini Andrea",
+        "Pinzi Mario"
+      ],
+      "doi": "10.1016/j.yfrne.2026.101298",
+      "summaries": {
+        "en": "Narrative review examining how reproductive hormones may influence ketamine and esketamine response in women. Animal studies suggest context-dependent hormone sensitivity, but human evidence from baseline endocrine tests and reproductive-stage subgroups remains inconclusive. The authors propose a Reproductive Endocrine Response Framework to guide future research, emphasizing that current evidence does not support hormone-guided prescribing protocols.",
+        "sv": "Narrativ översikt som granskar hur reproduktiva hormoner kan påverka respons på ketamin och esketamin hos kvinnor. Djurstudier tyder på kontextberoende hormonkänslighet, men humana data från basala endokrina tester och reproduktiva stadier är fortfarande oavgjorda. Författarna föreslår ett ramverk för reproduktiv endokrin respons för att vägleda framtida forskning.",
+        "no": "Narrativ oversikt som undersøker hvordan reproduktive hormoner kan påvirke respons på ketamin og esketamin hos kvinner. Dyreforsøk tyder på kontekstavhengig hormonfølsomhet, men menneskelige data fra basale endokrine tester og reproduktive stadier er fortsatt uavgjort. Forfatterne foreslår et rammeverk for reproduktiv endokrin respons for å veilede fremtidig forskning.",
+        "da": "Narrativ oversigt over, hvordan reproduktive hormoner kan påvirke respons på ketamin og esketamin hos kvinder. Dyrestudier tyder på kontekstafhængig hormonfølsomhed, men humane data fra basale endokrine test og reproduktive stadier er stadig uafklaret. Forfatterne foreslår en ramme for reproduktiv endokrin respons til at vejlede fremtidig forskning.",
+        "fi": "Narratiivinen katsaus siitä, kuinka lisääntymishormoonit voivat vaikuttaa ketamiinin ja esketamiinin vasteeseen naisilla. Eläintutkimukset viittaavat kontekstista riippuvaiseen hormoniherkkyteen, mutta ihmisaineistot perusendokriinitestien ja lisääntymisvaiheiden osalta ovat edelleen epäselvät. Kirjoittajat ehdottavat lisääntymisen endokriinitestaus-viitekehystä tulevien tutkimusten ohjaamiseksi.",
+        "is": "Yfirlitskafli um það hvernig æxlunarhormón geta haft áhrif á viðbrögð við ketamíni og esketamíni hjá konum. Dýrarannsóknir benda til samhengisháðrar hormónaviðkvæmni, en sönnunargögn frá manneskjum miðað við grunn endókrín próf og æxlunarskref eru ósköp óljós. Höfundar leggja til rammaforrit fyrir æxlunarhormonviðbrögð til að leiðbeina framtíðarrannsóknum.",
+        "et": "Narratiivne ülevaade selle kohta, kuidas reproduktiivsed hormoonid võivad mõjutada ketamiini ja esketamiini reaktsiooni naistel. Loomkatsed viitavad kontekstist sõltuvale hormoonide tundlikkusele, kuid inimese andmed põhiendokriinsete testide ja reproduktiivse staadiumiga jäävad endiselt selgusetuks. Autorid pakuvad välja reproduktiivse endokriinse reaktsiooni raamistiku tulevaste uuringute juhtimiseks.",
+        "lv": "Narratīvs pārskats par to, kā reproducējošie hormoni var ietekmēt ketamīna un esketamīna reakciju sievietēm. Dzīvnieku pētījumi liecina par kontekstā atkarīgu hormonu jutīgumu, bet cilvēka dati no pamata endokrīnajiem testiem un reproduktīvajiem posmiem paliek neskaidri. Autori piedāvā reproduktīvā endokrīnā atbildes sistēmu nākotnes pētniecības vadīšanai.",
+        "lt": "Naratyvinė apžvalga, nagrinėjanti, kaip reprodukciniai hormonai gali paveikti ketamino ir esketamino atsaką moterims. Gyvūnų tyrimai rodo nuo konteksto priklausomą hormono jautrumą, tačiau žmonių duomenys iš pagrindinių endokrininių testų ir reprodukcinių stadijų lieka neaiškūs. Autoriai siūlo reprodukcinio endokrino atsakymo sistemą būsimiems tyrimams vadovauti."
+      },
+      "notable": false,
+      "notable_reasons": null,
+      "relevance_score": 4,
+      "study_type": "review",
+      "substances": [
+        "ketamine"
+      ],
+      "added_at": "2026-11-28T15:43:57.257409+00:00"
     },
     {
       "title": "Esketamine for treatment-resistant depression: Comparing two maintenance schedules in an exploratory observational real-world study.",
@@ -1925,49 +1956,6 @@
       "study_type": "rct",
       "substances": [
         "psilocybin"
-      ],
-      "added_at": "2026-10-31T12:54:21.169913+00:00"
-    },
-    {
-      "title": "The Fireside Database: Large-scale evidence from 25,419 psychedelic support interactions.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42962007/",
-      "source": "PubMed",
-      "date": "2026-10-30",
-      "authors": [
-        "Schoeller Felix",
-        "Santolini Marc",
-        "Xiadani Dana"
-      ],
-      "doi": "10.1126/sciadv.aeg4737",
-      "summaries": {
-        "en": "The Fireside Database comprises 25,419 peer support interactions from a US helpline (2021-2026), documenting nonclinical psychedelic use. Psilocybin was most commonly reported (59.9%), while cannabis showed highest distress rates (47.2%). Data from 220 trained volunteers and 2,777 satisfaction surveys enable research on psychedelic epidemiology, support effectiveness, and training optimization.",
-        "sv": "Fireside-databasen innehåller 25 419 peer support-samtal från en amerikansk hjälplinje (2021-2026) om psykedelisk användning utanför kliniska miljöer. Psilocybin rapporterades oftast (59,9%), medan cannabis visade högsta stressnivåer (47,2%). Data från 220 tränade volontärer och 2 777 tillfredsställeenkäter möjliggör forskning om psykedelisk epidemiologi och stödeffektivitet.",
-        "no": "Fireside-databasen inneholder 25 419 peer support-samtaler fra en amerikansk hjelpelinje (2021-2026) om psykedelisk bruk utenfor kliniske miljøer. Psilocybin ble rapportert oftest (59,9%), mens cannabis viste høyeste stressnivåer (47,2%). Data fra 220 trente frivillige og 2 777 tilfredshetsspørreskjemaer muliggjør forskning på psykedelisk epidemiologi og støtteeffektivitet.",
-        "da": "Fireside-databasen omfatter 25.419 peer support-samtaler fra en amerikansk hjælpelinje (2021-2026) om psykedelisk brug uden for kliniske miljøer. Psilocybin blev hyppigst rapporteret (59,9%), mens cannabis viste højeste stressniveauer (47,2%). Data fra 220 trænede frivillige og 2.777 tilfredshedsspørgeskemaer muliggør forskning i psykedelisk epidemiologi og støtteeffektivitet.",
-        "fi": "Fireside-tietokanta sisältää 25 419 vertaistukilta-puhelua yhdysvaltalaiselta apulinjalta (2021-2026) kliinisen ympäristön ulkopuolella tapahtuvasta psykedeelisten aineiden käytöstä. Psilosybiinia raportoitiin eniten (59,9%), kun taas kannabis osoitti korkeimmat stressitasot (47,2%). 220 koulutetun vapaaehtoisen ja 2 777 tyytyväisyyskyselyn tiedot mahdollistavat tutkimuksen psykedeelisesta epidemiologiasta ja tuen tehokkuudesta.",
-        "is": "Fireside-gagnagrunnur samanstendur af 25.419 jafningastuðningssamtölum frá bandarískri hjálparlínu (2021-2026) um notkun sáleinkennaefna utan klínísks umhverfis. Psílosýbín var oftast tilkynnt (59,9%), en kannabís sýndi hæstu streituhlutfall (47,2%). Gögn frá 220 þjálfuðum sjálfboðaliðum og 2.777 ánægjukönnunum gera rannsóknir á sáleinkennaefnaepidemíología og skilvirkni stuðnings mögulega.",
-        "et": "Fireside-andmebaas sisaldab 25 419 võrdsete partnerte toetusameti helistamist USA abilinjalt (2021-2026) psühhedeelikumidest kasutamise kohta kliiniliste sätetega väljaspool. Psilo­tsübiini teatati kõige sagedamini (59,9%), samas kui kanep näitas kõrgeimaid stressimäärasid (47,2%). 220 koolitatud vabatahtliku ja 2777 rahulolu uuringu andmed võimaldavad uuringuid psühhedeelikumide epidemioloogia ja toetuse tõhususe kohta.",
-        "lv": "Fireside datu bāze satur 25 419 līdzvērtīga atbalsta sarunu no ASV palīdzības līnijas (2021-2026) par psihodeļu vielas lietošanu ārpus klīniskās vides. Psilocibiīns tika ziņots visbiežāk (59,9%), bet kaņepis uzrādīja augstāko stresa līmeni (47,2%). Dati no 220 apmācītiem brīvprātīgajiem un 2777 apmierinātības aptaujām ļauj veikt pētījumus par psihodeļu epidemioloģiju un atbalsta efektivitāti.",
-        "lt": "Fireside duomenų bazėje yra 25 419 savitarpio paramos pokalbių iš JAV pagalbos linijos (2021-2026) apie psichodelinių medžiagų vartojimą už klininės aplinkos ribų. Psilocibinas buvo nurodomas dažniausiai (59,9%), o kanabis rodė didžiausius streso lygius (47,2%). Duomenys iš 220 apmokytos savanorių ir 2777 pasitenkinimo apklausų leidžia atlikti psichodelinių medžiagų epidemiologijos ir paramos efektyvumo tyrimai."
-      },
-      "notable": true,
-      "notable_reasons": {
-        "en": "Large dataset (n=25,419 interactions) with structured outcome data across multiple dimensions, directly informing evidence-based harm reduction and support frameworks as clinical policy expands.",
-        "sv": "Stor dataset (n=25,419 interactions) med strukturerad utfallsdata över flera dimensioner, direkt informerande evidence-based harm reduction och supportramverk när klinisk policy expanderar.",
-        "no": "Stort datasett (n=25,419 interactions) med strukturerte resultatdata på flere dimensjoner, direkte informering av evidence-based harm reduction og støtterammer når klinisk policy ekspanderer.",
-        "da": "Stort datasæt (n=25,419 interactions) med strukturerede resultatdata på flere dimensioner, der direkte informerer evidence-based harm reduction og supportrammer, når klinisk politik ekspanderer.",
-        "fi": "Suuri tietojoukko (n=25,419 interactions) strukturoidulla tulostiedolla useilla ulottuvuuksilla, joka suoraan tukee evidence-based harm reduction ja support frameworks -kehyksiä kliinisen politiikan laajentuessa.",
-        "is": "Stór gagnasafn (n=25,419 interactions) með skipulagðum niðurstöðugögnum á mörgum víddum, sem beinlínis upplýsir evidence-based harm reduction og stuðningsramma þar sem klínísk stefna stækkar.",
-        "et": "Suur andmekogu (n=25,419 interactions) struktureeritud tulemuste andmetega mitmel dimensioonil, mis otse informeerib evidence-based harm reduction ja toetusraamistikke kliinilise poliitika laienemisel.",
-        "lv": "Liels datu kopums (n=25,419 interactions) ar strukturētiem rezultātu datiem vairākās dimensijās, tieši informatīvi evidence-based harm reduction un atbalsta struktūrām klīniskās politikas paplašināšanās laikā.",
-        "lt": "Didelis duomenų rinkinys (n=25,419 interactions) su struktūrizuotais rezultatų duomenimis keliomis dimensijomis, tiesiogiai informuojantis evidence-based harm reduction ir paramos sistemas plečiant klininę politiką."
-      },
-      "relevance_score": 4,
-      "study_type": "observational",
-      "substances": [
-        "psilocybin",
-        "cannabis",
-        "other"
       ],
       "added_at": "2026-10-31T12:54:21.169913+00:00"
     }

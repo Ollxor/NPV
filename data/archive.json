@@ -1,6 +1,28 @@
 {
   "items": [
     {
+      "title": "Beyond the substance: A systematic review of psychological treatment frameworks in psychedelic-assisted therapy.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43107230/",
+      "source": "PubMed",
+      "date": "2026-10-08",
+      "authors": [
+        "Florineth Gianluca A",
+        "Boeker Anna L",
+        "Müller Felix"
+      ],
+      "doi": "10.1177/20451253261492600",
+      "summary_en": "Systematic review of 44 clinical trials (1,537 participants) examining psychological frameworks in psychedelic-assisted therapy with serotonergic psychedelics (LSD, psilocybin, DMT) for psychiatric conditions. While dosing protocols showed standardization, psychological support varied substantially across trials. Most followed preparation-dosing-integration structure. Clear definition of psychological interventions is needed for mechanism understanding and clinical implementation.",
+      "notable": true,
+      "notable_reason": "Systematic review of 44 clinical trials (1,537 participants) across multiple psychiatric indications, published in peer-reviewed venue, provides evidence synthesis on psychological intervention standardization as regulatory approval approaches.",
+      "study_type": "review",
+      "substances": [
+        "lsd",
+        "psilocybin",
+        "other"
+      ],
+      "added_at": "2026-11-29T15:45:10.313882+00:00"
+    },
+    {
       "title": "Hormones, plasticity and rapid antidepressant response in women: a neuroendocrine framework for ketamine and esketamine.",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43103547/",
       "source": "PubMed",

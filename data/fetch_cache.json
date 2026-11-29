@@ -1,7 +1,20 @@
 {
-  "date": "2026-11-28",
-  "cached_at": "2026-11-28T15:00:33.723067+00:00",
+  "date": "2026-11-29",
+  "cached_at": "2026-11-29T15:01:27.225215+00:00",
   "articles": [
+    {
+      "title": "Beyond the substance: A systematic review of psychological treatment frameworks in psychedelic-assisted therapy.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43107230/",
+      "source": "PubMed",
+      "abstract": "Classic psychedelics show potential for treating psychiatric disorders, yet the psychological framework of psychedelic-assisted therapy (PAT) remains underspecified. As regulatory approval approaches, defining the contribution of psychological interventions to clinical outcomes is critical for both mechanism inference and implementation. To systematically review the structure, content, and duration of psychological interventions in contemporary clinical trials of serotonergic psychedelics for psychiatric symptoms, and to map the state of current approaches to inform future trial designs. A systematic review following PRISMA guidelines. A systematic literature search was performed across PubMed, PsycINFO, and SCOPUS. Inclusion criteria targeted clinical trials administering serotonergic psychedelics (lysergic acid diethylamide (LSD), psilocybin, or dimethyltryptamine (DMT)) for psychiatric symptoms. Two reviewers independently screened studies and extracted data on dosing frameworks and psychological interventions. We identified 44 trials (1,537 participants), covering depressive symptoms (n=20), substance use disorders (n=8), life-threatening illness-related distress (n=8), anxiety disorders (n=2), and other indications (n=6). Nearly all trials followed a three-phase preparation-dosing-integration structure, and dosing regimens showed increasing standardization. Psychological support, however, varied substantially: non-dosing sessions ranged from zero to 17, and frameworks spanned minimal/non-directive support to manualized established approaches (e.g., ACT, CBT). These interventions were frequently tailored by clinical indication, such as utilizing motivational enhancement for substance use disorders and addressing existential themes for life-threatening illnesses. Despite convergence on a shared procedural structure, PAT protocols remain highly heterogeneous in psychological embedding and orientation, reflecting tension between clinical depth and scalability. Because psychedelics are typically administered within a psychological context, this heterogeneity complicates efforts to isolate pharmacological from contextual effects, and existing evidence suggests the therapeutic context may itself moderate safety and efficacy. Advancing the field requires dismantling trials isolating psychological components and applying the same empirical rigor to psychotherapeutic as to pharmacological parameters. Psychedelic assisted therapy combines the use of drugs such as psilocybin or LSD with psychotherapy to help treat mental health conditions. While researchers have made great progress in figuring out the right dose of these medicines much less is known about the psychotherapy part of the treatment. We conducted a review of 44 clinical research studies to see how therapists support patients during these sessions. We found that while almost all studies follow a simple three step structure including preparing the patient, guiding them through the drug session, and then helping them process the experience afterward, the actual psychotherapy looks very different from one study to the next. Some studies provide intense, ongoing support and structured therapy while others offer very little guidance. This difference is important because the psychotherapy part might be just as crucial as the drug itself for patient safety and successful outcomes. Right now there is no gold standard for how this psychotherapy should be done. Our review highlights a significant gap in the current research because we know a lot about the drugs but not enough about the psychotherapy that accompanies them. We recommend that future studies spend as much time researching the best way to provide psychotherapy as they do researching the drug dose. By creating a clearer standard for this support we can ensure that these treatments are safe, effective, and ready to be used as standard medicine in the future.",
+      "date": "2026-10-08",
+      "authors": [
+        "Florineth Gianluca A",
+        "Boeker Anna L",
+        "Müller Felix"
+      ],
+      "doi": "10.1177/20451253261492600"
+    },
     {
       "title": "Impact of hormonal changes on functional neurological disorder: an international online survey.",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43105247/",
@@ -53,6 +66,19 @@
         "Pinzi Mario"
       ],
       "doi": "10.1016/j.yfrne.2026.101298"
+    },
+    {
+      "title": "Online Acceptance and Commitment Therapy With Contingency Management for Women With Methamphetamine Use Disorder: Mixed Methods Feasibility Study.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43102957/",
+      "source": "PubMed",
+      "abstract": "Methamphetamine use disorder (MUD) is an escalating public health concern that disproportionately affects women and gender-diverse individuals and is frequently accompanied by trauma exposure and psychiatric comorbidity. Evidence-based psychosocial treatments remain limited, particularly interventions that are feasible, scalable, and responsive to these intersecting vulnerabilities. This pilot study evaluated the feasibility, acceptability, and preliminary outcomes of an online acceptance and commitment therapy (ACT) group intervention combined with contingency management (CM) for individuals with MUD, with a primary focus on women and gender-diverse participants. A single-arm, open-label feasibility trial was conducted with 61 (n=57, 93% women; n=4, 7% gender-diverse; mean age 39.8, SD 9.4 years) participants. The intervention comprised 15 online ACT group sessions delivered over 8 weeks, preceded by an individual motivational interviewing session, and supported by CM to reinforce session attendance. Primary outcomes were methamphetamine use (grams and days) assessed using the timeline follow-back method. Secondary outcomes included anxiety, depression, and trauma symptoms, psychological flexibility, craving, functional impairment, and quality of life. Changes over time were analyzed using linear mixed-effects models under an intention-to-treat framework. Effect sizes were calculated using standardized mean change relative to baseline. Postintervention, individual semistructured interviews were conducted via videoconferencing with all completers to evaluate satisfaction and perceived active ingredients of the intervention. Transcripts were analyzed using software-supported thematic analysis, and the themes were refined through discussions with the research team. Retention was moderate, with 50 participants attending at least 1 session and 30 completing the intervention (≥10 sessions). Significant reductions in methamphetamine use occurred across all timeline follow-back measures and were maintained at the 1-month follow-up. Significant improvements were observed in anxiety, depression, trauma symptoms, and psychological flexibility. Craving and quality-of-life domains did not show significant changes after correction. Qualitative thematic analysis revealed high acceptability across 4 primary themes. Participants emphasized emotional connection, normalization of experiences, and mutual accountability as key drivers of engagement, active monitoring of use, values-based reflection, and mindfulness tools useful for coping with cravings. They also highlighted platform convenience, a safe women-focused composition, and the role of financial incentives as external motivators supporting clinical adherence. Constructive requests were made for additional trauma-focused content and emotional literacy. This online ACT protocol combined with CM appears feasible and acceptable for women and gender-diverse individuals with MUD and was associated with meaningful reductions in methamphetamine use and improvements in psychological functioning. While these preliminary results are limited by a single-arm design, a relatively short follow-up period, and reliance on self-report measures, they provide a strong foundation for future research. These findings support further evaluation of the integrated ACT+CM protocol in larger randomized controlled trials to assess long-term efficacy and help to close critical digital health treatment gaps for this population.",
+      "date": "2026-11-27",
+      "authors": [
+        "Ramos Anna Carolina",
+        "Sabioni Pamela",
+        "Hauck Tanya S"
+      ],
+      "doi": "10.2196/92798"
     },
     {
       "title": "Esketamine for treatment-resistant depression: Comparing two maintenance schedules in an exploratory observational real-world study.",
@@ -233,32 +259,6 @@
         "Maltman Jessica L"
       ],
       "doi": "10.1038/s41398-026-04390-y"
-    },
-    {
-      "title": "Intravenous ketamine for major depressive episodes in routine practice: a review of non-randomized evidence on effectiveness and safety.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43071461/",
-      "source": "PubMed",
-      "abstract": "Randomized controlled trials (RCTs) have established the acute antidepressant efficacy of intravenous racemic ketamine. However, the evidence remains limited by short-term trial durations, few long-term controlled trials of repeated administration, and the absence of a systematic program for monitoring tolerability and safety. PubMed, Embase and PsycINFO were searched from inception to 30 September 2026 for non-randomized studies of intravenous racemic ketamine in adults with a major depressive episode (MDE). Fifty-six studies were included. After induction, response ranged from 26% to 71% and remission from 14% to 53%, broadly overlapping estimates from RCTs. Durability varied, with benefits waning within weeks in many patients and relapse occurring during maintenance. Attrition was high. Blood pressure elevations were transient, with mean increases varying nearly fivefold across services. Serious adverse events were unreported in 24 studies, and urinary and hepatic outcomes were rarely reported. Intravenous ketamine is often used as maintenance therapy, yet the durability of its benefits remains uncertain, and the risks of cumulative exposure remain unquantified. Systematic collection of safety and tolerability data is needed to assess long-term safety. Head-to-head comparisons with esketamine, psychedelics, and/or accelerated transcranial magnetic stimulation are needed, alongside maintenance trials and studies addressing comorbidities and/or integrating psychotherapy modalities.",
-      "date": "2026-11-26",
-      "authors": [
-        "Wasolua Tychique T",
-        "McIntyre Roger S",
-        "Rhee Taeho Greg"
-      ],
-      "doi": "10.1080/17512433.2026.2768386"
-    },
-    {
-      "title": "The American Society of Clinical Psychopharmacology Task Force Consensus Statement on Combination Psychopharmacology.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43055664/",
-      "source": "PubMed",
-      "abstract": "",
-      "date": "2026-11-09",
-      "authors": [
-        "Goldberg Joseph F",
-        "Malhi Gin S",
-        "Jha Manish K"
-      ],
-      "doi": "10.4088/JCP.26cs16574"
     },
     {
       "title": "Video: Eli Lilly’s Carole Ho on Psychedelics",
@@ -574,7 +574,7 @@
       "url": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2018-004480-31/CZ",
       "source": "EU Clinical Trials Register",
       "abstract": "",
-      "date": "2026-11-28",
+      "date": "2026-11-29",
       "authors": [],
       "doi": ""
     },
@@ -583,7 +583,7 @@
       "url": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2020-005037-32/CZ",
       "source": "EU Clinical Trials Register",
       "abstract": "",
-      "date": "2026-11-28",
+      "date": "2026-11-29",
       "authors": [],
       "doi": ""
     },
@@ -592,7 +592,7 @@
       "url": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2021-002909-10/NL",
       "source": "EU Clinical Trials Register",
       "abstract": "",
-      "date": "2026-11-28",
+      "date": "2026-11-29",
       "authors": [],
       "doi": ""
     },
@@ -601,7 +601,7 @@
       "url": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2015-000550-37/NL",
       "source": "EU Clinical Trials Register",
       "abstract": "",
-      "date": "2026-11-28",
+      "date": "2026-11-29",
       "authors": [],
       "doi": ""
     },
@@ -610,7 +610,7 @@
       "url": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2021-000041-40/NL",
       "source": "EU Clinical Trials Register",
       "abstract": "",
-      "date": "2026-11-28",
+      "date": "2026-11-29",
       "authors": [],
       "doi": ""
     },
@@ -619,7 +619,7 @@
       "url": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2020-000829-55/DK",
       "source": "EU Clinical Trials Register",
       "abstract": "",
-      "date": "2026-11-28",
+      "date": "2026-11-29",
       "authors": [],
       "doi": ""
     },
@@ -628,7 +628,7 @@
       "url": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2020-002790-94/SE",
       "source": "EU Clinical Trials Register",
       "abstract": "",
-      "date": "2026-11-28",
+      "date": "2026-11-29",
       "authors": [],
       "doi": ""
     },
@@ -637,7 +637,7 @@
       "url": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2021-006200-33/FI",
       "source": "EU Clinical Trials Register",
       "abstract": "",
-      "date": "2026-11-28",
+      "date": "2026-11-29",
       "authors": [],
       "doi": ""
     },
@@ -646,7 +646,7 @@
       "url": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2019-004812-73/NL",
       "source": "EU Clinical Trials Register",
       "abstract": "",
-      "date": "2026-11-28",
+      "date": "2026-11-29",
       "authors": [],
       "doi": ""
     },
@@ -655,7 +655,7 @@
       "url": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2022-002369-14/BE",
       "source": "EU Clinical Trials Register",
       "abstract": "",
-      "date": "2026-11-28",
+      "date": "2026-11-29",
       "authors": [],
       "doi": ""
     },

@@ -1,7 +1,46 @@
 {
-  "date": "2026-11-29",
-  "cached_at": "2026-11-29T15:01:27.225215+00:00",
+  "date": "2026-11-30",
+  "cached_at": "2026-11-30T18:19:19.718032+00:00",
   "articles": [
+    {
+      "title": "Triple network connectivity in opioid use disorder and ketamine treatment: an integrative review.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43110524/",
+      "source": "PubMed",
+      "abstract": "Opioid use disorder (OUD) remains a public health crisis, with new treatments urgently needed. Ketamine, an NMDA-receptor antagonist, has shown great promise in treating psychiatric conditions such as major depressive disorder (MDD), and clinical trial data show that ketamine may have potential as a repurposed therapeutic for OUD. We reasoned that if ketamine is successful in treating OUD, it may do so by exerting neuroplastic effects on brain circuits that show dysfunction in OUD. To provide initial evidence for this idea, we performed an integrative review of two sets of resting-state fMRI studies: 1) ketamine's effects on brain functional connectivity (primarily in individuals with MDD), and 2) differences in brain functional connectivity between individuals with OUD and healthy adults. We looked for overlap in which circuits were affected in these two sets of comparisons, constraining our search to three networks whose dysfunction is most commonly implicated in MDD and OUD: the default mode network, central executive network, and salience network. The most consistent finding was that functional connectivity between the salience and default mode networks is downregulated in OUD, and ketamine appears to increase connectivity in this circuitry in individuals with MDD. Interestingly, in OUD this connectivity pattern also increases with abstinence, suggesting it may be a marker of recovery. Our literature synthesis highlights increased functional connectivity between the salience network and default mode network as an intriguing marker of ketamine's mechanism of action which may have relevance for its repurposing to treat OUD.",
+      "date": "2026-11-27",
+      "authors": [
+        "Verhoeven Merel",
+        "Jenkins Kynah Walston",
+        "Manza Peter"
+      ],
+      "doi": "10.1016/j.nicl.2026.104092"
+    },
+    {
+      "title": "Past psychedelic use predicts divergent thinking.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43110499/",
+      "source": "PubMed",
+      "abstract": "Psychedelics have shown potential in treating a range of mental health conditions, yet far less is known about their impact on creativity. This study examined three components of creativity-divergent thinking, cognitive reflection, and insight-in a large sample (N = 5905) from the Great British Intelligence Test. We compared performance between individuals with past psychedelic use and those without such use. Psychedelic users scored significantly higher on divergent thinking than both non-drug users and drug users who had not used psychedelics. However, they did not score higher on measures of cognitive reflection, number of insights, or insight accuracy. These findings suggest that naturalistic psychedelic use may be associated with enhanced divergent thinking, but not enhanced insight-related performance. Future research should aim to establish causality through prospective designs and controlled studies incorporating long-term follow-up, biological data, and personality structure assessment.",
+      "date": "2026-11-30",
+      "authors": [
+        "Pope Gregory J",
+        "Timmermann Christopher",
+        "Trender William"
+      ],
+      "doi": "10.1016/j.concog.2026.104163"
+    },
+    {
+      "title": "Ultrasonic potentiation of ketamine neuromodulation.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43110117/",
+      "source": "PubMed",
+      "abstract": "The psychiatric utility of the anesthetic ketamine is limited by its dissociative and systemic side effects. We have introduced ketamine-loaded acoustically activatable liposomes, 'SonoKet,' that enable focused ultrasound (FUS)-targeted ketamine delivery to millimeter-sized brain regions. We previously observed that SonoKet uncaging induced greater electrophysiological and behavioral functional effects than dose-matched unencapsulated ketamine. We used solid-phase microextraction (SPME) coupled to LC-MS/MS to investigate the effect of ketamine and SonoKet uncaging on key neurotransmitters and neuromodulators. SPME probes sampled ketamine, norketamine, hydroxynorketamine, glutamate, GABA, serotonin (5-HT), and dopamine in the medial prefrontal cortex (mPFC), nucleus accumbens (NAc), and retrosplenial cortex (RsC) of awake rats. Sampling occurred before and after intravenous administration of either SonoKet, free ketamine, or saline, with FUS targeted to either a frontolimbic or caudal brain region. FUS alone did not affect ketamine or neurotransmitter levels. In contrast, FUS increased the neurotransmitter response to free ketamine (0.75 mg/kg), suggesting ultrasonic potentiation of ketamine neuromodulation. SonoKet (0.75 mg/kg) uncaging elicited regionally-selective increases in glutamate, GABA, 5-HT, and dopamine, with synergistic interactions for glutamate and GABA across all regions and for NAc dopamine. These increases were similar to or higher than those induced by 10 mg/kg free ketamine alone or 0.75 mg/kg free ketamine combined with FUS, especially with frontolimbic SonoKet uncaging. FUS potentiates ketamine-induced neurotransmitter release, with spatially specific and synergistically greater effects with ultrasonic ketamine uncaging. This could augment ketamine pharmacotherapy for psychiatry, while limiting the off-target actions that contribute to its dissociative and abuse-related liabilities.",
+      "date": "2026-11-30",
+      "authors": [
+        "Roy Kanchan Sinha",
+        "Martinez Payton",
+        "Ewbank Sedona N"
+      ],
+      "doi": "10.1016/j.brs.2026.103272"
+    },
     {
       "title": "Beyond the substance: A systematic review of psychological treatment frameworks in psychedelic-assisted therapy.",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43107230/",
@@ -223,42 +262,13 @@
       "doi": "10.1136/bmjopen-2026-116605"
     },
     {
-      "title": "Reframing depression through astrocyte-mediated synaptic plasticity: molecular mechanisms and therapeutic perspectives.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43085715/",
-      "source": "PubMed",
-      "abstract": "Major depressive disorder (MDD) is increasingly recognized as a disorder of dysfunctional neural circuits rather than solely a consequence of neurotransmitter imbalance. Although impaired synaptic plasticity has emerged as a central pathological mechanism, most studies have focused primarily on neuronal dysfunction. Astrocytes regulate synapse formation, maturation, remodeling, and elimination through perisynaptic structural support, metabolic coupling, neurotransmitter homeostasis, regulated release of neuroactive molecules, neurotrophic signaling, and neuroimmune interactions. In depression, chronic stress disrupts astrocyte-synapse interactions, including glutamate uptake, Ca",
-      "date": "2026-11-25",
-      "authors": [
-        "Dwivedi Yogesh",
-        "Wang Qingzhong"
-      ],
-      "doi": "10.1016/j.pnpbp.2026.112018"
-    },
-    {
-      "title": "Participatory Drug Market Surveillance: Implications for Nursing Science and Practice.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43085308/",
-      "source": "PubMed",
-      "abstract": "The rapidly evolving illicit drug supply presents significant challenges for clinicians, public health surveillance systems, and policymakers. Many surveillance approaches rely on delayed administrative, mortality, or healthcare data, limiting the ability to identify emerging trends in near real time. Participatory surveillance systems may provide an important complementary source of information about evolving drug markets. This study examined longitudinal and cross-national patterns in unregulated drug markets using StreetRx, a participatory surveillance platform. Data included 438,277 StreetRx submissions collected between 2013 and 2024 across the United States, Canada, Australia, the United Kingdom, Spain, France, Italy, and Germany. Drugs were classified into 13 categories using a structured coding process based on pharmacologic class and reported effects. Analyses examined temporal trends, cross-national variation, and diversity across drug categories. Findings revealed substantial changes in reported drug market activity over time. Stimulant reports increased steadily and surpassed opioid reports in several recent years, while reports of psychedelics and dissociative anesthetics increased following 2019. Opioids and benzodiazepines declined as a proportion of total reports, while diversity across drug categories increased over time. Reports of medications used for opioid use disorder were consistently identified within opioid reports. Cross-national analyses demonstrated variation in reported drug categories across participating countries. Participatory surveillance may provide timely insight into evolving drug market conditions, emerging substances, and changing patterns of demand. For addiction nursing science and practice, these systems may complement existing drug monitoring efforts by informing clinical assessment, patient education, risk reduction strategies, and future research on substance use and treatment access.",
-      "date": "2026-07-10",
-      "authors": [
-        "Speight Chandra",
-        "Smirnova Olga",
-        "Ryan David H"
-      ],
-      "doi": "10.1097/JAN.0000000000000709"
-    },
-    {
-      "title": "A signaling signature distinguishes hallucinogenic from non-hallucinogenic psychedelics.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43078812/",
-      "source": "PubMed",
-      "abstract": "Psychedelic drugs can induce intense changes in perception and thought, and some also promote long-lasting adaptations in brain circuits that are being explored for treatment of mood and anxiety disorders. How these compounds differ at the level of intracellular signaling, and how hallucinogenic drugs diverge from related non-hallucinogenic forms, is poorly understood. A central question is whether hallucinogenic serotonergic compounds are associated with intracellular signaling features that distinguish them from closely related non-hallucinogenic analogues. Here, we show that chemically diverse serotonergic psychedelics trigger a coordinated reorganization of phosphorylation patterns across many proteins in neural cells, and that this global response contains a distinct signature that separates hallucinogenic compounds from non-hallucinogenic counterparts of similar structure. We use phosphorylation of the glycolysis-regulating transcription factor FOXK2 as an example of biological follow-up from this signature and show that hallucinogenic compounds, but not their non-hallucinogenic analogues, enhance lactate accumulation. These findings indicate that hallucinogenic and non-hallucinogenic serotonergic compounds engage separable intracellular signalling architectures under defined in vitro conditions. The dataset is provided as a community resource to enable hypothesis generation and targeted mechanistic validation.",
-      "date": "2026-09-01",
-      "authors": [
-        "Martin-Guerrero Sandra M",
-        "Taddei-Tardon Marco",
-        "Maltman Jessica L"
-      ],
-      "doi": "10.1038/s41398-026-04390-y"
+      "title": "Podcast: Usona’s Psilocybin Program Comes Under Fire, Helus Shares First Phase 3 Readout, Is Canada Outpacing the U.S. on Ibogaine?",
+      "url": "https://psychedelicalpha.com/news/podcast-usonas-psilocybin-program-comes-under-fire-helus-shares-first-phase-3-readout-is-canada-outpacing-the-u-s-on-ibogaine/",
+      "source": "Psychedelic Alpha",
+      "abstract": "",
+      "date": "2026-11-30",
+      "authors": [],
+      "doi": ""
     },
     {
       "title": "Video: Eli Lilly’s Carole Ho on Psychedelics",
@@ -335,15 +345,6 @@
     {
       "title": "Video: HHS’s Matt Zorn on Psychedelic Safety and Speed",
       "url": "https://psychedelicalpha.com/news/video-hhss-matt-zorn-on-psychedelic-safety-and-speed/",
-      "source": "Psychedelic Alpha",
-      "abstract": "",
-      "date": "2026-11-26",
-      "authors": [],
-      "doi": ""
-    },
-    {
-      "title": "Video: The State of the Psychedelic Industry in 2026",
-      "url": "https://psychedelicalpha.com/news/video-the-state-of-the-psychedelic-industry-in-2026/",
       "source": "Psychedelic Alpha",
       "abstract": "",
       "date": "2026-11-26",
@@ -441,140 +442,11 @@
       "doi": ""
     },
     {
-      "title": "A let-7a-5p-engineered extracellular vesicle-laden bioactive scaffold promotes immunomodulation and regeneration of segmental tracheal defects.",
-      "url": "https://doi.org/10.1016/j.bioactmat.2026.10.008",
-      "source": "Europe PMC",
-      "abstract": "Segmental tracheal defects resulting from trauma, tumor resection, or congenital malformations pose significant challenges for reconstruction. Persistent post-injury inflammation, inadequate neovascularization, and delayed epithelial restoration contribute to the formation of granulation tissue and subsequent graft failure. In this study, we developed a bioactive tracheal scaffold for sustained local delivery of let-7a-5p-engineered extracellular vesicles (let-7a-5p-EVs) to modulate the regenerative microenvironment during tracheal repair. The scaffold was constructed by integrating a mechanically optimized polycaprolactone (PCL) framework with a 20% Pluronic F127 hydrogel, which served as a local reservoir for EV retention and sustained release. Let-7a-5p-EVs were generated from lentivirally engineered human gingiva-derived mesenchymal stem cells and showed typical EV morphology, representative EV marker expression, and efficient uptake by airway epithelial cells. In vitro, let-7a-5p-EVs enhanced airway epithelial cell migration and shifted lipopolysaccharide (LPS)-induced macrophages from a pro-inflammatory M1-like phenotype toward a reparative M2-like phenotype, accompanied by reduced inflammatory cytokine expression. In a rabbit segmental tracheal defect model, the let-7a-5p-EV-laden scaffold enhanced neovascularization, mitigated local inflammatory responses, promoted mucociliary epithelial reconstruction, and maintained airway patency. The let-7a-5p-EV scaffold improved biomechanical recovery, and increased survival rates. Transcriptomic profiling and molecular validation indicated that these effects were associated with the attenuation of nuclear factor kappa B (NF-κB)-associated inflammatory activation, as evidenced by reduced p65 phosphorylation and nuclear localization. These findings demonstrate that sustained local delivery of engineered EVs from a mechanically competent bioactive scaffold provides an effective immunomodulatory strategy for the regenerative repair of segmental tracheal defects and offers translational potential for functional airway reconstruction.",
-      "date": "2026-10-30",
-      "authors": [
-        "Liu B",
-        "Wei N",
-        "Liang L"
-      ],
-      "doi": "10.1016/j.bioactmat.2026.10.008"
-    },
-    {
-      "title": "Update on Sedation for Upper Gastrointestinal Endoscopy in Japan: Current Evidence on Remimazolam.",
-      "url": "https://doi.org/10.1002/deo2.70402",
-      "source": "Europe PMC",
-      "abstract": "Sedation is an essential component of upper gastrointestinal endoscopy because it reduces patient discomfort and anxiety while improving patient acceptance and procedural quality. In Japan, benzodiazepines such as midazolam and opioid analgesics have long been widely used in routine clinical practice; however, many of these agents historically lacked formal insurance approval for sedation during gastrointestinal endoscopy. Propofol is also a useful sedative because of its rapid onset and recovery, but its use in Japan has been limited because of concerns regarding respiratory and cardiovascular depression and the need for management by anesthesia-trained personnel. Against this background, the approval of remimazolam for sedation during gastrointestinal endoscopy in June 2025 represented a major turning point in Japanese endoscopic sedation practice. Remimazolam is an ultra-short-acting benzodiazepine rapidly metabolized by carboxylesterases and reversible with flumazenil. Japanese phase III trials demonstrated high sedation success rates and rapid recovery during upper gastrointestinal endoscopy, including in elderly patients. Compared with midazolam, remimazolam shortened awakening and ambulation times, whereas compared with propofol, it may cause fewer respiratory and cardiovascular adverse events. This review summarizes the current status of upper gastrointestinal endoscopic sedation in Japan, focusing on the clinical evidence and positioning of the newly approved ultra-short-acting benzodiazepine, remimazolam.",
-      "date": "2026-08-12",
-      "authors": [
-        "Ichijima R",
-        "Toyama M",
-        "Shishido T"
-      ],
-      "doi": "10.1002/deo2.70402"
-    },
-    {
-      "title": "3D printed Bouncy Bioglass enhances articular cartilage regeneration.",
-      "url": "https://doi.org/10.1016/j.bioactmat.2026.09.023",
-      "source": "Europe PMC",
-      "abstract": "Articular cartilage is an avascular tissue with limited intrinsic repair capacity, and untreated defects will deteriorate progressively over time. Lining the ends of bones, it plays a critical role in joint lubrication and shock absorption. Current surgical interventions, such as microfracture, typically result in the formation of mechanically inferior fibrocartilage. There remains a significant unmet clinical need for biomaterials that can support the regeneration of functional articular cartilage. We present a non-cytotoxic sol-gel hybrid scaffold, of composition silica/poly(tetrahydrofuran)/polycaprolactone (SiO<sub>2</sub>/PTHF/PCL-diCOOH), termed 'Bouncy Bioglass' to address that need. Our ovine model revealed that Bouncy Bioglass scaffolds with 250 μm channels stimulated hyaline cartilage regeneration. They outperformed scaffolds with 500 μm channel and microfracture alone, by improved integration and filling of the defect site with articular-like cartilage tissue. This tissue showed a significant increase in collagen type II and other primary components of healthy articular cartilage, compared to the tissue formed from the other two conditions. Our hybrid biomaterial, Bouncy Bioglass, enhances the regeneration of articular cartilage and may offer an 'off-the-shelf' synthetic implant option to treat localised articular defects and prevent their continued degeneration.",
-      "date": "2026-09-22",
-      "authors": [
-        "Heyraud A",
-        "Tallia F",
-        "Al-Jabri T"
-      ],
-      "doi": "10.1016/j.bioactmat.2026.09.023"
-    },
-    {
-      "title": "Pain Management in the Trauma Patient.",
-      "url": "https://doi.org/10.1016/j.emc.2026.07.006",
-      "source": "Europe PMC",
-      "abstract": "Effective pain management in adult trauma patients is essential to improve recovery, reduce complications, and prevent long-term consequences such as chronic pain, depression, and PTSD. Multimodal analgesia combines medications and nonpharmacologic strategies to achieve better pain control while minimizing opioid use and associated risks. Key agents include acetaminophen, nonsteroidal anti-inflammatory agents, ketamine, topical and systemic lidocaine, gabapentinoids, muscle relaxants, and carefully selected opioids when necessary. Pain management should be individualized based on patient factors, including age, comorbidities, traumatic brain injury, and substance use disorders. Early assessment, regular reassessment, and coordinated multidisciplinary care optimize outcomes across trauma settings.",
-      "date": "2026-08-25",
-      "authors": [
-        "Coughlin RF",
-        "Couturier K."
-      ],
-      "doi": "10.1016/j.emc.2026.07.006"
-    },
-    {
-      "title": "MDMA-assisted therapy for social anxiety disorder: A randomized, open-label, wait-list controlled trial.",
-      "url": "https://doi.org/10.1016/j.jad.2026.122710",
-      "source": "Europe PMC",
-      "abstract": "<h4>Background</h4>±3, 4-methylenedioxymethamphetamine (MDMA) has positive effects on socio-emotional processing and MDMA-Assisted Therapy (MDMA-AT) showed promise for treating Social Anxiety Disorder (SAD) in a previous placebo-controlled trial.<h4>Aims</h4>Develop a preliminary estimate of clinical response and safety for MDMA-AT versus waitlist in adults with SAD. Secondary aims included refinement of a standardized psychotherapy manual and assessment of candidate therapeutic processes.<h4>Method</h4>This randomized, open-label, wait-list controlled clinical trial recruited and enrolled 20 participants diagnosed with SAD from April 2022 to March 2024. They were randomly assigned to either immediate treatment with MDMA-AT or a 16-week waitlist condition followed by MDMA-AT equivalent to the immediate treatment arm. MDMA-AT consisted of three 90-min preparation sessions, two MDMA sessions, and six 90-min integration sessions. The preregistered primary outcome was the Liebowitz Social Anxiety Scale; secondary outcomes were functioning, shame, acceptance, belongingness, self-concealment, and self-compassion.<h4>Results</h4>Across 20 participants (45% women, 40% men, 15% transgender; 85% White; mean age 38) we observed a mean difference on the Liebowitz Social Anxiety Scale at 16-week primary outcome of -43.3 (SD = 14.7; 95% CI, -29.5 to -57.1; p < .0001; Hedges' g = 2.8) indicating greater improvement in the MDMA-AT condition. No serious adverse events occurred; adverse events were mild to moderate and transient.<h4>Conclusions</h4>MDMA-AT resulted in a significant reduction in social anxiety symptoms and improvement in functioning compared to waitlist. There were no serious adverse events. Findings provide preliminary data for clinical response, safety, and feasibility of MDMA-AT for SAD, supporting the need for further investigation. Trial Registration https://clinicaltrials.gov/study/NCT05138068.",
-      "date": "2026-11-06",
-      "authors": [
-        "Luoma JB",
-        "Lear MK",
-        "Pilecki B"
-      ],
-      "doi": "10.1016/j.jad.2026.122710"
-    },
-    {
-      "title": "A psychedelic-rich alkaloid fraction obtained from Mimosa tenuiflora (Willd.) Poir attenuates somatic and affective symptoms of naloxone-precipitated morphine withdrawal in C57BL/6 mice.",
-      "url": "https://doi.org/10.1016/j.jep.2026.122602",
-      "source": "Europe PMC",
-      "abstract": "<h4>Ethnopharmacological relevance</h4>Mimosa tenuiflora (Willd.) Poir. root bark is traditionally used in northeastern Brazil to prepare \"Jurema wine\", a beverage employed to relieve emotional distress and restore psychological well-being. However, validating its traditional preparations in central substance withdrawal states remains underexplored.<h4>Aim of the study</h4>To evaluate the ethnopharmacological potential of M. tenuiflora, we investigated the effects of an alkaloid fraction (AF II) from its root bark on somatic and affective morphine withdrawal symptoms in mice, without compromising analgesia.<h4>Materials and methods</h4>Male C57BL/6 mice were used for the tests. Possible interference with morphine-induced analgesia was assessed using the acetic acid-induced writhing test. The animals were made morphine-dependent using a dose-escalation regimen, and withdrawal syndrome was precipitated with naloxone. AF II (3, 6, or 9 mg/kg, s.c.) was administered before withdrawal induction.<h4>Results</h4>AF II did not interfere with morphine analgesia. AF II significantly reduced key somatic signs of morphine withdrawal, decreasing jumping and paw tremor without affecting Walk in reverse. During withdrawal, AF II increased exploratory behavior in the open field and modulated anxiety-related parameters.<h4>Conclusions</h4>The AF II from Mimosa tenuiflora, rich in serotonergic compounds, selectively attenuates somatic and affective components of opioid withdrawal in mice without compromising opioid analgesia, supporting its potential as a preliminary candidate for acute opioid withdrawal modulation. These findings provide scientific support for the traditional knowledge surrounding the central psychoactive and restorative properties of M. tenuiflora preparations.",
-      "date": "2026-11-03",
-      "authors": [
-        "da Silva TR",
-        "Machado KLB",
-        "Carvalho IMM"
-      ],
-      "doi": "10.1016/j.jep.2026.122602"
-    },
-    {
-      "title": "Tissue engineering polymeric formulations enable lymphangiogenesis for myocardial repair.",
-      "url": "https://doi.org/10.1016/j.bioactmat.2026.08.048",
-      "source": "Europe PMC",
-      "abstract": "<h4>Purpose</h4>Emerging evidence emphasizes the pivotal contribution of cardiac lymphatic activation following ischemic heart injury, with induced lymphangiogenesis driving edema resolution and inflammatory cell clearance. The aim of this study was to identify a bioactive small molecule with pro-lymphangiogenic activity and to develop a tissue engineering polymeric formulation for sustained local delivery in myocardial repair.<h4>Methods</h4>Through a high-throughput screen, we identified the bioactive molecule β-(3,4-dihydroxyphenyl) lactic acid (3,4-DHPLA) as a potent stimulator of lymphatic endothelial cells (LECs). To leverage this finding, we engineered a tissue engineering polymeric formulation (TEPF) to promote lymphangiogenesis during myocardial repair. The TEPF was fabricated via an integrated strategy combining 3D printing and near-field electrospinning to incorporate 3,4-DHPLA into a biodegradable polyurethane scaffold. The resulting structure mimics the microstructure of the cardiac extracellular matrix while supporting the microenvironment-responsive release of 3,4-DHPLA.<h4>Results</h4>We evaluated the therapeutic efficacy of TEPF in rat and porcine ischemia/reperfusion injury models, which markedly improved cardiac function and significantly attenuated adverse ventricular remodeling. Single-cell RNA sequencing and <i>in vitro</i> data further revealed the dual mechanisms of TEPF, not only promoting lymphangiogenesis but also orchestrating a pro-regenerative niche via expansion of Tregs, M2 macrophages, and pro-regenerative fibroblasts (COL12A1<sup>+</sup>, COL11A1<sup>+</sup>, NRG1<sup>+</sup>).<h4>Conclusions</h4>Thus, the tissue engineering polymeric formulations may enable sustained drug release during myocardial tissue repair, thereby alleviating the pain of injection administration for patients with cardiovascular diseases and potentially facilitating patient-friendly use of other functional molecules-based therapeutic tissue engineering formulations through durable delivery.",
-      "date": "2026-10-12",
-      "authors": [
-        "Liu Z",
-        "Li R",
-        "Huang W"
-      ],
-      "doi": "10.1016/j.bioactmat.2026.08.048"
-    },
-    {
-      "title": "Glis1 regulates metabolic programming by promoting H3K18 lactylation to alleviate neuronal senescence following spinal cord injury.",
-      "url": "https://doi.org/10.1016/j.gendis.2026.102382",
-      "source": "Europe PMC",
-      "abstract": "Neuronal senescence is a significant factor impeding spinal cord injury (SCI) repair. Research indicates that Glis1, a Kruppel-like zinc finger transcription factor, is pivotal in reprogramming senescent cells and enhancing genomic stability via lactylation. Histone lactylation, an epigenetic modification using lactate as a substrate, becomes prominent post-SCI due to increased neuronal lactate levels. However, the mechanisms linking neuronal senescence and histone lactylation following SCI remain poorly understood. This study elucidates the roles of Glis1, H3K18 lactylation, and neuronal senescence through comprehensive <i>in vivo</i> and <i>in vitro</i> investigations. The findings reveal a post-SCI rise in neuronal lactate levels, accompanied by cellular senescence. Furthermore, upregulation of Glis1 attenuates senescence and promotes histone lactylation. The downstream target secretogranin II (SCG2), identified via ChIP-seq and RNA-seq, was found to exert negative feedback on glycolytic metabolism and lactylation, thereby suppressing neuronal senescence. These results unveil a novel regulatory mechanism of Glis1 in neuronal senescence following SCI through the p300/H3K18la/SCG2 axis, offering a new therapeutic target for spinal cord repair.",
-      "date": "2026-07-23",
-      "authors": [
-        "Li D",
-        "Lu X",
-        "Gong Z"
-      ],
-      "doi": "10.1016/j.gendis.2026.102382"
-    },
-    {
-      "title": "Unveiling Ayahuasca: Comprehensive study of botanical and chemical diversity.",
-      "url": "https://doi.org/10.1016/j.jep.2026.122404",
-      "source": "Europe PMC",
-      "abstract": "Ayahuasca is an entheogenic beverage traditionally used by Indigenous peoples and local communities throughout Amazonia. Its preparation typically involves the vine Banisteriopsis caapi and the leaves of Psychotria viridis, widely recognized as its principal ingredients. Other plant species and ethnotaxa have also been historically reported in association with ayahuasca preparation, but their identities and supporting evidence remain unclear.<h4>Aim of the study</h4>This study compiles plant species and ethnotaxa historically reported in association with ayahuasca preparation and evaluates the ethnobotanical, taxonomic, and phytochemical evidence supporting these records.<h4>Materials and methods</h4>A narrative review of ethnobotanical and phytochemical literature was integrated with herbarium voucher data. Species were assessed according to the strength of available evidence, including peer-reviewed records, herbarium voucher records associated with vernacular names, and current taxonomic concepts. This framework distinguished taxa with robust support from those with limited documentation.<h4>Results</h4>Twenty-four vine species (Malpighiaceae) and thirteen species reported as leaf ingredients (Malpighiaceae and Rubiaceae) were identified, together with 119 B. caapi and two P. viridis ethnotaxa. Five vine and four leaf species were supported by both literature and voucher records and classified as historically confirmed ingredients. Ten vine and three leaf species were supported only by voucher records and classified as putative ayahuasca-associated taxa, whereas nine vine and six leaf species lacked sufficient evidence and were excluded. In addition, eighty species were identified as occasional additives to the ayahuasca beverage. Phytochemical data remain heavily concentrated on B. caapi and P. viridis.<h4>Conclusions</h4>Ayahuasca is associated with greater botanical diversity than is currently recognized, although supporting evidence varies among taxa. An evidence-based framework is essential for distinguishing historically supported ingredients from putative taxa and for guiding future research.",
-      "date": "2026-09-24",
-      "authors": [
-        "Saavedra-Saenz YC",
-        "E Silva MS",
-        "Estrada Semprun OE"
-      ],
-      "doi": "10.1016/j.jep.2026.122404"
-    },
-    {
-      "title": "A bioactivity-enhanced thermosensitive amnion-derived hydrogel with sustained IGF-1 release: A multitargeted and efficient strategy for corneal injury repair.",
-      "url": "https://doi.org/10.1016/j.bioactmat.2026.09.003",
-      "source": "Europe PMC",
-      "abstract": "Corneal alkali burn (CAB) remains difficult to treat because rapid tear clearance limits topical drug exposure, while the injured cornea develops a complex microenvironment involving inflammation, neovascularization, fibrosis, epithelial barrier loss, and impaired nerve repair. Here, we developed a human amniotic membrane-derived thermosensitive hydrogel (hAMgel) and loaded it with insulin-like growth factor-1 (IGF-1) to create a bioactive sustained-release system (IGF1@hAMgel) for CAB repair. The hAMgel transformed from a flowable precursor into a semi-transparent film on the ocular surface within 1-2 min and IGF1@hAMgel released approximately 90% of loaded IGF-1 over 24 h, with corneal IGF-1 concentration peaking at 2 h post-dose (378.5 pg/mg protein) and remaining detectable over 24 h, supporting sustained topical exposure. In a rat CAB model, IGF1@hAMgel accelerated epithelial healing, reducing the fluorescein-stained area from 31.34 ± 2.83% in controls to 16.78 ± 2.87% at day 1. By day 14, IGF1@hAMgel reduced corneal opacity (0.67 ± 0.52 vs. 4.00 ± 0.00), resolved edema with central corneal thickness approaching baseline (187.7 ± 16.31 μm vs. 178.3 ± 5.89 μm), suppressed neovascularization (CD31-positive area 4.46 ± 1.69% vs. 24.33 ± 2.07%), and promoted corneal nerve regeneration. Proteomic analysis showed that hAMgel retained abundant extracellular matrix(ECM) components, including collagens, Lumican, and fibronectin, together with repair-related and immunomodulatory proteins. These findings identify IGF1@hAMgel as a sutureless, eye-drop-like bioactive ECM platform that integrates growth-factor delivery with amnion-derived reparative cues for multitargeted ocular surface repair.",
-      "date": "2026-09-16",
-      "authors": [
-        "Xie M",
-        "Li A",
-        "Sun X"
-      ],
-      "doi": "10.1016/j.bioactmat.2026.09.003"
-    },
-    {
       "title": "CZ",
       "url": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2018-004480-31/CZ",
       "source": "EU Clinical Trials Register",
       "abstract": "",
-      "date": "2026-11-29",
+      "date": "2026-11-30",
       "authors": [],
       "doi": ""
     },
@@ -583,7 +455,7 @@
       "url": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2020-005037-32/CZ",
       "source": "EU Clinical Trials Register",
       "abstract": "",
-      "date": "2026-11-29",
+      "date": "2026-11-30",
       "authors": [],
       "doi": ""
     },
@@ -592,7 +464,7 @@
       "url": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2021-002909-10/NL",
       "source": "EU Clinical Trials Register",
       "abstract": "",
-      "date": "2026-11-29",
+      "date": "2026-11-30",
       "authors": [],
       "doi": ""
     },
@@ -601,7 +473,7 @@
       "url": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2015-000550-37/NL",
       "source": "EU Clinical Trials Register",
       "abstract": "",
-      "date": "2026-11-29",
+      "date": "2026-11-30",
       "authors": [],
       "doi": ""
     },
@@ -610,7 +482,7 @@
       "url": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2021-000041-40/NL",
       "source": "EU Clinical Trials Register",
       "abstract": "",
-      "date": "2026-11-29",
+      "date": "2026-11-30",
       "authors": [],
       "doi": ""
     },
@@ -619,7 +491,7 @@
       "url": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2020-000829-55/DK",
       "source": "EU Clinical Trials Register",
       "abstract": "",
-      "date": "2026-11-29",
+      "date": "2026-11-30",
       "authors": [],
       "doi": ""
     },
@@ -628,7 +500,7 @@
       "url": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2020-002790-94/SE",
       "source": "EU Clinical Trials Register",
       "abstract": "",
-      "date": "2026-11-29",
+      "date": "2026-11-30",
       "authors": [],
       "doi": ""
     },
@@ -637,7 +509,7 @@
       "url": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2021-006200-33/FI",
       "source": "EU Clinical Trials Register",
       "abstract": "",
-      "date": "2026-11-29",
+      "date": "2026-11-30",
       "authors": [],
       "doi": ""
     },
@@ -646,7 +518,7 @@
       "url": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2019-004812-73/NL",
       "source": "EU Clinical Trials Register",
       "abstract": "",
-      "date": "2026-11-29",
+      "date": "2026-11-30",
       "authors": [],
       "doi": ""
     },
@@ -655,15 +527,52 @@
       "url": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2022-002369-14/BE",
       "source": "EU Clinical Trials Register",
       "abstract": "",
-      "date": "2026-11-29",
+      "date": "2026-11-30",
       "authors": [],
       "doi": ""
+    },
+    {
+      "title": "Feasibility and tolerability of psilocybin for phantom limb pain",
+      "url": "https://doi.org/10.1016/j.jpain.2026.106404",
+      "source": "OpenAIRE",
+      "abstract": "Phantom limb pain (PLP) is a refractory condition defined by pain experienced in a missing limb. Psilocybin, a classical serotonergic psychedelic drug, can alleviate various treatment-resistant disorders but has scantly been investigated for chronic pain. This placebo-controlled, double-blind, randomized clinical pilot trial (NCT05224336) tested the feasibility, tolerability, and preliminary safety of psilocybin in individuals living with PLP. Nine participants (mean±SD 37±13 years) with one amputation and PLP were randomized to receive a single 25-mg oral dose of psilocybin (n=5; 2 female) or 100-mg niacin (n=4; 2 female). The dosing sessions were supervised by two monitors who met with participants during three pre-dosing preparatory sessions and a 1-day post-dosing integration session. Suicidality was assessed across all visits. Blood pressure (BP), heart rate (HR), and adverse drug effects were assessed during the dosing session. Headache was evaluated during the dosing and integration sessions. No emergent suicidality or serious adverse events were observed. In both groups, adverse drug effects (anxiety, psychological/physical discomfort) and transient elevations in BP and HR after drug administration resolved spontaneously prior to discharge. After psilocybin administration, two participants reported nausea and three reported headache. Exploratory self-reported ratings for weekly PLP intensity showed trends toward reduction (>30%) two- and four-weeks post-psilocybin adm",
+      "date": "2027-01-01",
+      "authors": [
+        "Jon G. Dean",
+        "Ethan Hurwitz",
+        "Timothy Furnish"
+      ],
+      "doi": "10.1016/j.jpain.2026.106404"
+    },
+    {
+      "title": "Safety in an evolving psychedelic landscape: Knowledge and use of psilocybin safety strategies, resources, and support in a naturalistic oregon sample",
+      "url": "https://doi.org/10.1016/j.psyche.2026.100042",
+      "source": "OpenAIRE",
+      "abstract": "",
+      "date": "2026-12-01",
+      "authors": [
+        "Christina Chwyl",
+        "Kim A. Hoffman",
+        "Jason B. Luoma"
+      ],
+      "doi": "10.1016/j.psyche.2026.100042"
+    },
+    {
+      "title": "The New Mexico Medical Psilocybin Act and current trends in the United States psychedelic policy",
+      "url": "https://doi.org/10.1016/j.psyche.2026.100043",
+      "source": "OpenAIRE",
+      "abstract": "In April 2025, New Mexico enacted the Medical Psilocybin Act, establishing the first legislated statewide medical psilocybin program and becoming the third state to authorize supervised psilocybin use. The Act directs the New Mexico Department of Health to build a regulated system where licensed clinicians provide psilocybin to qualified patients in approved settings for treatment-resistant depression, post-traumatic stress disorder, substance use disorders, and end-of-life care. It creates producer and clinician licensing, a nine-member advisory board, protections for individuals under community supervision, and two funds to advance equity and research. The law carves medical use out of New Mexico’s Schedule I and sets December 31, 2027 as the statutory deadline for full implementation, a date the Department of Health has since brought forward, opening producer permitting and targeting initial patients by the end of 2026. This health policy paper reviews this Act and situates it within a typology of U.S. psychedelic policy models of decriminalization, regulated non-medical services, and clinician-governed medical programs. It also briefly discusses Oregon’s nonmedical service model, Colorado’s healing centers, pilots in Texas and Utah, local decriminalization in Denver and Washington, FDA psilocybin breakthrough designations, veteran research, MDMA setbacks, and the federal turn marked by President Trump’s Executive Order 14401 of April 2026. It argues that New Mexico’s clin",
+      "date": "2026-12-01",
+      "authors": [
+        "Borbón, Diego"
+      ],
+      "doi": "10.1016/j.psyche.2026.100043"
     },
     {
       "title": "Subacute and long-term changes in cognitive functioning after administration of classic psychedelics, MDMA and ketamine: A systematic review of clinical and preclinical evidence",
       "url": "https://doi.org/10.1016/j.neubiorev.2026.106911",
       "source": "OpenAIRE",
-      "abstract": "Psychedelic agents induce a window of heightened neuroplasticity that extends beyond acute intoxication, during which neural circuits are more amenable to change. This period may facilitate changes in cognition relevant to the treatment of psychiatric disorders. This systematic review synthesised clinical and preclinical evidence of subacute and long-term (≥1 day) effects of classic and non-classic psychedelics on cognition. MEDLINE, EMBASE, APA PsycInfo and Web of Science were searched to identify human and animal studies investigating psychedelics and cognition (executive function, attention, decision-making). Sixty-seven (47 clinical, 20 preclinical) articles met inclusion criteria. Psilocybin demonstrated the most consistent evidence of subacute and longer-term cognitive improvement, particularly in cognitive flexibility and attention. Ketamine showed enhancement across cognitive domains, although findings were heterogeneous. LSD and DMT showed no consistent subacute changes, while MDMA was associated with transient cognitive impairments that resolved within days. Risk of bias assessments revealed selective outcome reporting, poor reporting of missing data and inadequate methodological detail, limiting the confidence of findings. Current evidence provides preliminary support for subacute changes in cognition following administration of select psychedelic agents. Cognitive improvements were more frequently seen in psychiatric populations than healthy subjects, which may re",
+      "abstract": "Psychedelic agents induce a window of heightened neuroplasticity that extends beyond acute intoxication, during which neural circuits are more amenable to change. This period may facilitate changes in cognition relevant to the treatment of psychiatric disorders. This systematic review synthesised clinical and preclinical evidence of subacute and long-term (≥1 day) effects of classic and non-classic psychedelics on cognition. MEDLINE, EMBASE, APA PsycInfo and Web of Science were searched to identify human and animal studies investigating psychedelics and cognition (executive function, attention, decision-making). Sixty-seven (47 clinical, 20 preclinical) articles met inclusion criteria. Psilocybin demonstrated the most consistent evidence of subacute and longer-term cognitive improvement, particularly in cognitive flexibility and attention. Ketamine showed enhancement across cognitive domains, although findings were heterogeneous. LSD and DMT showed no consistent subacute changes, while MDMA was associated with transient cognitive impairments that resolved within days. Risk of bias assessments revealed selective outcome reporting, poor reporting of missing data and inadequate methodological detail, limiting the confidence of findings. Current evidence provides preliminary support for subacute changes in cognition following administration of select psychedelic agents. Cognitive improvements were more frequently seen in psychiatric populations than healthy subjects, which may re",
       "date": "2026-11-01",
       "authors": [
         "Catherine Kelly",
@@ -673,119 +582,67 @@
       "doi": "10.1016/j.neubiorev.2026.106911"
     },
     {
-      "title": "Psychedelics and autism spectrum disorder: Mechanistic insights, translational evidence and ethical challenges",
-      "url": "https://doi.org/10.1016/j.jpsychires.2026.06.035",
+      "title": "The Fireside Database: Large-scale evidence from 25,419 psychedelic support interactions",
+      "url": "https://doi.org/10.1126/sciadv.aeg4737",
       "source": "OpenAIRE",
-      "abstract": "Autism spectrum disorder (ASD) is a heterogeneous neurodevelopmental condition characterized by persistent deficits in social communication and interaction, restricted and repetitive patterns of behavior, and sensory processing alterations, frequently accompanied by anxiety, emotional dysregulation, and other psychiatric comorbidities. Despite advances in behavioral and pharmacological interventions, effective treatments for core ASD symptoms remain limited. Psychedelic compounds have recently emerged as potential therapeutic agents in psychiatry because of their ability to modulate serotonergic and glutamatergic signaling, enhance neuroplasticity, reorganize large-scale brain networks, and influence neurobiological pathways implicated in ASD. In this narrative review, we examine the mechanistic rationale supporting psychedelic-based approaches in ASD, including 5-HT2A receptor activation, oxytocin-serotonin interactions, excitation-inhibition dynamics, functional connectivity, and glutamatergic modulation associated with ketamine and related compounds. We also summarize current clinical and preclinical evidence involving substances such as psilocybin, lysergic acid diethylamide, 3,4-methylenedioxymethamphetamine, and ketamine. Particular attention is given to the distinction between core ASD symptoms and associated symptom domains. Current evidence does not support the direct treatment of core social communication deficits or restricted and repetitive behaviors; however, psy",
-      "date": "2026-10-01",
+      "abstract": "<jats:p>Most psychedelic experiences occur outside clinical settings, yet as policy frameworks rapidly expand to accommodate nonclinical use, no systematic data exist on who seeks psychedelic support, under what circumstances, or what makes that support effective. We present the Fireside Database, a US-based dataset comprising 25,419 peer support interactions conducted by 220 trained volunteers at Fireside Project’s Psychedelic Support Line between April 2021 and February 2026. The released resource integrates structured interaction logs with volunteer-coded metadata and 2777 caller satisfaction surveys across five outcome dimensions. Psilocybin was the most commonly reported substance (59.9% of coded interactions), while cannabis produced the highest distress rate (47.2%). The nested data structure—with 50 supporters each completing ≥10 surveyed interactions—supports multilevel modeling of individual supporter effects on caller outcomes. This resource enables research in psychedelic epidemiology, evidence-based training design, and the investigation of what makes psychedelic psychological support effective.</jats:p>",
+      "date": "2026-10-30",
       "authors": [
-        "Júlio César Claudino dos Santos",
-        "Sofia Januário Bolan",
-        "Guilherme Lodetti"
+        "Felix Schoeller",
+        "Marc Santolini",
+        "Dana Xiadani"
       ],
-      "doi": "10.1016/j.jpsychires.2026.06.035"
+      "doi": "10.1126/sciadv.aeg4737"
     },
     {
-      "title": "Prevalence and Reasons for Microdosing Cannabis, Psilocybin, LSD, and MDMA Among U.S. Adults",
-      "url": "https://doi.org/10.1016/j.amepre.2026.108381",
+      "title": "The 'Civilising' of Psychedelics: Pharmaceuticalisation from Below as a Part-Process of American and European Informalisation",
+      "url": "https://doi.org/10.29311/hf.v10i1.5449",
       "source": "OpenAIRE",
-      "abstract": "Microdosing involves consuming low doses of psychoactive substances, typically 1/5th to 1/20th of a recreational dose. Despite increasing public attention to cannabis and psychedelics amid evolving drug policies, epidemiological data on microdosing remain limited.A cross-sectional, web-based survey (Characterizing the Epidemiology of Cannabidiol Use Survey) of 1,525 US adults was conducted in October-November 2023 and analyzed in 2024-2025 using Ipsos KnowledgePanel. Participants reported lifetime microdosing of cannabis, psilocybin, lysergic acid diethylamide (LSD), and 3,4-Methylenedioxymethamphetamine (MDMA). Lifetime prevalence, frequency, and reasons for microdosing were assessed, along with associations with demographics, mental health, quality of life, and cannabis and psychedelic policy environments. Survey weights were applied to generate nationally representative estimates.Cannabis was the most commonly microdosed substance (9.4%; 95% CI=8.0, 10.7; 24.1 million adults), followed by psilocybin (5.3%; 95% CI=4.3, 6.3; 13.7 million adults), LSD (4.8%; 95% CI=3.8, 5.9; 12.4 million adults), and MDMA (2.2%; 95% CI=1.5, 2.9; 5.7 million adults). Cannabis (41.2%; 95% CI=33.3, 49.5) was primarily microdosed for medical purposes (e.g., \"to manage pain\"), while psilocybin (66.6%; 95% CI=56.9, 75.1), LSD (59.2%; 95% CI=46.5, 70.8) and MDMA (86.0%; 95% CI=68.8, 94.5) were more commonly microdosed for recreational purposes (e.g., \"to get less high\"). Across all substances, lifet",
-      "date": "2026-10-01",
+      "abstract": "<jats:p>In April 2026, US President Donald Trump signed an executive order fast-tracking access to psilocybin and ibogaine for the treatment of serious mental illness. This follows decades in which psychedelics had been vilified as a group of drugs entirely lacking in therapeutic potential, associated with counter-cultural groups such as hippies, and whose use was both criminalised and widely stigmatised. Our central questions are: How have the substances, practices, understandings and relationships that comprise psychedelic use developed, and shifted, over time? And how might we best understand the overall structure and dynamics of such changes? We argue that the recent psychedelic renaissance cannot be understood as the simple ‘discovery’ of a therapeutic potential that previously lay dormant in the substances themselves. It is better grasped as a part-process of longer-term informalisation processes, bound up with shifting balances of power between established and outsider groups and with the changing behavioural and emotional standards – the social canons – through which psychedelic use has become refigured. Drawing on the figurational sociology of Norbert Elias and relational work on substance use and health, we trace the shift in psychedelics from counter-cultural sacrament to therapy and technology of the self. Through dialogue with a multimodal, multi-source evidential base, we develop the concept of ‘pharmaceuticalisation from below’ to characterise both the contempo",
+      "date": "2026-10-30",
       "authors": [
-        "Kevin H. Yang",
-        "Nora Satybaldiyeva",
-        "Wayne Kepner"
+        "Michael Dunning",
+        "Jason Hughes",
+        "Hannah Farrimond"
       ],
-      "doi": "10.1016/j.amepre.2026.108381"
+      "doi": "10.29311/hf.v10i1.5449"
     },
     {
-      "title": "Microdosing psychedelics: What, why, when, and how often? Insights from an international survey of people who use psychedelics",
-      "url": "https://doi.org/10.1016/j.drugpo.2026.105459",
+      "title": "The role of music therapy in psychedelic treatment: The case for safe, supported sound",
+      "url": "https://doi.org/10.1556/2054.2026.00542",
       "source": "OpenAIRE",
-      "abstract": "The interest in microdosing psychedelics continues to grow within academic and recreational contexts. However, microdosing practices have changed over time, and warrants examination of use patterns within a large, global sample of consumers.The Global Psychedelic Survey 2025 (GPS 2025) was an online, anonymous, cross-sectional survey conducted from May 1-23, 2025. The survey was available in 19 languages and inquired about a wide range of topics surrounding psychedelic use. This manuscript focuses on the primary outcomes for the microdosing component of the survey, examining the substances consumed, dosing regimens employed, reasons for use, as well as the typical 'set and setting' while microdosing.In this sample, 5399 participants reported microdosing during their lifetime, of whom 69.8% (n = 3768) used a microdose within the past year. Psilocybin was the most commonly microdosed substance (n = 4377; 81.1%, 95% CI: 80.0%-82.1%), followed by LSD (n = 2136; 39.6%, 95% CI: 38.3%-40.9%). This was consistent across global regions. The 'Fadiman protocol' (i.e. one day on, two days off) was the most reported dosing regimen among regular microdosers (n = 1203; 24.3%, 95% CI: 23.1%-25.6%). While microdosing, respondents reported often spending time in nature (n = 3087; 58.9%), focusing inwards (n = 2977; 56.8%), or spending leisure time (n = 2253; 43%), demonstrating preliminary evidence supporting the integration of set and setting in the context of microdosing.This study provides ",
-      "date": "2026-10-01",
+      "abstract": "<jats:title>Abstract</jats:title>                   <jats:p>The aim of this position paper is to explore and discuss the intersection of music therapy and psychedelic-assisted therapy, focusing on the safe and effective use of music during psilocybin treatment. Key points include a historical overview of psychedelic therapy, an examination of current research on the use of music in psychedelic therapy, and a rationale for why an advanced-trained music therapist is best suited for providing receptive music experiences during psychedelic therapy. The goals are to bring awareness of the importance of music selection to the therapeutic process and to frame a recommendation of utilizing music therapists as the experts in facilitating music experiences while working in psychedelic therapy settings, ensuring safe, ethical, and supportive musical experiences for participants.</jats:p>",
+      "date": "2026-10-30",
       "authors": [
-        "Rotem Petranker",
-        "Omer A. Syed",
-        "Valentyn Sobolenko"
+        "Megan M. Druckrey"
       ],
-      "doi": "10.1016/j.drugpo.2026.105459"
+      "doi": "10.1556/2054.2026.00542"
     },
     {
-      "title": "Blinding integrity in psychedelic research: Evidence from a comparative randomized controlled trial of psilocybin, MDMA, and methylphenidate in healthy volunteers",
-      "url": "https://doi.org/10.1016/j.euroneuro.2026.112879",
+      "title": "Psilocybin, cognitive stability and drinking reduction in co-occurring alcohol use disorder and depression: a pilot secondary analysis of a randomized, placebo-controlled trial",
+      "url": "https://doi.org/10.64898/2026.10.27.26366630",
       "source": "OpenAIRE",
-      "abstract": "Maintaining effective blinding is a major methodological challenge in psychedelic research. This study provides a comprehensive evaluation of blinding integrity in 120 healthy volunteers who received either psilocybin, MDMA, or methylphenidate (active placebo) in a double-blind, randomized controlled trial. Using a multi-level assessment incorporating forced-choice substance guesses, certainty ratings, decision factors, and subjective substance effects, the analyses characterize blinding integrity and its relation to the substance experience. Results indicate that overall blinding was insufficient, with psilocybin showing the highest rates of functional unblinding, MDMA moderate levels, and methylphenidate the lowest. As an active placebo, methylphenidate provided more effective blinding for MDMA than for psilocybin. Incorporating certainty levels of substance guesses revealed a more differentiated pattern, with lower functional unblinding rates. Decision factors and subjective substance experiences were associated with phenomenological substance effects. Prior substance experiences did not influence accuracy of forced-choice substance guesses. These findings provide empirical guidance for the design and reporting of blinding procedures in psychedelic trials and underscore the value of systematic, multi-level assessment of blinding integrity.",
-      "date": "2026-10-01",
+      "abstract": "<jats:p>                   Background. Change in cognitive control is a candidate transdiagnostic mechanism of psychedelic therapy. One account predicts that, once acute effects resolve, psilocybin shifts control toward flexibility while sparing inhibition and working memory. A motivational account (PRISM) predicts that psilocybin increases the willingness to exert control rather than the ability to do so. We tested both in patients with co-occurring alcohol use disorder (AUD) and major depression.  Methods. In this secondary analysis of a randomized, double-blind, placebo-controlled trial of psilocybin for AUD with comorbid major depressive disorder (MDD; ClinicalTrials.gov                   <jats:ext-link xmlns:xlink=\"http://www.w3.org/1999/xlink\" ext-link-type=\"clintrialgov\" xlink:href=\"NCT04620759\">NCT04620759</jats:ext-link>                   ), a subset of participants (placebo n=13, psilocybin n=12) completed five cognitive tasks before drug administration and again about one week after it (mean 6.7 days, SD 1.1). Outcome measures spanned the stability-flexibility continuum. Free choice between levels of cognitive demand indexed the participant's willingness to exert control. Effect sizes and Bayes factors were used to estimate drug effects and associations with change in drinking and depressive symptoms across 34 retest measures.  Results. Relative to placebo, psilocybin slowed responding in cued task switching (learning-phase RT d=1.01, BF10=7.7; switch trials d=1.12",
+      "date": "2026-10-29",
       "authors": [
-        "L. Belinger",
-        "N.M. Rieser",
-        "E.J.E. Engeli"
+        "Ceyda Sayali",
+        "Eli Weisman",
+        "Frederick S Barrett"
       ],
-      "doi": "10.1016/j.euroneuro.2026.112879"
+      "doi": "10.64898/2026.10.27.26366630"
     },
     {
-      "title": "Considerations for Scaling Psychedelics: Context, Reimbursement, and the Role of the Pharmacy Benefit Manager",
-      "url": "https://doi.org/10.5281/zenodo.23025979",
+      "title": "Connectedness as a candidate pathway linking psilocybin retreat experiences to sustained wellbeing: a prospective naturalistic study",
+      "url": "https://doi.org/10.3389/fpsyt.2026.1924069",
       "source": "OpenAIRE",
-      "abstract": "Psychedelic therapies have shown considerable promise in clinical trials, but their effects depend heavily on context—set, setting, therapeutic relationship, and integration—in ways that sit uneasily with health care systems built to finance discrete drugs and billable services. This white paper examines the institutional pathway through which psychedelic therapies may reach patients, from regulatory approval to clinical delivery, payment, and practical access. It reviews the emerging cost-effectiveness literature and identifies three challenges for coverage: valuation (what counts as benefit), duration (the Durability–Churn and Durability–Revenue dilemmas), and delivery (labor intensity and delivery design). It describes a Context–Reimbursement Paradox: the more central context is to therapeutic effect, the harder the intervention is to translate into units that existing payment systems recognize. It then analyzes where pharmacy benefit managers (PBMs) fit along a gradient of compatibility, from SSRIs to psilocybin therapy, and argues that drug pricing decisions will shape their role. It closes by considering Indigenous knowledge systems and non-medical pathways to access.",
-      "date": "2026-09-29",
+      "abstract": "<jats:sec>                     <jats:title>Background</jats:title>                     <jats:p>Psychedelic retreats are increasingly used to promote wellbeing outside clinical settings, yet the psychological processes associated with sustained improvements in wellbeing remain poorly understood. From a public mental health perspective, identifying mechanisms that support positive mental health beyond symptom reduction is of growing importance.</jats:p>                   </jats:sec>                   <jats:sec>                     <jats:title>Methods</jats:title>                     <jats:p>This naturalistic longitudinal study followed 173 participants attending guided psilocybin retreats conducted within a structured framework of preparation, dosing, and integration. Mental wellbeing was reported before the retreat and across a 12-month follow-up period. Longitudinal changes were examined using linear mixed-effects models. Mediation analyses investigated whether changes in connectedness, neuroticism (anxiety facet), spiritual transcendence, and absorption were associated with changes in wellbeing. Mystical-type experiences were examined as potential predictors of these psychological changes.</jats:p>                   </jats:sec>                   <jats:sec>                     <jats:title>Results</jats:title>                     <jats:p>Participants reported substantial and sustained improvements in mental wellbeing over 12 months, moving from levels below Swedish population ",
+      "date": "2026-10-28",
       "authors": [
-        "Lukacsko, Derek"
+        "Maria Åkesson",
+        "Pehr Granqvist",
+        "Robert Johansson"
       ],
-      "doi": "10.5281/zenodo.23025979"
-    },
-    {
-      "title": "Psilocybin and Contrasting Musical Compositions: Effects on Music-Evoked Emotional Responses in Healthy Adults",
-      "url": "https://doi.org/10.64898/2026.09.09.26362648",
-      "source": "OpenAIRE",
-      "abstract": "<jats:title>Abstract</jats:title>                 <jats:p>Music is a central component of psychedelic settings, yet little experimental work has examined how psilocybin and musical composition influence music-evoked emotional responses in healthy volunteers. This exploratory, double-blind, placebo-controlled study assessed these effects during the plateau phase of psilocybin and the corresponding time window in placebo sessions following oral administration of psilocybin (0.26 mg/kg) or placebo. The study consisted of two parts. In Part 1 (n = 19), a pilot stage, the first half of participants rated music-induced affective valence for eight compositions representing different genres/subgenres (Rock/Punk, Metal/Industrial Metal, Metal/Industrial Metal, Classical/Baroque, Electronic/Dub, Folk/Nordic Folk, Electronic/Techno, Electronic/Trance, Electronic/Psytrance) using a visual analogue scale (VAS). Based on Part 1, the classical composition with the highest overall affective valence and the psytrance composition with the largest psilocybin–placebo contrast (i.e., the composition most responsive to psilocybin) were selected for Part 2 (n = 17), in which the second half of participants assessed emotional responses to music using the Geneva Emotional Music Scale (GEMS-9). Psilocybin increased wonder, transcendence, and joyful activation across both contrasting compositions. Relative to each other, the classical composition elicited greater peacefulness, tenderness, and nostalgia",
-      "date": "2026-09-23",
-      "authors": [
-        "Dominika Dojčánová",
-        "Filip Tylš",
-        "Marek Nikolič"
-      ],
-      "doi": "10.64898/2026.09.09.26362648"
-    },
-    {
-      "title": "Acute psilocybin or ethocybin leads to a sustained increase in Pavlovian aversion memory in male mice",
-      "url": "https://doi.org/10.3389/fphar.2026.1918182",
-      "source": "OpenAIRE",
-      "abstract": "<jats:p>There is considerable interest in the concept that psychedelic compounds might facilitate reorganization of emotional processing with therapeutic benefit; in particular, amelioration of excessive focus on past, current and potential-future aversive events, a dominant emotional-cognitive state in stress-related affective disorders. Translational animal models can advance understanding of specific aspects of this concept, namely, those relating to subconscious emotional memories and their neurobiology. In male mice, chronic social stress (CSS) leads to excessive tone/context-foot shock Pavlovian aversion learning (PAL) and memory (PAM), measured as time spent in freezing behavior, and provides a model for generalized excessive focus on aversion. Sub-chronic administration of SSRI antidepressant between PAL and PAM reverses the excessive PAM of CSS mice. Here we applied the model to investigate acute and sustained behavioral and neurobiological effects of psilocybin (PSY) and ethocybin (ETH). In control male mice, both psychedelics at 3 mg/kg per os resulted in 1–2 h of blood-brain exposure to the respective major metabolites psilocin and ethocin, and to head twitch responses. In the main experiment, mice underwent either 15-day CSS or control handling (CON), followed 2 days later by PAL, 1 day later by PSY, ETH or vehicle (VEH), and 3 days later by PAM testing and then brain collection. Relative to VEH, PSY and ETH led to increased PAM expression as more time spent in f",
-      "date": "2026-09-22",
-      "authors": [
-        "David Ernst Hogg",
-        "Jennifer Romanos",
-        "Jamie Albiez"
-      ],
-      "doi": "10.3389/fphar.2026.1918182"
-    },
-    {
-      "title": "EFFICACY AND SAFETY OF PSILOCYBIN IN TREATMENT-RESISTANT DEPRESSION: A REVIEW",
-      "url": "https://doi.org/10.31435/ijitss.3(51).2026.6573",
-      "source": "OpenAIRE",
-      "abstract": "<jats:p>Major depressive disorder (MDD) is one of the leading causes of disability worldwide. A substantial proportion of patients fail to achieve remission through standard monoaminergic therapies, meeting the clinical criteria for treatment-resistant depression (TRD). TRD is associated with significant clinical morbidity and a profound economic burden on healthcare systems. This review evaluates the clinical efficacy, safety profile, and neurobiological mechanisms of psilocybin, a serotonergic psychedelic, as a targeted intervention for TRD. Current neurobiological evidence indicates that psilocybin, upon conversion to its active metabolite psilocin, acts primarily as a 5-HT2A receptor agonist. This mechanism promotes rapid structural neuroplasticity and modulates the aberrant functional connectivity characteristic of severe depression. Recent randomized clinical trials demonstrate that psilocybin, when administered in controlled settings with psychological support, produces rapid and clinically significant reductions in depressive symptoms. Comparative data indicate that its therapeutic efficacy is at least comparable to standard first-line treatments, such as SSRIs, while frequently offering a faster onset of action. Regarding safety, psilocybin is generally well-tolerated in clinical environments; adverse events are typically mild to moderate and transient. However, the strict requirement for concurrent psychological support and rigorous psychiatric screening highlights ",
-      "date": "2026-09-21",
-      "authors": [
-        "Mateusz Gawin",
-        "Emilia Koziara",
-        "Mateusz Gadzina"
-      ],
-      "doi": "10.31435/ijitss.3(51).2026.6573"
-    },
-    {
-      "title": "Development and Psychometric Validation of the ‘Psychedelic Flourishing Scale’",
-      "url": "https://doi.org/10.31234/osf.io/prmnj_v1",
-      "source": "OpenAIRE",
-      "abstract": "<p>Positive psychological changes following psychedelic experiences are widely studied, yet no validated instrument has been developed specifically to assess the breadth of enduring change that individuals attribute to those experiences. We therefore conducted a two-part programme of research to evaluate an existing measure and to develop and validate a more comprehensive scale. In Part 1, a preliminary psychometric analysis of the 11-item Mindset Questionnaire (MQ) was conducted using data from two psilocybin studies (N = 97). Its items were strongly intercorrelated (mean inter-item r = .63) and predominantly reflected a single, relatively narrow dimension of change. Part 2 followed established scale-development procedures to define the broader construct of psychedelic flourishing and develop the Psychedelic Flourishing Scale (PFS). A three-round Delphi study involving 17 experts established the construct definition and generated a 41-item pool. The PFS was then evaluated in a pre-registered cross-sectional survey of 1,296 adults who reported previous serotonergic (“classic”) psychedelic use. The sample was randomly divided for exploratory and confirmatory factor analyses, with the structure extracted in the exploratory half rather than specified in advance. In the confirmatory subsample, a model comprising five correlated facets showed good fit (RMSEA = .053, CFI = .965) and fitted better than a unidimensional model, although a four-factor model performed similarly. A full-",
-      "date": "2026-09-17",
-      "authors": [
-        "Frederick Pattisson",
-        "Sunjeev Kamboj",
-        "Devon Stoliker"
-      ],
-      "doi": "10.31234/osf.io/prmnj_v1"
+      "doi": "10.3389/fpsyt.2026.1924069"
     }
   ]
 }

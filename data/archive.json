@@ -1,6 +1,168 @@
 {
   "items": [
     {
+      "title": "Triple network connectivity in opioid use disorder and ketamine treatment: an integrative review.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43110524/",
+      "source": "PubMed",
+      "date": "2026-11-27",
+      "authors": [
+        "Verhoeven Merel",
+        "Jenkins Kynah Walston",
+        "Manza Peter"
+      ],
+      "doi": "10.1016/j.nicl.2026.104092",
+      "summary_en": "Integrative review of resting-state fMRI studies examining ketamine's effects on brain networks implicated in opioid use disorder (OUD). Analysis focused on three networks: default mode, central executive, and salience networks. Key finding: reduced salience-default mode connectivity in OUD, which ketamine increases in depression and naturally increases with abstinence, suggesting potential as a recovery marker and therapeutic target.",
+      "notable": false,
+      "notable_reason": null,
+      "study_type": "review",
+      "substances": [
+        "ketamine"
+      ],
+      "added_at": "2026-11-30T19:35:37.968060+00:00"
+    },
+    {
+      "title": "Ultrasonic potentiation of ketamine neuromodulation.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43110117/",
+      "source": "PubMed",
+      "date": "2026-11-30",
+      "authors": [
+        "Roy Kanchan Sinha",
+        "Martinez Payton",
+        "Ewbank Sedona N"
+      ],
+      "doi": "10.1016/j.brs.2026.103272",
+      "summary_en": "Researchers developed SonoKet, ketamine-loaded liposomes activated by focused ultrasound to deliver the anesthetic to specific brain regions in rats. Using advanced chemical analysis, they found that ultrasound-triggered ketamine release produced greater neurotransmitter changes (glutamate, GABA, serotonin, dopamine) than equivalent free ketamine doses, with regional selectivity. This targeted approach may reduce systemic side effects while enhancing ketamine's neuromodulatory effects.",
+      "notable": false,
+      "notable_reason": null,
+      "study_type": "preclinical",
+      "substances": [
+        "ketamine"
+      ],
+      "added_at": "2026-11-30T19:35:37.968060+00:00"
+    },
+    {
+      "title": "Feasibility and tolerability of psilocybin for phantom limb pain",
+      "url": "https://doi.org/10.1016/j.jpain.2026.106404",
+      "source": "OpenAIRE",
+      "date": "2027-01-01",
+      "authors": [
+        "Jon G. Dean",
+        "Ethan Hurwitz",
+        "Timothy Furnish"
+      ],
+      "doi": "10.1016/j.jpain.2026.106404",
+      "summary_en": "Pilot randomized controlled trial (n=9) examined psilocybin feasibility and tolerability for phantom limb pain. Participants received single 25-mg psilocybin dose (n=5) or niacin placebo (n=4) with preparatory and integration sessions. No serious adverse events or suicidality emerged. Transient anxiety, discomfort, and vital sign elevations resolved before discharge. Exploratory data suggested >30% pain reduction trends at 2-4 weeks post-administration.",
+      "notable": false,
+      "notable_reason": null,
+      "study_type": "rct",
+      "substances": [
+        "psilocybin"
+      ],
+      "added_at": "2026-11-30T19:35:37.968060+00:00"
+    },
+    {
+      "title": "Safety in an evolving psychedelic landscape: Knowledge and use of psilocybin safety strategies, resources, and support in a naturalistic oregon sample",
+      "url": "https://doi.org/10.1016/j.psyche.2026.100042",
+      "source": "OpenAIRE",
+      "date": "2026-12-01",
+      "authors": [
+        "Christina Chwyl",
+        "Kim A. Hoffman",
+        "Jason B. Luoma"
+      ],
+      "doi": "10.1016/j.psyche.2026.100042",
+      "summary_en": "A naturalistic study examining psilocybin safety practices among Oregon residents following legal changes. Researchers assessed knowledge and use of harm reduction strategies, safety resources, and support systems in real-world psilocybin use contexts.",
+      "notable": false,
+      "notable_reason": null,
+      "study_type": "observational",
+      "substances": [
+        "psilocybin"
+      ],
+      "added_at": "2026-11-30T19:35:37.968060+00:00"
+    },
+    {
+      "title": "The New Mexico Medical Psilocybin Act and current trends in the United States psychedelic policy",
+      "url": "https://doi.org/10.1016/j.psyche.2026.100043",
+      "source": "OpenAIRE",
+      "date": "2026-12-01",
+      "authors": [
+        "Borbón, Diego"
+      ],
+      "doi": "10.1016/j.psyche.2026.100043",
+      "summary_en": "New Mexico enacted the Medical Psilocybin Act in April 2025, establishing the first statewide regulated medical psilocybin program. Licensed clinicians will provide psilocybin to qualified patients for treatment-resistant depression, PTSD, substance use disorders, and end-of-life care. The program includes producer and clinician licensing, an advisory board, and equity and research funds, with implementation targeted for end of 2026. This policy is situated within broader U.S. psychedelic policy trends including decriminalization, regulated services, and medical programs.",
+      "notable": true,
+      "notable_reason": "First legislated statewide medical psilocybin program in the U.S., representing a major national-level policy milestone beyond decriminalization or unregulated services.",
+      "study_type": "other",
+      "substances": [
+        "psilocybin",
+        "mdma"
+      ],
+      "added_at": "2026-11-30T19:35:37.968060+00:00"
+    },
+    {
+      "title": "The Fireside Database: Large-scale evidence from 25,419 psychedelic support interactions",
+      "url": "https://doi.org/10.1126/sciadv.aeg4737",
+      "source": "OpenAIRE",
+      "date": "2026-10-30",
+      "authors": [
+        "Felix Schoeller",
+        "Marc Santolini",
+        "Dana Xiadani"
+      ],
+      "doi": "10.1126/sciadv.aeg4737",
+      "summary_en": "The Fireside Database presents 25,419 peer support interactions from a US psychedelic support line (April 2021–February 2026). Conducted by 220 trained volunteers, the dataset includes caller satisfaction surveys across five outcome dimensions. Psilocybin was most commonly reported (59.9%), while cannabis showed highest distress rates (47.2%). This resource enables research on psychedelic epidemiology and evidence-based support effectiveness.",
+      "notable": true,
+      "notable_reason": "Large real-world dataset (n=25,419 peer support interactions) with multilevel structure and satisfaction outcomes, addressing evidence gap in nonclinical psychedelic support effectiveness.",
+      "study_type": "observational",
+      "substances": [
+        "psilocybin",
+        "cannabis",
+        "other"
+      ],
+      "added_at": "2026-11-30T19:35:37.968060+00:00"
+    },
+    {
+      "title": "The 'Civilising' of Psychedelics: Pharmaceuticalisation from Below as a Part-Process of American and European Informalisation",
+      "url": "https://doi.org/10.29311/hf.v10i1.5449",
+      "source": "OpenAIRE",
+      "date": "2026-10-30",
+      "authors": [
+        "Michael Dunning",
+        "Jason Hughes",
+        "Hannah Farrimond"
+      ],
+      "doi": "10.29311/hf.v10i1.5449",
+      "summary_en": "The 'Civilising' of Psychedelics: Pharmaceuticalisation from Below as a Part-Process of American and European Informalisation",
+      "notable": false,
+      "notable_reason": null,
+      "study_type": "qualitative",
+      "substances": [
+        "psilocybin",
+        "ibogaine"
+      ],
+      "added_at": "2026-11-30T19:35:37.968060+00:00"
+    },
+    {
+      "title": "Psilocybin, cognitive stability and drinking reduction in co-occurring alcohol use disorder and depression: a pilot secondary analysis of a randomized, placebo-controlled trial",
+      "url": "https://doi.org/10.64898/2026.10.27.26366630",
+      "source": "OpenAIRE",
+      "date": "2026-10-29",
+      "authors": [
+        "Ceyda Sayali",
+        "Eli Weisman",
+        "Frederick S Barrett"
+      ],
+      "doi": "10.64898/2026.10.27.26366630",
+      "summary_en": "Psilocybin, cognitive stability and drinking reduction in co-occurring alcohol use disorder and depression: a pilot secondary analysis of a randomized, placebo-controlled trial",
+      "notable": false,
+      "notable_reason": null,
+      "study_type": "rct",
+      "substances": [
+        "psilocybin"
+      ],
+      "added_at": "2026-11-30T19:35:37.968060+00:00"
+    },
+    {
       "title": "Beyond the substance: A systematic review of psychological treatment frameworks in psychedelic-assisted therapy.",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43107230/",
       "source": "PubMed",

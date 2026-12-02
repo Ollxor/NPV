@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T19:38:09.385539+00:00",
+  "generated_at": "2026-12-02T03:17:52.821112+00:00",
   "items": [
     {
       "title": "Feasibility and tolerability of psilocybin for phantom limb pain",
@@ -63,6 +63,74 @@
         "other"
       ],
       "added_at": "2026-11-02T16:23:16.533919+00:00"
+    },
+    {
+      "title": "Effect of psychedelic therapies on sleep in psychiatric disorders: A systematic review and meta-analysis of randomized clinical trials.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43116541/",
+      "source": "PubMed",
+      "date": "2026-12-01",
+      "authors": [
+        "Dance Gregory",
+        "Wong Stanley",
+        "Rodak Terri"
+      ],
+      "doi": "10.1177/02698811261508006",
+      "summaries": {
+        "en": "Systematic review and meta-analysis of 8 randomized controlled trials examining effects of psychedelics on sleep in psychiatric disorders. Sleep disturbances are common in psychiatric conditions and may worsen symptoms. This analysis synthesized data from trials administering psychedelics to adults with psychiatric diagnoses, measuring sleep outcomes at baseline and post-treatment. Results provide evidence on whether psychedelic-assisted therapy impacts sleep quality.",
+        "sv": "Systematisk översikt och metaanalys av 8 randomiserade kontrollerade studier som undersöker effekten av psykedelika på sömn vid psykiatriska tillstånd. Sömnstörningar är vanliga vid psykiatriska sjukdomar och kan förvärra symtomen. Analysen sammanfattade data från studier där vuxna med psykiatrisk diagnos fick psykedelika med sömnmätningar vid baseline och efter behandling.",
+        "no": "Systematisk oversikt og metaanalyse av 8 randomiserte kontrollerte studier som undersøker effekten av psykedelika på søvn ved psykiatriske lidelser. Søvnforstyrrelser er vanlige ved psykiatriske tilstander og kan forverre symptomene. Analysen inkluderte data fra studier hvor voksne med psykiatrisk diagnose fikk psykedelika med søvnmålinger ved baseline og etter behandling.",
+        "da": "Systematisk oversigt og metaanalyse af 8 randomiserede kontrollerede studier, der undersøger effekten af psykedelika på søvn ved psykiatriske lidelser. Søvnforstyrrelser er almindelige ved psykiatriske tilstande og kan forværre symptomerne. Analysen sammenfattede data fra studier, hvor voksne med psykiatrisk diagnose fik psykedelika med søvnmålinger ved baseline og efter behandling.",
+        "fi": "Systemaattinen katsaus ja meta-analyysi 8:sta satunnaistetuista kontrolloituista tutkimuksista, joissa tutkittiin psykedeelien vaikutusta uneen psykiatrisissa häiriöissä. Unettomuushäiriöt ovat yleisiä psykiatrisissa sairauksissa ja voivat pahentaa oireita. Analyysi sisälsi tietoja tutkimuksista, joissa aikuisille psykiatrisella diagnoosilla annettiin psykedeeleja ja mitattiin unen tuloksia lähtötilanteessa ja hoidon jälkeen.",
+        "is": "Kerfræðileg yfirlit og meta-greining á 8 handahófskenndum samanburðarrannsóknum sem kanna áhrif sáleininga á svefn við geðraskanir. Svefntruflanir eru algengar við geðsjúkdóma og geta versnað einkenni. Greiningin fóstru gögn frá rannsóknum þar sem fullorðnir með geðraskanir fengu sáleinir með svefnmælingum við útgangspunkt og eftir meðferð.",
+        "et": "Süstemaatiline ülevaade ja meta-analüüs 8-st randomiseeritud kontrollitud uuringust, mis uurisid psühhedeelikute mõju unele psühhiaatrilistes häirete puhul. Unehäired on levinud psühhiaatriliste seisundite puhul ja võivad sümptomeid halvendada. Analüüs koondas andmeid uuringutest, kus psühhiaatrilise diagnoosiga täiskasvanuile manustati psühhedeelikuid ja unetulemusi mõõdeti uuringu alguses ja pärast ravi.",
+        "lv": "Sistematisks pārskats un meta-analīze par 8 randomizētiem kontrolētiem pētījumiem, kuros pētīja psihedeliku ietekmi uz miegu psihiatrisko traucējumu gadījumā. Miega traucējumi ir bieži psihiatriskos stāvokļos un var pasliktināt simptomātiku. Analīze apkopoja datus no pētījumiem, kuros pieaugušajiem ar psihiatrisko diagnozi tika ievadīti psihedeliki ar miega rezultātu mērījumiem sākumā un pēc ārstēšanas.",
+        "lt": "Sisteminė apžvalga ir meta-analizė iš 8 atsitiktinių kontroliuojamų tyrimų, kurie tiria psichedelikų poveikį miegui psichiatrinio sutrikimo atveju. Miego sutrikimai yra dažni psichiatrinėse būklėse ir gali pabloginti simptomus. Analizė apibendrina duomenis iš tyrimų, kuriuose suaugusiesiems su psichiatrine diagnože buvo duoti psichedelikai su miego rezultatų matavimu pradžioje ir po gydymo."
+      },
+      "notable": true,
+      "notable_reasons": {
+        "en": "Systematic review and meta-analysis synthesizing sleep outcomes across multiple RCTs of psychedelics for psychiatric disorders; addresses understudied but clinically important secondary outcome.",
+        "sv": "Systematisk översikt och metaanalys som syntetiserar sömnresultat från flera RCT:er av psykedelika för psykiatriska störningar; behandlar en understuderad men kliniskt viktig sekundär slutpunkt.",
+        "no": "Systematisk oversikt og metaanalyse som syntetiserer søvnresultater på tvers av flere RCT-er av psykedelika for psykiatriske lidelser; adresserer en understudert men klinisk viktig sekundær endepunkt.",
+        "da": "Systematisk oversigt og metaanalyse, der syntetiserer søvnresultater på tværs af flere RCT'er af psykedelika til psykiatriske lidelser; behandler en understuderet men klinisk vigtig sekundær endepunkt.",
+        "fi": "Järjestelmällinen katsaus ja metaanalyysi, joka syntetisoi unitulosten useista psykedeliikan RCT-tutkimuksista psykiatrisiin häiriöihin; käsittelee vähäisen tutkimisen saanutta mutta kliinisesti tärkeää sivutulosta.",
+        "is": "Kerfræðileg endurskoðun og gagnasameining sem safnar saman svefnárangri frá mörgum RCT-rannsóknum á sálkinrænum efnum fyrir geðraskanir; tekur á lítið rannsakaðri en klínísk mikilvægri aukaniðurstöðu.",
+        "et": "Süstemaatiline ülevaade ja metaanalüüs, mis süntesiseerib uneepisoodide tulemusi mitmetest psühhedeelikumide RCT-test psühhiaatriliste häirete raviks; käsitleb vähe uuritud, kuid kliiniliselt olulist teisese tulemusmuutujat.",
+        "lv": "Sistemātisks pārskats un metaanalīze, kas sintetizē miega rezultātus vairākas psihedēliku RCT pētījumos psihiatriskiem traucējumiem; risina maz pētītu, bet klīniski nozīmīgu sekundāro iznākumu.",
+        "lt": "Sisteminė apžvalga ir metaanalizė, kurioje sintetinami miego rezultatai keliuose psichodelinių medžiagų RCT tyrimuose dėl psichiatrinių sutrikimų; svarsto mažai studijuotą, tačiau klinikinę reikšmę turintį antrinį rodiklį."
+      },
+      "relevance_score": 4,
+      "study_type": "review",
+      "substances": [
+        "other"
+      ],
+      "added_at": "2026-12-02T03:16:07.112278+00:00"
+    },
+    {
+      "title": "AbbVie Doubles Down: Bretisilocin Advances to Phase 3 as a Single IM Dose Despite Muddied Phase 2 Data",
+      "url": "https://psychedelicalpha.com/news/abbvie-doubles-down-bretisilocin-advances-to-phase-3-as-a-single-im-dose-despite-muddied-phase-2-data/",
+      "source": "Psychedelic Alpha",
+      "date": "2026-12-01",
+      "authors": [],
+      "doi": "",
+      "summaries": {
+        "en": "AbbVie is advancing bretisilocin (formerly GM-2505), a short-acting psychedelic acquired from Gilgamesh Pharmaceuticals, to Phase 3 trials for major depressive disorder despite mixed Phase 2 results. A second cohort study showed the high- and low-dose arms failed to separate statistically at the primary endpoint (Day 14), yet the company proceeds with a single intramuscular dose formulation.",
+        "sv": "AbbVie för bretisilocin (tidigare GM-2505), en kortverkande psykedelikum förvärvat från Gilgamesh Pharmaceuticals, vidare till fas 3-studier för svår depression trots blandade fas 2-resultat. En andra kohort visade att höga och låga doser inte separerades statistiskt vid primär slutpunkt (dag 14), men bolaget fortsätter med en enkeldos-formulering för intramuskulär administration.",
+        "no": "AbbVie fremmer bretisilocin (tidligere GM-2505), et kortvarig psykedelikum anskaffet fra Gilgamesh Pharmaceuticals, til fase 3-studier for alvorlig depresjon til tross for blandede fase 2-resultater. En andre kohort viste at høye og lave doser ikke skilte seg statistisk ved primært endepunkt (dag 14), men selskapet fortsetter med en enkeltdose intramuskulær formulering.",
+        "da": "AbbVie fremfører bretisilocin (tidligere GM-2505), et kortvarigt psykedelikum købt fra Gilgamesh Pharmaceuticals, til fase 3-forsøg for alvorlig depression på trods af blandede fase 2-resultater. En anden kohorte viste, at høje og lave doser ikke skilte sig statistisk ved primært endepunkt (dag 14), men virksomheden fortsætter med en enkeltdosis intramuskulær formulering.",
+        "fi": "AbbVie edistää bretisilosiinia (entinen GM-2505), lyhytvaikutteista psykedeeliä, joka hankittiin Gilgamesh Pharmaceuticalsista, vaiheen 3 tutkimuksiin vakavan masennuksen hoitoon huolimatta sekavista vaiheen 2 tuloksista. Toinen kohortti osoitti, että korkeat ja matalat annokset eivät eronneet tilastollisesti päätetavoitteessa (päivä 14), mutta yritys jatkaa yksittäisen intramuskulaarisen annoksen muodossa.",
+        "is": "AbbVie framfylkir bretisilosín (áður GM-2505), skammtímavirkandi sálkryddjaefni sem keypt var frá Gilgamesh Pharmaceuticals, til 3. fasar rannsókna fyrir alvarlega þunglyndi þrátt fyrir blönduð 2. fasar niðurstöður. Önnur hópur sýndi að há- og lágar skammtir skildu sig ekki tölfræðilega við aðalumsókn (dagur 14), en fyrirtækið heldur áfram með einum vöðva skinni.",
+        "et": "AbbVie viib bretisilosiini (endine GM-2505), lühiajalise toimega psühhedeeliku, mille omandas Gilgamesh Pharmaceuticalsilt, edasi faasi 3 uuringutesse raske depressiooni raviks hoolimata segatulemustega faasi 2 andmetest. Teine kohortigrupp näitas, et kõrged ja madalad annused ei erinenud statistiliselt peamise lõpp-punkti juures (14. päev), kuid ettevõte jätkab üksikannuste intramuskulaarse preparaadiga.",
+        "lv": "AbbVie virzās uz bretisilosīna (bijušais GM-2505), īssstarpības psihedēlika, ko iegādājās no Gilgamesh Pharmaceuticals, fāzi 3 pētījumiem smagas depresijas ārstēšanai neskatoties uz jauktiem fāzes 2 rezultātiem. Otrā kohorta parādīja, ka augstas un zemas devas statistiski neatšķīrās galvenajā pārbaudes punktā (14. diena), tomēr uzņēmums turpina ar vienas devas intramuskulāru formulējumu.",
+        "lt": "AbbVie perkelia bretisilosīną (buvusį GM-2505), trumpalaikį psichedeliką, įsigytą iš Gilgamesh Pharmaceuticals, į 3 fazės tyrimus dėl sunkios depresijos, nepaisant sumaišytų 2 fazės rezultatų. Antroji kohorta parodė, kad aukštos ir žemos dozės statistiškai nesiskyrė pagrindinėje baigtis (14 diena), bet įmonė tęsia vienos dozės intramuskulinę formulę."
+      },
+      "notable": false,
+      "notable_reasons": null,
+      "relevance_score": 4,
+      "study_type": "other",
+      "substances": [
+        "other"
+      ],
+      "added_at": "2026-12-02T03:16:07.112278+00:00"
     },
     {
       "title": "Safety in an evolving psychedelic landscape: Knowledge and use of psilocybin safety strategies, resources, and support in a naturalistic oregon sample",
@@ -1040,6 +1108,37 @@
       "added_at": "2026-11-16T16:12:45.369376+00:00"
     },
     {
+      "title": "Could an empathogen like MDMA help prevent sexual offending?",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43116116/",
+      "source": "PubMed",
+      "date": "2026-11-14",
+      "authors": [
+        "Petridis Petros D",
+        "Strongman Cristie",
+        "Doblin Rick"
+      ],
+      "doi": "10.1016/j.psyche.2026.100048",
+      "summaries": {
+        "en": "Could an empathogen like MDMA help prevent sexual offending?",
+        "sv": "Could an empathogen like MDMA help prevent sexual offending?",
+        "no": "Could an empathogen like MDMA help prevent sexual offending?",
+        "da": "Could an empathogen like MDMA help prevent sexual offending?",
+        "fi": "Could an empathogen like MDMA help prevent sexual offending?",
+        "is": "Could an empathogen like MDMA help prevent sexual offending?",
+        "et": "Could an empathogen like MDMA help prevent sexual offending?",
+        "lv": "Could an empathogen like MDMA help prevent sexual offending?",
+        "lt": "Could an empathogen like MDMA help prevent sexual offending?"
+      },
+      "notable": false,
+      "notable_reasons": null,
+      "relevance_score": 4,
+      "study_type": "other",
+      "substances": [
+        "mdma"
+      ],
+      "added_at": "2026-12-02T03:16:07.112278+00:00"
+    },
+    {
       "title": "Association of Low-Dose Ketamine and Ketamine-Midazolam Administration with Postpartum Depressive Symptoms, Postoperative Pain, and Adverse Events in Cesarean Deliveries Under Spinal Anesthesia.",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43091624/",
       "source": "PubMed",
@@ -1847,129 +1946,6 @@
         "ketamine"
       ],
       "added_at": "2026-11-04T14:45:13.045685+00:00"
-    },
-    {
-      "title": "A multi-institutional investigation of psilocybin's effects on mouse behavior.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42972049/",
-      "source": "PubMed",
-      "date": "2026-11-02",
-      "authors": [
-        "Lu Odilia D",
-        "White Katrina",
-        "Raymond Kendall B"
-      ],
-      "doi": "10.1038/s41593-026-02500-z",
-      "summaries": {
-        "en": "Multi-institutional study examining psilocybin's effects on mouse behavior. Five independent laboratories replicated the same experiments to assess acute and persistent effects of psilocybin (2 mg/kg), addressing reproducibility concerns in psychedelic neuroscience research.",
-        "sv": "Multiinstitutionell studie som undersökte psillocibin-ämnenas effekter på musors beteende. Fem oberoende laboratorier replikerade samma experiment för att bedöma akuta och långvariga effekter av psillocybin (2 mg/kg), och adresserade reproducerbarhetsbekymmer inom psykedelisk neurovetenskap.",
-        "no": "Multiinstitusjonell studie som undersøkte psilocybin-stoffers effekter på museadferd. Fem uavhengige laboratorier replikerte de samme eksperimentene for å vurdere akutte og vedvarende effekter av psilocybin (2 mg/kg), og adresserte reproduserbarhetsproblemer innen psykedelisk nevrovetenskap.",
-        "da": "Multiinstitutionel undersøgelse af psilocibin-stoffers virkninger på musenes adfærd. Fem uafhængige laboratorier replikerede de samme eksperimenter for at vurdere akutte og vedvarende effekter af psilocibin (2 mg/kg) og addresserede reproducerbarheds-bekymringer inden for psykedelisk neurovidenskab.",
-        "fi": "Monilaitoksellinen tutkimus psilo­sybiini-aineiden vaikutuksista hiiren käyttäytymiseen. Viisi itsenäistä laboratorioita toistivat samoja kokeita arvioidakseen psilosybiinin (2 mg/kg) akuutteja ja pitkäkestoisia vaikutuksia ja käsittelivät toistettavuusongelmia psykedeelistä neurotiedettä.",
-        "is": "Rannsókn á mörgum stofnunum sem skoðaði áhrif psílósýbín-efna á hegðun mýsa. Fimm óháðir rannsóknarstofu endurgerðu sömu tilraunir til að meta bráðar og viðvarandi áhrif psílósýbíns (2 mg/kg) og taka á endurframleiðanleika málum í psýkedelískri taugavísindum.",
-        "et": "Mitmeinstitutsiooniline uurimus, mis uuris psülotsibiini-ainete mõjusid hiire käitumisele. Viis sõltumatut laboratoriumit kordas samu katseid, et hinnata psülotsibiini (2 mg/kg) ägeda ja püsiva toimega ning käsitleda reprodutseeritavuse probleeme psühhedeelikute neuroteaduses.",
-        "lv": "Daudzinstitūciju pētījums, kas pētīja psilocibiīna vielu ietekmi uz peles uzvedību. Pieci neatkarīgi laboratoriji atkārtoja identiskus eksperimentus, lai novērtētu psilocibiīna (2 mg/kg) akūtās un ilgstošās ietekmes un risinātu reproducējamības problēmas psihedeliku neuroziņātnē.",
-        "lt": "Daugiainstitucinė studija, kurioje buvo tiriamas psilocibino medžiagos poveikis pelės elgsenai. Penkios nepriklausomos laboratorijos pakartojo tuos pačius eksperimentus, siekdamos įvertinti psilocibino (2 mg/kg) ūmius ir ilgalaikius efektus bei spręsti reprodukcinio pagrindo problemas psichedelinių medžiagų neurobiologijoje."
-      },
-      "notable": true,
-      "notable_reasons": {
-        "en": "Multi-institutional collaborative study addressing reproducibility crisis in preclinical psychedelic research, establishing reliability of behavioral effects across five independent laboratories.",
-        "sv": "Fleminstitutionell samarbetsstudie som hanterar reproducerbarhetskrisen inom preklinisk psykedelisk forskning och etablerar tillförlitligheten för beteendepåverkan över fem oberoende laboratorier.",
-        "no": "Multi-institusjonell samarbeidsstudie som adresserer reproducerbarhetsskrisen i preklinisk psykedelisk forskning, og etablerer pålitelighet av atferdsmessige effekter på tvers av fem uavhengige laboratorier.",
-        "da": "Multi-institutionel samarbejdsstudie, der behandler reproducerbarheds-krisen inden for preklinisk psykedelisk forskning og etablerer pålidelighed af adfærdsmæssige effekter på tværs af fem uafhængige laboratorier.",
-        "fi": "Moninstitutionaalinen yhteistutkimus, joka käsittelee toistettavuuskriisiä prekliinisessä psykedeelisen tutkimuksessa ja vahvistaa käyttäytymisen vaikutusten luotettavuuden viidessä riippumattomassa laboratoriossa.",
-        "is": "Fjörinstitúsjonleg samstarfsrannsókn sem fjallar um endurkoma krísið í forklínískum sykadelískum rannsóknum og staðfestir áreiðanleika hegðunaráhrifa yfir fimm óháðum rannsóknastofum.",
-        "et": "Mitme asutuse koostöö uuringus, mis käsitleb paljundamiskriisi prekliinilises psühhedeelilises uuringus ja kinnitab käitumismõjude usaldusväärsust viies sõltumatus laboris.",
-        "lv": "Vairāku iestāžu sadarbības pētījums, kurā risināta reproducējamības krīze prekliniskajos psihedēliskajos pētījumos un konstatēta uzvedības efektu ticamība piecās neatkarīgās laboratorijās.",
-        "lt": "Daugiainstitucinis bendradarbiavimo tyrimas, kuriame sprendžiama reproduktyvumo krizė preklininiuose psichedelinių medžiagų tyrimuose, nustatant elgesio efektų patikimumą penkiose nepriklausomose laboratorijose."
-      },
-      "relevance_score": 4,
-      "study_type": "preclinical",
-      "substances": [
-        "psilocybin"
-      ],
-      "added_at": "2026-11-03T14:30:15.249951+00:00"
-    },
-    {
-      "title": "Usona Files Psilocybin for Depression NDA as Race With Compass Tightens",
-      "url": "https://psychedelicalpha.com/news/usona-files-psilocybin-for-depression-nda-as-race-with-compass-tightens/",
-      "source": "Psychedelic Alpha",
-      "date": "2026-11-02",
-      "authors": [],
-      "doi": "",
-      "summaries": {
-        "en": "Usona Institute, a nonprofit psychedelic research organization, has submitted a new drug application (NDA) to the FDA for its psilocybin candidate treating major depressive disorder. This marks the second psychedelic NDA under FDA review, intensifying the competitive landscape with other developers like Compass Pathways.",
-        "sv": "Usona Institute, en ideell organisation för psykedelisk forskning, har skickat in en ansökan om nytt läkemedel (NDA) till FDA för sin psilocybin-kandidat mot allvarlig depression. Detta är den andra psykedelisk-ansökan under FDA-granskning och skärper konkurrensen med aktörer som Compass Pathways.",
-        "no": "Usona Institute, en ideell organisasjon for psykedelisk forskning, har sendt inn en ny legemiddelsøknad (NDA) til FDA for sin psilocybin-kandidat mot alvorlig depresjon. Dette er den andre psykedelisk-søknaden under FDA-gjennomgang, noe som intensiverer konkurransen med andre utviklere som Compass Pathways.",
-        "da": "Usona Institute, en nonprofitorganisation for psykedelisk forskning, har indgivet en ny lægemiddelansøgning (NDA) til FDA for sin psilocybin-kandidat mod alvorlig depression. Dette er anden psykedelisk-ansøgning under FDA's gennemgang og intensiverer konkurrencen med andre udvikler som Compass Pathways.",
-        "fi": "Usona Institute, psykedelisten tutkimuksen voittoa tavoittelematon organisaatio, on jättänyt uuden lääkehakemuksen (NDA) FDA:lle psilosybiini-ehdokkaalle vakavan masennuksen hoitoon. Tämä on toinen psykedeliikka-hakemus FDA:n tarkasteltavana ja kiristää kilpailua muiden kehittäjien, kuten Compass Pathwaysin, kanssa.",
-        "is": "Usona Institute, sem er sjálfseignarstofnun fyrir rannsóknir á sálfræðilegum áhrifum, hefur sent inn nýja lyfjaumsókn (NDA) til FDA fyrir psilósýbín-frambjóðanda gegn alvarlegri þunglyndi. Þetta er önnur sálfræðileg-umsókn til skoðunar hjá FDA og eykur samkeppni við aðra framreiðendur eins og Compass Pathways.",
-        "et": "Usona Institute, mittetulunduslik psühhedeelikute teadusuuringute organisatsioon, on esitanud FDA-le uue ravimi taotluse (NDA) oma psilotsibiini kandidaadi kohta raskete depressiooniruiguste raviks. See on teine psühhedeelikuid puudutav taotlus FDA järelevalve all ning intensiivistab konkurentsi muude arendajatega nagu Compass Pathways.",
-        "lv": "Usona Institute, psihedēliku zinātnes pētniecības bezpeļņas organizācija, ir iesniegusi Amerikas Pārtikas un zāļu administrācijai (FDA) jaunu medikamenta pieteikumu (NDA) par savu psilocibiīna kandidātu smagas depresijas ārstēšanai. Šis ir otrais psihedēliku medikamenta pieteikums FDA pārskatīšanai un pastiprina konkurenci ar citiem izstrādātājiem, piemēram, Compass Pathways.",
-        "lt": "Usona Institute, nepelno siekianti psichedelinės mokslo tyrimų organizacija, pateikė Amerikos maisto ir vaistų administracijai (FDA) naują vaisto paraišką (NDA) savo psilocibino kandidatui, skirtam giliai depresijai gydyti. Tai yra antroji psichedelinė medikamento paraiška, kurią peržiūri FDA, ir sustiprėja konkurenciją su kitais kuriančiais subjektais, tokiais kaip Compass Pathways."
-      },
-      "notable": true,
-      "notable_reasons": {
-        "en": "FDA NDA submission for psilocybin in major depressive disorder represents a significant regulatory milestone in psychedelic drug development.",
-        "sv": "FDA NDA-inlämning för psilocybin vid svår depression utgör en betydande regulatorisk milstolpe inom psykedelisk läkemedelsutveckling.",
-        "no": "FDA NDA-innlevering for psilocybin ved major depressiv lidelse representerer en betydelig regulatorisk milepæl i psykedalisk legemiddelutvikling.",
-        "da": "FDA NDA-indleveringen for psilocybin ved major depressiv lidelse repræsenterer en betydelig regulatorisk milepæl inden for psykedelisk lægemiddeludvikling.",
-        "fi": "FDA NDA -hakemuksen jättäminen psilosybiinille suuressa masennushäiriössä edustaa merkittävää sääntelyä edistävää virstanpylvästä psykedeelisen lääkkeiden kehityksessä.",
-        "is": "FDA NDA-skil fyrir psilosybín við alvarlegri þunglyndi táknar mikilvæga eftirlitsáfanga í þróun sáleinörvandi lyfja.",
-        "et": "FDA NDA-i esitamine psilotsübiini jaoks raskes depressioonihäires on oluline regulatiivne verstapost psühhedeelilistest uimastite arendamisel.",
-        "lv": "FDA NDA iesniegšana psilocibīnam smagai depresijas traucējumiem ir nozīmīga normatīvā starpstacija psihedelisko zāļu attīstībā.",
-        "lt": "FDA NDA pateikimas psilocibinui esant sunkiam depresijos sutrikimui reiškia reikšmingą reguliacinį etapą psichedelinių medžiagų plėtojimui."
-      },
-      "relevance_score": 4,
-      "study_type": "other",
-      "substances": [
-        "psilocybin"
-      ],
-      "added_at": "2026-11-02T16:23:16.533919+00:00"
-    },
-    {
-      "title": "Subacute and long-term changes in cognitive functioning after administration of classic psychedelics, MDMA and ketamine: A systematic review of clinical and preclinical evidence",
-      "url": "https://doi.org/10.1016/j.neubiorev.2026.106911",
-      "source": "OpenAIRE",
-      "date": "2026-11-01",
-      "authors": [
-        "Catherine Kelly",
-        "Bart J. Cooley",
-        "Lilith Zeng"
-      ],
-      "doi": "10.1016/j.neubiorev.2026.106911",
-      "summaries": {
-        "en": "Systematic review of 67 studies (47 clinical, 20 preclinical) examining subacute and long-term cognitive effects of classic psychedelics, MDMA, and ketamine. Psilocybin showed most consistent evidence of improved cognitive flexibility and attention. Ketamine demonstrated broader cognitive enhancement with heterogeneous findings. LSD, DMT showed no consistent changes; MDMA caused transient impairments resolving within days. Improvements more prominent in psychiatric populations. Methodological limitations restrict confidence in current evidence.",
-        "sv": "Systematisk granskning av 67 studier (47 kliniska, 20 prekliniska) som undersöker subakuta och långsiktiga kognitiva effekter av klassiska psykedelika, MDMA och ketamin. Psilocibin visade mest konsistent evidens för förbättrad kognitiv flexibilitet och uppmärksamhet. Ketamin visade bredare kognitiv förbättring med heterogena fynd. LSD, DMT visade ingen konsistent förändring; MDMA orsakade övergående försämringar som löste sig inom dagar. Förbättringar mer framträdande i psykiatriska populationer. Metodologiska begränsningar begränsar konfidensen.",
-        "no": "Systematisk gjennomgang av 67 studier (47 kliniske, 20 prekliniske) som undersøker subakutte og langsiktige kognitive effekter av klassiske psykedelia, MDMA og ketamin. Psilocybin viste mest konsistent evidens for forbedret kognitiv fleksibilitet og oppmerksomhet. Ketamin viste bredere kognitiv forbedring med heterogene funn. LSD og DMT viste ingen konsistent endring; MDMA forårsaket forbigående svekking som løste seg innen dager. Forbedringer mer fremtredende i psykiatriske populasjoner. Metodologiske begrensninger reduserer tilliten til funn.",
-        "da": "Systematisk gennemgang af 67 studier (47 kliniske, 20 præ-kliniske) der undersøger subakutte og langvarige kognitive effekter af klassiske psykedelika, MDMA og ketamin. Psilocybin viste mest konsistent evidens for forbedret kognitiv fleksibilitet og opmærksomhed. Ketamin viste bredere kognitiv forbedring med heterogene resultater. LSD og DMT viste ingen konsistent ændring; MDMA forårsakede forbigående svækkelser som blev løst inden for dage. Forbedringer mere fremtrædende i psykiatriske populationer. Metodologiske begrænsninger begrænser tilliden til funnene.",
-        "fi": "Systemaattinen katsaus 67 tutkimukseen (47 kliinistä, 20 prekliinistä), joissa tutkittiin psykedeelejä, MDMA:ta ja ketamiinia subakuuttien ja pitkäaikaisten kognitiivisten vaikutusten osalta. Psilosybiini osoitti johdonmukaisimman näytön kognitiivisen joustavuuden ja huomion paranemisesta. Ketamiini osoitti laajempaa kognitiivista parantumista heterogeenisillä tuloksilla. LSD ja DMT eivät osoittaneet johdonmukaisia muutoksia; MDMA aiheutti väliaikaisia heikentymisiä, jotka palautuivat päivien kuluessa. Parannukset näkyvämpiä psykiatrisissa populaatioissa. Metodologiset rajoitukset vähentävät tulosten luotettavuutta.",
-        "is": "Kerfræðileg endurskoðun 67 rannsókna (47 klínískar, 20 fyrir-klínískar) um undirskerta og langtíma vitræna áhrif sálkikra lyfja, MDMA og ketamín. Psílosýbín sýndi stöðugasta sönnunargögn fyrir bættri vitræn sveigjanleika og athygli. Ketamín sýndi víðtækari vitræna batna með ótilheyrandi niðurstöðum. LSD og DMT sýndu engar stöðugar breytingar; MDMA olli bráðum skerðingum sem losnaðist innan daga. Bettir árangur meira áberandi í geðheilbrigðis hópum. Aðferðafræðilegar takmarkanir draga úr trausti á niðurstöðum.",
-        "et": "Süstemaatiline ülevaade 67 uuringust (47 kliinilised, 20 prekliinilised) klassikaliste psühhedeelike, MDMA ja ketamiini subakuutsete ja pikaajaliste kognitiivsete mõjude kohta. Psilotsiibiin näitas järjekindlaimat tõestust kognitiivse paindlikkuse ja tähelepanu paranemise kohta. Ketamiin näitas laiapõhjalist kognitiivset paranemist heterogeemsete tulemustega. LSD ja DMT ei näidanud järjekindlaid muutusi; MDMA põhjustas siirduvaid halvenemisi, mis taandusid päevade jooksul. Paranemine rohkem väljendunud psühhiaatrilistes populatsioonides. Metoodikaosed piiravad tulemuste usaldusväärsust.",
-        "lv": "Sistemātisks pārskats par 67 pētījumiem (47 klīniskiem, 20 prekliniskiem), kuros pētīti klasiskie psihedeliki, MDMA un ketamīns, lai noskaidrotu subakūtos un ilgtermiņa kognitīvos efektus. Psilocibinam bija viskonsekvences pierādījumi kognitīvās elastības un uzmanības uzlabošanai. Ketamīns parādīja plašāku kognitīvo uzlabojumu ar heterogēniem rezultātiem. LSD un DMT neparādīja konsekventus izmaiņas; MDMA izraisīja pārejošus traucējumus, kas izzuda dienu laikā. Uzlabojumi izteiktāki psihiatriskajās populācijās. Metodiskie ierobežojumi samazina rezultātu ticamību.",
-        "lt": "Sisteminė 67 tyrimų (47 klinikinių, 20 preklinikiinių) apžvalga, kurioje analizuoti psichedelikai, MDMA ir ketaminas bei jų subakutiniai ir ilgalaikiai pažintiniai poveikiai. Psilocibinas parodė nuosekliausius įrodymus pažintinio lankstumo ir dėmesio pagerinimui. Ketaminas parodė platesnį pažintinį pagerinimą su nevienodais rezultatais. LSD ir DMT neparrodė nuoseklių pokyčių; MDMA sukėlė laikinuosius sutrikimuose, kurie išnyko per kelias dienas. Pagerinimas ryškesnis psichiatrinio ligo populiacijose. Metodologiniai apribojimai sumažina rezultatų patikimumą."
-      },
-      "notable": true,
-      "notable_reasons": {
-        "en": "Systematic review across 67 studies (47 clinical, 20 preclinical) integrating evidence on neuroplasticity and cognition across multiple psychedelic compounds with direct psychiatric implications.",
-        "sv": "Systematisk genomgång av 67 studier (47 kliniska, 20 prekliniska) som integrerar evidens om neuroplasticitet och kognition över flera psykedeliska föreningar med direkta psykiatriska implikationer.",
-        "no": "Systematisk gjennomgang av 67 studier (47 kliniske, 20 prekliniske) som integrerer evidens om neuroplastisitet og kognisjon på tvers av flere psykedeliske forbindelser med direkte psykiatriske implikasjoner.",
-        "da": "Systematisk oversigt over 67 studier (47 kliniske, 20 prekliniske) som integrerer evidens om neuroplasticitet og kognition på tværs af flere psykedeliske forbindelser med direkte psykiatriske implikationer.",
-        "fi": "Systemaattinen katsaus 67 tutkimukseen (47 kliinistä, 20 prekliinistä), joka integroi näyttöä neuroplastisuudesta ja kognitiosta useiden psykedeelistä yhdisteiden välillä suorien psykiatristen vaikutusten kanssa.",
-        "is": "Kerfbundin endurskoðun á 67 rannsóknum (47 klínískar, 20 forklinískar) sem samþætir sönnunargögn um taugakjarna plasticitet og hugsun á mörgum huglægum efnum með beinum geðlækningarlegum afleiðingum.",
-        "et": "Süstemaatiline ülevaade 67 uuringust (47 kliinilised, 20 prekliinilised), mis integreerib tõendeid neuroplastitoorsuse ja kognitsiooni kohta mitme psühhedeelse ühendi lõikes otseste psühhiaatrilise tähendusega.",
-        "lv": "Sistemātisks pārskats pāri 67 pētījumiem (47 klīniskiem, 20 preklīniskiem), kas integrē pierādījumus par neuroplastitāti un kogniciju vairākiem psihedeliskajiem savienojumiem ar tiešām psihiatriskām sekām.",
-        "lt": "Sistemingas 67 tyrimų (47 klinikinių, 20 preklinikinių) apžvalga, integruojanti neuroplastiškumo ir pažinimo įrodymus keliems psichedeliniams junginiams su tiesioginėmis psichiatrines implikacijas."
-      },
-      "relevance_score": 5,
-      "study_type": "review",
-      "substances": [
-        "psilocybin",
-        "lsd",
-        "mdma",
-        "ketamine",
-        "other"
-      ],
-      "added_at": "2026-11-05T14:51:05.264252+00:00"
     }
   ]
 }

@@ -1,6 +1,109 @@
 {
   "items": [
     {
+      "title": "Psychedelics and Psychedelic-Inspired Compounds for Substance Use Disorders: Are We Treating the Disease or Opening a Learning Window?",
+      "url": "https://doi.org/10.3390/brainsci16111184",
+      "source": "OpenAIRE",
+      "date": "2026-10-29",
+      "authors": [
+        "Adela G. Buciuc",
+        "Mark S. Gold",
+        "Brian Fuehrlein"
+      ],
+      "doi": "10.3390/brainsci16111184",
+      "summary_en": "This review examines whether psychedelics treat substance use disorders or create temporary brain states enabling learning and recovery. Evaluating psilocybin, ketamine, ibogaine and others across animal and human studies, strongest evidence supports psilocybin for tobacco and alcohol use disorders, though data remains limited. Relapse prevention mechanisms vary by compound and disorder. Risk profiles differ: ibogaine poses cardiotoxicity; ketamine carries reinforcing and organ toxicity risks. Neuroplasticity represents potential, not guaranteed outcome.",
+      "notable": true,
+      "notable_reason": "Comprehensive review synthesizing translational evidence (cellular mechanisms, animal models, human RCT data) across multiple compounds and addiction phenotypes, with explicit analysis of clinical trial discordance and risk profiles.",
+      "study_type": "review",
+      "substances": [
+        "psilocybin",
+        "lsd",
+        "mdma",
+        "ketamine",
+        "ayahuasca",
+        "ibogaine",
+        "mescaline",
+        "other"
+      ],
+      "added_at": "2026-12-02T03:16:07.112278+00:00"
+    },
+    {
+      "title": "Effect of psychedelic therapies on sleep in psychiatric disorders: A systematic review and meta-analysis of randomized clinical trials.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43116541/",
+      "source": "PubMed",
+      "date": "2026-12-01",
+      "authors": [
+        "Dance Gregory",
+        "Wong Stanley",
+        "Rodak Terri"
+      ],
+      "doi": "10.1177/02698811261508006",
+      "summary_en": "Systematic review and meta-analysis of 8 randomized controlled trials examining effects of psychedelics on sleep in psychiatric disorders. Sleep disturbances are common in psychiatric conditions and may worsen symptoms. This analysis synthesized data from trials administering psychedelics to adults with psychiatric diagnoses, measuring sleep outcomes at baseline and post-treatment. Results provide evidence on whether psychedelic-assisted therapy impacts sleep quality.",
+      "notable": true,
+      "notable_reason": "Systematic review and meta-analysis synthesizing sleep outcomes across multiple RCTs of psychedelics for psychiatric disorders; addresses understudied but clinically important secondary outcome.",
+      "study_type": "review",
+      "substances": [
+        "other"
+      ],
+      "added_at": "2026-12-02T03:16:07.112278+00:00"
+    },
+    {
+      "title": "Could an empathogen like MDMA help prevent sexual offending?",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43116116/",
+      "source": "PubMed",
+      "date": "2026-11-14",
+      "authors": [
+        "Petridis Petros D",
+        "Strongman Cristie",
+        "Doblin Rick"
+      ],
+      "doi": "10.1016/j.psyche.2026.100048",
+      "summary_en": "Could an empathogen like MDMA help prevent sexual offending?",
+      "notable": false,
+      "notable_reason": null,
+      "study_type": "other",
+      "substances": [
+        "mdma"
+      ],
+      "added_at": "2026-12-02T03:16:07.112278+00:00"
+    },
+    {
+      "title": "AbbVie Doubles Down: Bretisilocin Advances to Phase 3 as a Single IM Dose Despite Muddied Phase 2 Data",
+      "url": "https://psychedelicalpha.com/news/abbvie-doubles-down-bretisilocin-advances-to-phase-3-as-a-single-im-dose-despite-muddied-phase-2-data/",
+      "source": "Psychedelic Alpha",
+      "date": "2026-12-01",
+      "authors": [],
+      "doi": "",
+      "summary_en": "AbbVie is advancing bretisilocin (formerly GM-2505), a short-acting psychedelic acquired from Gilgamesh Pharmaceuticals, to Phase 3 trials for major depressive disorder despite mixed Phase 2 results. A second cohort study showed the high- and low-dose arms failed to separate statistically at the primary endpoint (Day 14), yet the company proceeds with a single intramuscular dose formulation.",
+      "notable": false,
+      "notable_reason": null,
+      "study_type": "other",
+      "substances": [
+        "other"
+      ],
+      "added_at": "2026-12-02T03:16:07.112278+00:00"
+    },
+    {
+      "title": "Evaluating transportability failures of electronic health record-based risk models for treatment-resistant depression.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43113716/",
+      "source": "PubMed",
+      "date": "2026-08-20",
+      "authors": [
+        "Walsh Colin G",
+        "Ripperger Michael",
+        "McCoy Thomas H"
+      ],
+      "doi": "10.1038/s41746-026-03095-2",
+      "summary_en": "Study of three US health systems (2004-2022) examined why predictive models for treatment-resistant depression fail to transfer between clinical sites. Using electronic health records and machine learning, researchers found poor performance across institutions (C-statistics 0.51-0.65). Key barriers: outcome heterogeneity, data biases, and site-level variations. Results suggest additional data sources beyond medical records needed for clinically useful prediction.",
+      "notable": false,
+      "notable_reason": null,
+      "study_type": "observational",
+      "substances": [
+        "ketamine"
+      ],
+      "added_at": "2026-12-02T03:16:07.112278+00:00"
+    },
+    {
       "title": "Triple network connectivity in opioid use disorder and ketamine treatment: an integrative review.",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43110524/",
       "source": "PubMed",

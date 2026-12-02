@@ -3,13 +3,13 @@
     "PubMed": {
       "error_streak": 0,
       "zero_streak": 0,
-      "last_ok": "2026-11-30",
+      "last_ok": "2026-12-02",
       "alerted": false,
       "last_error": ""
     },
     "Semantic Scholar": {
       "error_streak": 0,
-      "zero_streak": 150,
+      "zero_streak": 151,
       "last_ok": "",
       "alerted": false,
       "last_error": ""
@@ -17,38 +17,38 @@
     "Psychedelic Alpha": {
       "error_streak": 0,
       "zero_streak": 0,
-      "last_ok": "2026-11-30",
+      "last_ok": "2026-12-02",
       "alerted": false,
       "last_error": ""
     },
     "DiVA": {
-      "error_streak": 0,
-      "zero_streak": 0,
-      "last_ok": "2026-11-30",
-      "alerted": false,
-      "last_error": ""
-    },
-    "Europe PMC": {
       "error_streak": 1,
       "zero_streak": 1,
-      "last_ok": "2026-11-29",
+      "last_ok": "2026-11-30",
       "alerted": false,
-      "last_error": "HTTPSConnectionPool(host='www.ebi.ac.uk', port=443): Read timed out. (read timeout=20)"
+      "last_error": "HTTPSConnectionPool(host='www.diva-portal.org', port=443): Max retries exceeded with url: /smash/export.jsf?format=atom&query=psilocybin+OR+psykedelika&aq=%5B%5B%5D%5D&aq2=%5B%5B%5D%5D&aqe=%5B%5D&noOfRows=10&sortOrder=dateSort_sort_desc&onlyFullText=false&sf=all (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.diva-portal.org', port=443) at 0x7ed56394c350>, 'Connection to www.diva-portal.org timed out. (connect timeout=20)'))"
+    },
+    "Europe PMC": {
+      "error_streak": 0,
+      "zero_streak": 0,
+      "last_ok": "2026-12-02",
+      "alerted": false,
+      "last_error": ""
     },
     "EU Clinical Trials Register": {
       "error_streak": 0,
       "zero_streak": 0,
-      "last_ok": "2026-11-30",
+      "last_ok": "2026-12-02",
       "alerted": false,
       "last_error": ""
     },
     "OpenAIRE": {
       "error_streak": 0,
       "zero_streak": 0,
-      "last_ok": "2026-11-30",
+      "last_ok": "2026-12-02",
       "alerted": false,
       "last_error": ""
     }
   },
-  "last_updated": "2026-11-30T18:19:19.717718+00:00"
+  "last_updated": "2026-12-02T01:09:12.029813+00:00"
 }

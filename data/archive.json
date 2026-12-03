@@ -1,6 +1,126 @@
 {
   "items": [
     {
+      "title": "Pharmacological Inhibition of MAPK Signaling Attenuates LSD-Induced Hallucinogenic-like Effects and Differentially Modulates Persistent Behavioral and Structural Plasticity in Mice.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43124893/",
+      "source": "PubMed",
+      "date": "2026-11-23",
+      "authors": [
+        "Maltman Jessica L",
+        "Fiorillo Michael",
+        "Kozlenkov Alexey"
+      ],
+      "doi": "10.1021/acschemneuro.6c00716",
+      "summary_en": "Mouse study investigating LSD's effects via the MAPK/ERK signaling pathway. MEK inhibitor SL327 dose-dependently reduced acute hallucinogenic-like responses and immediate early gene expression in frontal cortex, but did not prevent tolerance to repeated LSD. SL327 blocked LSD's delayed antidepressant-like effect in forced-swim test at 7 days, while LSD produced persistent dendritic spine remodeling independent of MAPK inhibition.",
+      "notable": false,
+      "notable_reason": null,
+      "study_type": "preclinical",
+      "substances": [
+        "lsd",
+        "psilocybin"
+      ],
+      "added_at": "2026-12-03T07:58:35.182427+00:00"
+    },
+    {
+      "title": "Rapid antidepressant effects of anesthetic and perioperative drugs: mechanisms, clinical evidence, and translational boundaries.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43121772/",
+      "source": "PubMed",
+      "date": "2026-11-17",
+      "authors": [
+        "Wang Xinyi",
+        "Ma Jinqi",
+        "Ren Shujun"
+      ],
+      "doi": "10.3389/fpsyt.2026.1995965",
+      "summary_en": "Rapid antidepressant effects of anesthetic and perioperative drugs: mechanisms, clinical evidence, and translational boundaries.",
+      "notable": false,
+      "notable_reason": null,
+      "study_type": "review",
+      "substances": [
+        "ketamine"
+      ],
+      "added_at": "2026-12-03T07:58:35.182427+00:00"
+    },
+    {
+      "title": "When conviction borrows the authority of evidence: psychedelics deserve better.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43126009/",
+      "source": "PubMed",
+      "date": "2026-12-02",
+      "authors": [
+        "Bayle Franck J"
+      ],
+      "doi": "10.1016/j.drugpo.2026.105637",
+      "summary_en": "Opinion piece examining how psychedelics research may conflate personal conviction with scientific evidence. The article argues that the field requires more rigorous methodology and critical evaluation to maintain scientific credibility and avoid overstating therapeutic potential.",
+      "notable": false,
+      "notable_reason": null,
+      "study_type": "other",
+      "substances": [
+        "other"
+      ],
+      "added_at": "2026-12-03T07:58:35.182427+00:00"
+    },
+    {
+      "title": "Endogenous Metabolite-Mediated Alterations of Drug Ion Intensity in Electrospray Ionization across LC-ESI-MS and DESI-MSI.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43124981/",
+      "source": "PubMed",
+      "date": "2026-11-24",
+      "authors": [
+        "Morshina Anna",
+        "Eliassaf Alexandra",
+        "Lotan Amit"
+      ],
+      "doi": "10.1021/acs.analchem.6c04639",
+      "summary_en": "Study using LC-ESI-MS and DESI-MSI to investigate how endogenous metabolites affect ionization signals of four hallucinogens (DMT, 5-MeO-DMT, cocaine, ketamine) in mouse tissues. Signal intensity varied significantly by analyte and tissue type. LC-ESI-MS showed predominant signal reduction in urine but enhancement in cortical tissue. DESI-MSI revealed strongest attenuation in brain tissue. Trimethylglycine and stachydrine were identified as DMT signal suppressors, with implications for analytical accuracy in psychedelic drug quantification.",
+      "notable": false,
+      "notable_reason": null,
+      "study_type": "preclinical",
+      "substances": [
+        "ketamine",
+        "other"
+      ],
+      "added_at": "2026-12-03T07:58:35.182427+00:00"
+    },
+    {
+      "title": "A scoping review of the therapeutic efficacy and safety of combined repetitive Transcranial Magnetic Stimulation (rTMS) and ketamine for treatment-resistant depression.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43123840/",
+      "source": "PubMed",
+      "date": "2026-12-02",
+      "authors": [
+        "Owusu Ernest",
+        "Nkire Nnamdi",
+        "Orimalade Funto"
+      ],
+      "doi": "10.1371/journal.pmen.0000763",
+      "summary_en": "Scoping review of 7 studies examining combined rTMS and ketamine for treatment-resistant depression. Analysis indicates this combined intervention may reduce depressive symptoms, improve clinical scale scores, decrease suicidal ideation, and enhance psychosocial functioning, with no significant adverse effects reported. Offers a promising approach for TRD cases unresponsive to standard antidepressants.",
+      "notable": false,
+      "notable_reason": null,
+      "study_type": "review",
+      "substances": [
+        "ketamine"
+      ],
+      "added_at": "2026-12-03T07:58:35.182427+00:00"
+    },
+    {
+      "title": "Pharmacological Management of Anorexia Nervosa: Current and Emerging Strategies.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43123447/",
+      "source": "PubMed",
+      "date": "2026-12-02",
+      "authors": [
+        "Pinson Claire",
+        "Frank Guido K W"
+      ],
+      "doi": "10.1007/s40263-026-01355-z",
+      "summary_en": "Anorexia nervosa remains a severe psychiatric disorder with high mortality and no approved pharmacological treatment. This narrative review examines traditional agents (antidepressants, antipsychotics, anxiolytics) showing limited efficacy, alongside emerging interventions including ketamine, psilocybin, metreleptin, and cannabidiol targeting distinct neurobiological mechanisms. Evidence supports multimodal approaches addressing fear conditioning, dopamine circuits, and metabolic pathways, with future directions emphasizing personalized medicine.",
+      "notable": false,
+      "notable_reason": null,
+      "study_type": "review",
+      "substances": [
+        "psilocybin",
+        "ketamine"
+      ],
+      "added_at": "2026-12-03T07:58:35.182427+00:00"
+    },
+    {
       "title": "Psychedelics and Psychedelic-Inspired Compounds for Substance Use Disorders: Are We Treating the Disease or Opening a Learning Window?",
       "url": "https://doi.org/10.3390/brainsci16111184",
       "source": "OpenAIRE",

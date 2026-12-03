@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T03:17:52.821112+00:00",
+  "generated_at": "2026-12-03T08:00:12.903131+00:00",
   "items": [
     {
       "title": "Feasibility and tolerability of psilocybin for phantom limb pain",
@@ -63,6 +63,97 @@
         "other"
       ],
       "added_at": "2026-11-02T16:23:16.533919+00:00"
+    },
+    {
+      "title": "When conviction borrows the authority of evidence: psychedelics deserve better.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43126009/",
+      "source": "PubMed",
+      "date": "2026-12-02",
+      "authors": [
+        "Bayle Franck J"
+      ],
+      "doi": "10.1016/j.drugpo.2026.105637",
+      "summaries": {
+        "en": "Opinion piece examining how psychedelics research may conflate personal conviction with scientific evidence. The article argues that the field requires more rigorous methodology and critical evaluation to maintain scientific credibility and avoid overstating therapeutic potential.",
+        "sv": "Debattartikel som granskar hur psykedelikaforskningen kan blanda personlig övertygelse med vetenskapliga bevis. Artikeln argumenterar för att området behöver strängare metodik och kritisk värdering för att behålla vetenskaplig trovärdighet.",
+        "no": "Kronikk som undersøker hvordan psykedelikaforskning kan blande personlig overbevisning med vitenskaplige bevis. Artikkelen argumenterer for at feltet trenger strengere metodologi og kritisk evaluering for å opprettholde vitenskaplig kredibilitet.",
+        "da": "Debatindlæg som undersøger, hvordan psykedelika-forskning kan blande personlig overbevisning med videnskabelige beviser. Artiklen argumenterer for, at området har brug for strengere metode og kritisk vurdering for at bevare videnskabelig troværdighed.",
+        "fi": "Mielipidekirjoitus, jossa tutkitaan, kuinka psykedeeliforsking voi sekoittaa henkilökohtaisen vakaumuksen tieteellisiin todisteisiin. Artikkeli väittää, että alalla tarvitaan tiukempaa metodologiaa ja kriittistä arviointia tieteellisen uskottavuuden säilyttämiseksi.",
+        "is": "Sálargóð sem rannsakar hvernig rannsóknir á geðhrifa geta blandað persónulegri sannfæringu og vísindalegum sönnunum. Greinin heldur því fram að svið þurfi strangari aðferðafræði og gagnrýna mat til að viðhalda vísindalegri trúverðugleika.",
+        "et": "Arvamuskiri, milles uuritakse, kuidas psühhedeeliliste ainete uurimistöö võib segada isiklikku veendumust ja teaduslikke tõendeid. Artikkel väidab, et valdkond vajab rangemat metoloogiat ja kriitilist hindamist teadusliku usaldusväärsuse säilitamiseks.",
+        "lv": "Viedokļa raksts, kurā pēta, kā psihedeliku pētniecība var sajaukt personīgu pārliecību ar zinātniskiem pierādījumiem. Raksts apgalvo, ka nozare prasa stingrāku metodologiju un kritiskas izvērtēšanas, lai saglabātu zinātnisku uzticamību.",
+        "lt": "Nuomonės straipsnis, kuriame nagrinėjama, kaip psichedelinių medžiagų tyrimai gali supainioti asmeninį įsitikinimą su moksliniais įrodymais. Straipsnis teigia, kad sritis reikalinga griežtesnės metodologijos ir kritinio vertinimo, kad išlaikytų mokslinį kredibilumą."
+      },
+      "notable": false,
+      "notable_reasons": null,
+      "relevance_score": 3,
+      "study_type": "other",
+      "substances": [
+        "other"
+      ],
+      "added_at": "2026-12-03T07:58:35.182427+00:00"
+    },
+    {
+      "title": "A scoping review of the therapeutic efficacy and safety of combined repetitive Transcranial Magnetic Stimulation (rTMS) and ketamine for treatment-resistant depression.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43123840/",
+      "source": "PubMed",
+      "date": "2026-12-02",
+      "authors": [
+        "Owusu Ernest",
+        "Nkire Nnamdi",
+        "Orimalade Funto"
+      ],
+      "doi": "10.1371/journal.pmen.0000763",
+      "summaries": {
+        "en": "Scoping review of 7 studies examining combined rTMS and ketamine for treatment-resistant depression. Analysis indicates this combined intervention may reduce depressive symptoms, improve clinical scale scores, decrease suicidal ideation, and enhance psychosocial functioning, with no significant adverse effects reported. Offers a promising approach for TRD cases unresponsive to standard antidepressants.",
+        "sv": "Sammanfattande review av 7 studier som undersöker kombinerad rTMS och ketamin för behandlingsresistent depression. Analysen visar att denna kombinerade intervention kan minska depressiva symptom, förbättra kliniska skattningsskalor, minska suicidal ideation och öka psykosocial funktionering, utan rapporterade biverkningar. En lovande metod för behandlingsresistent depression.",
+        "no": "Scoping review av 7 studier som undersøker kombinert rTMS og ketamin for behandlingsresistent depresjon. Analysen indikerer at denne kombinerte intervensjonen kan redusere depressive symptomer, forbedre kliniske måleskalaer, redusere selvmordstanker og forbedre psykososial fungering, uten rapporterte bivirkninger. En lovende tilnærming for TRD.",
+        "da": "Scoping review af 7 studier som undersøger kombineret rTMS og ketamin til behandlingsresistent depression. Analysen viser, at denne kombinerede intervention kan reducere depressive symptomer, forbedre kliniske måleskalaer, mindske selvmordstanker og øge psykosocial fungering uden rapporterede bivirkninger. En lovende tilgang til behandlingsresistent depression.",
+        "fi": "7 tutkimuksen scoping review yhdistetystä rTMS- ja ketamiinihoidosta hoitoresistenttiin masennukseen. Analyysi osoittaa, että tämä yhdistetty interventio voi vähentää masennusoireita, parantaa kliinisiä mittakaavoja, vähentää itsemurhaajaatuksia ja parantaa psykososiaalista toimintakykyä ilman raportoituja haittavaikutuksia. Lupaava lähestymistapa hoitoresistenttiin masennukseen.",
+        "is": "Yfirlitskoðun á 7 rannsóknum um sameinaða rTMS og ketamín við meðferðarþolna þunglyndi. Greiningin gefur til kynna að þessi sameinda íhlutun gæti dregið úr einkennum þunglyndis, bætt klínískar matskvarðar, minnkað sjálfsvígshugsunum og bætt félagslega virkni án tilkynntrar aukaverkana. Efnilegt nálgunarúrræði fyrir meðferðarþola þunglyndi.",
+        "et": "7 uuringu scoping review kombineeritud rTMS ja ketamiini kohta ravile resistentse depressiooni puhul. Analüüs näitab, et see kombineeritud sekkumine võib vähendada depressiivseid sümptomeid, parandada kliinilisi skaalasid, vähendada enesetapuideatsiooni ja parandada psühhosotsiaalseid toiminguid ilma teatatud kõrvaltoimeteta. Lubadusvõimas lähenemine ravile resistentsele depressioonile.",
+        "lv": "7 pētījumu apjoma pārskats par kombinētu rTMS un ketamīnu ārstēšanas rezistentai depresijai. Analīze rāda, ka šī kombinētā iejaukšanās var samazināt depresijas simptomus, uzlabot klīniskās skalas, samazināt pašnāvnieciskās idejas un uzlabot psihosociālās funkcijas bez ziņotiem blakusefektiem. Daudzsološs pieeja ārstēšanas rezistentai depresijai.",
+        "lt": "7 tyrimų apžvalga apie kombinuotą rTMS ir ketamino naudojimą gydymui atsparioje depresijoje. Analizė rodo, kad šis kombinuotas metodas gali sumažinti depresijos simptomus, pagerinti klininius skalės rezultatus, sumažinti savižudybių ideacijas ir pagerinti psichosocialinę funkciją be pranešamų šalutinių efektų. Žadantis metodas gydymui atsparioje depresijoje."
+      },
+      "notable": false,
+      "notable_reasons": null,
+      "relevance_score": 3,
+      "study_type": "review",
+      "substances": [
+        "ketamine"
+      ],
+      "added_at": "2026-12-03T07:58:35.182427+00:00"
+    },
+    {
+      "title": "Pharmacological Management of Anorexia Nervosa: Current and Emerging Strategies.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43123447/",
+      "source": "PubMed",
+      "date": "2026-12-02",
+      "authors": [
+        "Pinson Claire",
+        "Frank Guido K W"
+      ],
+      "doi": "10.1007/s40263-026-01355-z",
+      "summaries": {
+        "en": "Anorexia nervosa remains a severe psychiatric disorder with high mortality and no approved pharmacological treatment. This narrative review examines traditional agents (antidepressants, antipsychotics, anxiolytics) showing limited efficacy, alongside emerging interventions including ketamine, psilocybin, metreleptin, and cannabidiol targeting distinct neurobiological mechanisms. Evidence supports multimodal approaches addressing fear conditioning, dopamine circuits, and metabolic pathways, with future directions emphasizing personalized medicine.",
+        "sv": "Anorexia nervosa är ett allvarligt psykiatriskt tillstånd med höga dödstal och ingen godkänd farmakologisk behandling. Denna narrativ översikt undersöker traditionella läkemedel med begränsad effekt samt nya interventioner inklusive ketamin, psilo­cybin, metreleptin och cannabidiol som målat olika neurobiologiska mekanismer. Befintliga bevis stöder multimodala tillvagagångar som adresserar rädsla­betingning, dopaminkretsar och metaboliska vägar, med framtida fokus på personaliserad medicin.",
+        "no": "Anorexia nervosa er en alvorlig psykiatrisk lidelse med høy dødelighet og ingen godkjent farmakologisk behandling. Denne narrative oversikten undersøker tradisjonelle legemidler med begrenset effekt samt nye intervensjoner inkludert ketamin, psilocybin, metreleptin og cannabidiol rettet mot distinkte neuro­biologiske mekanismer. Tilgjengelig evidens støtter multimodale tilnærminger som adresserer fryktbetinging, dopaminkretser og metabolske veier, med fremtidig fokus på personalisert medisin.",
+        "da": "Anorexia nervosa er en alvorlig psykiatrisk lidelse med høj dødelighed og ingen godkendt farmakologisk behandling. Denne narrative oversigt undersøger traditionelle lægemidler med begrænset effekt samt nye interventioner herunder ketamin, psilocybin, metreleptin og cannabidiol rettet mod distinkte neurobiologiske mekanismer. Tilgængelig evidens støtter multimodale tilgange der adresserer frygtbetinging, dopaminkredse og metabolske veje, med fremtidigt fokus på personaliseret medicin.",
+        "fi": "Anorexia nervosa on vakava psykiatrinen sairaus, jolla on korkea kuolleisuus ja jolle ei ole hyväksyttyä farmakologista hoitoa. Tämä narratiivinen katsaus tarkastelee perinteisiä lääkkeitä rajallisella tehokkuudella sekä uusia interventioita, kuten ketamiinia, psilosybiinia, metreleptiinia ja kannabidia, jotka kohdistuvat erillisiin neurobiologisiin mekanismeihin. Saatavilla olevat todisteet tukevat monipuolisia lähestymistapoja, jotka käsittelevät pelon ehdollistamista, dopamiinikiertokulkuja ja metabolisia polkuja, tulevaisuuden painotus henkilökohtaisella lääketieteellä.",
+        "is": "Anorexia nervosa er alvarlegt geðrækilegt ástand með háa dánartíðni og engin samþykkt lyfjameðferð. Þessi frásagnakannski rýni hefðbundnum lyfjum með takmörkuð áhrif og nýjum inngripum þ.m.t. ketamíni, psilósýbíni, metreleptíni og kannabídíóli sem miða að sérstökum taugalifræðilegum aðferðum. Fáanleg sönnunargögn styðja fjölhæf nálgun sem beinast að óttabindingu, dopamínhringum og efnaskiptaleið­um, með áherslu á sérsniðna læknisfræði í framtíðinni.",
+        "et": "Anorexia nervosa on raskuslik psühhiaatriline häire kõrge suremuse määraga ja ilma heakskiidetud farmakoloogilise ravita. See narratiivne ülevaade uurib traditsioonilist ravimit piiratud tõhususega ning uusi sekkumisi, sealhulgas ketamiini, psilotsibiini, metreleptiinil ja kannabiidioli, mis on suunatud erinevatele neurobi­oloogilistele mehhanismidele. Saadaolevad tõendid toetavad mitmesuunalisi lähenemisviise, mis käsitlevad hirmuseondumist, dopamiinahelaid ja metabolismi teid, tulevikus rõhuasetus individualiseeritud meditsiinile.",
+        "lv": "Anoreksija nervoza ir smaga psihiski­atra slimība ar augstu nāves procentuāli un bez apstiprinātas farmakoloģiskas ārstēšanas. Šis naratīvs pārskats pārbaud tradicionālus līdzekļus ar ierobežotu efektivitāti, kā arī jaunas iejaukšanās, tostarp ketamīnu, psilocibiīnu, metreleptīnu un kanabidīolu, kas vērsti uz atšķirīgiem neirobioloģiskiem mehānismiem. Pieejamie pierādījumi atbalsta daudzveidīgas pieejas, kas risina baiļu kondicionēšanu, dopamīna ķēdes un metabolo ceļus, nākotnē uzsvars uz personalizētu medicīnu.",
+        "lt": "Anoreksija nervoza yra sunkus psichiatrinis sutrikimas su aukšta mirtingumu ir be patvirtinto farmakologinio gydymo. Šis naratyvus apžvalga nagrinėja tradicinius vaistus su ribotu veiksmingumu bei naujas intervencijas, įskaitant ketaminą, psilocibinę, metreleptinę ir kanabidiolį, nukreiptus į skirtingus neurobiologinius mechanizmus. Galimi įrodymai palaiko daugiapusius požiūrius, atliepiančius baimės kondicionavimą, dopamino grandinę ir metabolinius kelius, būsimiems laikams akcentuojant suasmenintą mediциną."
+      },
+      "notable": false,
+      "notable_reasons": null,
+      "relevance_score": 3,
+      "study_type": "review",
+      "substances": [
+        "psilocybin",
+        "ketamine"
+      ],
+      "added_at": "2026-12-03T07:58:35.182427+00:00"
     },
     {
       "title": "Effect of psychedelic therapies on sleep in psychiatric disorders: A systematic review and meta-analysis of randomized clinical trials.",
@@ -511,6 +602,70 @@
         "ketamine"
       ],
       "added_at": "2026-11-25T17:28:37.047887+00:00"
+    },
+    {
+      "title": "Endogenous Metabolite-Mediated Alterations of Drug Ion Intensity in Electrospray Ionization across LC-ESI-MS and DESI-MSI.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43124981/",
+      "source": "PubMed",
+      "date": "2026-11-24",
+      "authors": [
+        "Morshina Anna",
+        "Eliassaf Alexandra",
+        "Lotan Amit"
+      ],
+      "doi": "10.1021/acs.analchem.6c04639",
+      "summaries": {
+        "en": "Study using LC-ESI-MS and DESI-MSI to investigate how endogenous metabolites affect ionization signals of four hallucinogens (DMT, 5-MeO-DMT, cocaine, ketamine) in mouse tissues. Signal intensity varied significantly by analyte and tissue type. LC-ESI-MS showed predominant signal reduction in urine but enhancement in cortical tissue. DESI-MSI revealed strongest attenuation in brain tissue. Trimethylglycine and stachydrine were identified as DMT signal suppressors, with implications for analytical accuracy in psychedelic drug quantification.",
+        "sv": "Studie med LC-ESI-MS och DESI-MSI undersökte hur endogena metaboliter påverkar joniseringssignaler från fyra hallucinogener (DMT, 5-MeO-DMT, kokain, ketamin) i mösstöd. Signalintensiteten varierade betydligt mellan analyt och vävnadstyp. LC-ESI-MS visade huvudsaklig signalreducering i urin men förstärkning i kortexvävnad. DESI-MSI visade starkaste dämpning i hjärnvävnad. Trimetylglycin och stakydrin identifierades som DMT-signalundertryckare med implikationer för analytisk noggrannhet.",
+        "no": "Studie med LC-ESI-MS og DESI-MSI undersøkte hvordan endogene metabolitter påvirker ioniseringssignaler fra fire hallusinogener (DMT, 5-MeO-DMT, kokain, ketamin) i musevev. Signalintensiteten varierte betydelig mellom analyt og vevstype. LC-ESI-MS viste hovedsakelig signalreduksjon i urin, men forsterking i korteks. DESI-MSI viste sterkeste demping i hjernevevev. Trimetylglycin og stachydrin ble identifisert som DMT-signalundertrykkere med implikasjoner for analytisk nøyaktighet.",
+        "da": "Studie med LC-ESI-MS og DESI-MSI undersøgte, hvordan endogene metabolitter påvirker ioniseringssignaler fra fire hallucinogener (DMT, 5-MeO-DMT, kokain, ketamin) i musevæv. Signalintensiteten varierede betydeligt mellem analyt og vævstype. LC-ESI-MS viste hovedsageligt signalreduktion i urin, men forstærkning i cortex. DESI-MSI viste stærkeste dæmpning i hjernevæv. Trimetylglycin og stachydrin blev identificeret som DMT-signalundertrykkere med implikationer for analytisk nøjagtighed.",
+        "fi": "Tutkimus käyttäen LC-ESI-MS ja DESI-MSI -menetelmiä tutki, kuinka endogeeniset metaboliitit vaikuttavat neljän hallusinogeenin (DMT, 5-MeO-DMT, kokaiini, ketamiini) ionisaatiosignaaleihin hiiren kudoksissa. Signaalin voimakkuus vaihteli merkittävästi analyyttin ja kudostyypin mukaan. LC-ESI-MS osoitti pääasiassa signaalin heikkenemistä virtsassa, mutta vahvistusta kuorikerroksessa. DESI-MSI osoitti voimakkaimman vaimentumisen aivoissa. Trimetyyliglyciiniksi ja stakhydriini tunnistettiin DMT-signaalin vaimentajiksi, mikä vaikuttaa psykedeelikaalisten aineiden määrityksen tarkkuuteen.",
+        "is": "Rannsókn með LC-ESI-MS og DESI-MSI rannsakaði hvernig innrænir stærðefnir hafa áhrif á jónaðar merki frá fjórum sálstöðvandi efnum (DMT, 5-MeO-DMT, kokain, ketamín) í músakvökva og þökkum. Styrkleiki merkis var mjög breytilegur eftir efninu og þökkutegund. LC-ESI-MS sýndi að mestu samdrátt merkis í þvagi en styrkingu í kvörðungi. DESI-MSI sýndi sterkustu útrýðingu í heila. Trimetýlglýsín og stakýdrín voru auðkennd sem DMT-merkiskofi með afleiðingum fyrir greiningarnákvæmni.",
+        "et": "Uurimus kasutades LC-ESI-MS ja DESI-MSI uuris, kuidas endogeensed metaboliidid mõjutavad nelja hüülutaigena ainete (DMT, 5-MeO-DMT, kokaiín, ketamiin) ionisatsioonisignaalide intensiivsust hiire kudedes. Signaali intensiivsus varieerus oluliselt analüüdi ja kuduse tüübi järgi. LC-ESI-MS näitas peamiselt signaali vähenemist uriinil, kuid suurendamist ajukoores. DESI-MSI näitas tugevamat signaali nõrgenemist peaajus. Trimetüülglütsiini ja stakühdriin identifitseeriti DMT-signaalide summutajatena, millel on mõju psühhedeelikumide määramise täpsusele.",
+        "lv": "Pētījums ar LC-ESI-MS un DESI-MSI pārbaudīja, kā endogēnie metabolīti ietekmē četru halucinogēnu (DMT, 5-MeO-DMT, kokains, ketamīns) jonizācijas signālu intensitāti peles audos. Signāla intensitāte ievērojami atšķīrās atkarībā no analīta un auduma tipa. LC-ESI-MS parādīja galvenokārt signāla samazināšanos urīnā, bet pastiprināšanu garozā. DESI-MSI parādīja visstiprinājušo signāla vājināšanos smadzeņos. Trimetilglicīns un stakidrīns tika identificēti kā DMT signāla nomāktāji ar nozīmi psihodelikumu analītiskajai precizitātei.",
+        "lt": "Tyrimas su LC-ESI-MS ir DESI-MSI tyrė, kaip endogeniniai medžiagų metabolitai veikia keturių halucinogenų (DMT, 5-MeO-DMT, kokaiinas, ketaminas) jonizacijos signalo intensyvumą pelės audiniuose. Signalo intensyvumas žymiai skyrėsi priklausomai nuo analito ir audinio tipo. LC-ESI-MS parodė pagrindinį signalo sumažėjimą šlapime, bet sustiprinimą žievėje. DESI-MSI parodė stipriausią signalo slopinimą smegenyse. Trimetilglicinė ir stakidrinas buvo identifikuoti kaip DMT signalo slopintuvai, turėdami reikšmę psichedelinių medžiagų analitiniam tikslumui."
+      },
+      "notable": false,
+      "notable_reasons": null,
+      "relevance_score": 3,
+      "study_type": "preclinical",
+      "substances": [
+        "ketamine",
+        "other"
+      ],
+      "added_at": "2026-12-03T07:58:35.182427+00:00"
+    },
+    {
+      "title": "Pharmacological Inhibition of MAPK Signaling Attenuates LSD-Induced Hallucinogenic-like Effects and Differentially Modulates Persistent Behavioral and Structural Plasticity in Mice.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43124893/",
+      "source": "PubMed",
+      "date": "2026-11-23",
+      "authors": [
+        "Maltman Jessica L",
+        "Fiorillo Michael",
+        "Kozlenkov Alexey"
+      ],
+      "doi": "10.1021/acschemneuro.6c00716",
+      "summaries": {
+        "en": "Mouse study investigating LSD's effects via the MAPK/ERK signaling pathway. MEK inhibitor SL327 dose-dependently reduced acute hallucinogenic-like responses and immediate early gene expression in frontal cortex, but did not prevent tolerance to repeated LSD. SL327 blocked LSD's delayed antidepressant-like effect in forced-swim test at 7 days, while LSD produced persistent dendritic spine remodeling independent of MAPK inhibition.",
+        "sv": "Mösstudien undersökte LSD:s effekter via MAPK/ERK-signalvägen. MEK-inhibitorn SL327 minskade akuta psykedeliska-liknande responser och genuttryck i frontalkortex, men förhindrade inte tolerans vid upprepad LSD-exponering. SL327 blockerade LSD:s försenade antidepressiv effekt efter 7 dagar, medan LSD framkallade bestående omstrukturering av dendritiska dornar oberoende av MAPK-inhibition.",
+        "no": "Musestudien undersøkte LSD-effekter via MAPK/ERK-signalveien. MEK-inhibitoren SL327 reduserte akutte psykedelika-lignende responser og genekspresjon i prefrontal cortex, men forhindret ikke toleranse ved gjentatt LSD-eksponering. SL327 blokkerte LSD-indusert antidepressiv effekt etter 7 dager, mens LSD produserte vedvarende dendrittspine-remodellering uavhengig av MAPK-hemming.",
+        "da": "Musestudie undersøgte LSD-effekter via MAPK/ERK-signalvejen. MEK-inhibitoren SL327 reducerede akutte psykedelika-lignende responser og genekspression i præfrontal cortex, men forhindrede ikke tolerance ved gentagen LSD-eksponering. SL327 blokerede LSD-induceret antidepressiv virkning efter 7 dage, mens LSD producerede vedvarende dendritisk spineremodellering uafhængigt af MAPK-hæmning.",
+        "fi": "Hiireillä tehty tutkimus, jossa selvitettiin psykedeelikkojen vaikutusta MAPK/ERK-signaalireittiin. MEK-inhibiittori SL327 vähensi akuuttia psykedeelikko-kaltaisia vaikutuksia ja geeniekspressiota etuotsalohkossa, mutta ei estänyt toleranssin kehittymistä toistuvassa LSD-altistuksessa. SL327 esti LSD:n viivästyneen masennusta helpottavan vaikutuksen 7 päivän jälkeen, kun taas LSD aiheutti pysyvää dendriittisten piikkien uudelleenmuotoutumista.",
+        "is": "Músnarannsókn sem rannsakaði áhrif LSD á MAPK/ERK-merkingarleið. MEK-hemill SL327 minnkaði bráða geðhreyflandi svör og genasegð í forbreiðu heilahiminnu, en kom ekki í veg fyrir þola við endurtekinni LSD-útsetning. SL327 losaði á frestaðri þunglyndisletandi áhrifum LSD eftir 7 daga, en LSD framkallaði viðvarandi endurbygging dendritískra þorna óháð MAPK-hemjun.",
+        "et": "Hiirtega tehtud uuring, mis uuris psühhedeeliliste ainete mõju MAPK/ERK signaaliteel. MEK inhibiitor SL327 vähendasid ägedat hallutsinogeniset mõjusid ja geeni ekspressiooni eesotsa koorekihis, kuid ei takistanud tolerantsi tekkimist korduvate LSD-kokkupuutuste puhul. SL327 blokeeris LSD-i viivitatud depressiooni vastast mõju 7 päeva möödudes, kuigi LSD tekitas püsivat dendriitiliste seljade ümberstruktureerimist.",
+        "lv": "Peles pētījums, kurā tika pētīts LSD ietekme uz MAPK/ERK signālu ceļu. MEK inhibitors SL327 dozēdosi atkarīgā veidā samazināja akūtus psihedelisko vielu līdzīgus efektus un gēna ekspresiju priekšējā smadzeņu garozā, bet nepiedrāvēja tolerances veidošanos atkārtotai LSD ekspozīcijai. SL327 bloķēja LSD novēlotā antidepresīvo efektu pēc 7 dienām, kamēr LSD radīja pastāvīgas dendrītisku tīņu pārbūvi neatkarīgi no MAPK inhibīcijas.",
+        "lt": "Pelių tyrimas, kuriame buvo tiriama LSD įtaka MAPK/ERK signalo keliui. MEK inhibitorius SL327 dozės priklausomu būdu sumažino ūmius psichedelinių medžiagų panašius efektus ir genų ekspresilę priekinio smegenų žievės, tačiau neprevencijo tolerancijos susiformavimo kartotinai LSD ekspozicijai. SL327 blokavo LSD uždelstą antidepresantą poveikį po 7 dienų, tuo tarpu LSD sukelė nuolatinį dendritinių šakų permodeliavimlą nepriklausomai nuo MAPK inhibicijos."
+      },
+      "notable": false,
+      "notable_reasons": null,
+      "relevance_score": 4,
+      "study_type": "preclinical",
+      "substances": [
+        "lsd",
+        "psilocybin"
+      ],
+      "added_at": "2026-12-03T07:58:35.182427+00:00"
     },
     {
       "title": "Intravenous ketamine for major depressive episodes in routine practice: a review of non-randomized evidence on effectiveness and safety.",
@@ -981,6 +1136,37 @@
         "ketamine"
       ],
       "added_at": "2026-11-18T15:52:41.200782+00:00"
+    },
+    {
+      "title": "Rapid antidepressant effects of anesthetic and perioperative drugs: mechanisms, clinical evidence, and translational boundaries.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43121772/",
+      "source": "PubMed",
+      "date": "2026-11-17",
+      "authors": [
+        "Wang Xinyi",
+        "Ma Jinqi",
+        "Ren Shujun"
+      ],
+      "doi": "10.3389/fpsyt.2026.1995965",
+      "summaries": {
+        "en": "Rapid antidepressant effects of anesthetic and perioperative drugs: mechanisms, clinical evidence, and translational boundaries.",
+        "sv": "Rapid antidepressant effects of anesthetic and perioperative drugs: mechanisms, clinical evidence, and translational boundaries.",
+        "no": "Rapid antidepressant effects of anesthetic and perioperative drugs: mechanisms, clinical evidence, and translational boundaries.",
+        "da": "Rapid antidepressant effects of anesthetic and perioperative drugs: mechanisms, clinical evidence, and translational boundaries.",
+        "fi": "Rapid antidepressant effects of anesthetic and perioperative drugs: mechanisms, clinical evidence, and translational boundaries.",
+        "is": "Rapid antidepressant effects of anesthetic and perioperative drugs: mechanisms, clinical evidence, and translational boundaries.",
+        "et": "Rapid antidepressant effects of anesthetic and perioperative drugs: mechanisms, clinical evidence, and translational boundaries.",
+        "lv": "Rapid antidepressant effects of anesthetic and perioperative drugs: mechanisms, clinical evidence, and translational boundaries.",
+        "lt": "Rapid antidepressant effects of anesthetic and perioperative drugs: mechanisms, clinical evidence, and translational boundaries."
+      },
+      "notable": false,
+      "notable_reasons": null,
+      "relevance_score": 4,
+      "study_type": "review",
+      "substances": [
+        "ketamine"
+      ],
+      "added_at": "2026-12-03T07:58:35.182427+00:00"
     },
     {
       "title": "Associations between use of psychedelic drugs and subsequent unhealthy alcohol use: a prospective cohort study of young Swiss men.",
@@ -1741,211 +1927,6 @@
         "other"
       ],
       "added_at": "2026-11-05T14:51:05.264252+00:00"
-    },
-    {
-      "title": "A psychedelic-rich alkaloid fraction obtained from Mimosa tenuiflora (Willd.) Poir attenuates somatic and affective symptoms of naloxone-precipitated morphine withdrawal in C57BL/6 mice.",
-      "url": "https://doi.org/10.1016/j.jep.2026.122602",
-      "source": "Europe PMC",
-      "date": "2026-11-03",
-      "authors": [
-        "da Silva TR",
-        "Machado KLB",
-        "Carvalho IMM"
-      ],
-      "doi": "10.1016/j.jep.2026.122602",
-      "summaries": {
-        "en": "An alkaloid fraction from Mimosa tenuiflora root bark, traditionally used in Brazilian folk medicine, was tested in morphine-dependent C57BL/6 mice. The fraction (3–9 mg/kg) significantly reduced somatic withdrawal symptoms including jumping and paw tremor, increased exploratory behavior, and modulated anxiety parameters, without affecting morphine analgesia. Results suggest ethnopharmacological potential for opioid withdrawal management.",
-        "sv": "En alkaloidfraktion från Mimosa tenuiflora rotbark, traditionellt använd i brasiliansk folkmedicin, testades på morfin-beroende C57BL/6-möss. Fraktionen (3–9 mg/kg) minskade signifikant somatiska abstinenssymptom inklusive hopp och tremoer i tassar, ökade utforskande beteende och modulerade ångestrelaterade parametrar, utan att påverka morfins analgetiska effekt. Resultaten tyder på etnofarmakologisk potential.",
-        "no": "En alkaloidfraksjon fra Mimosa tenuiflora rotbark, tradisjonelt brukt i brasiliansk follemedisin, ble testet på morfin-avhengige C57BL/6-mus. Fraksjonen (3–9 mg/kg) reduserte betydelig somatiske abstinensymptomer inkludert hopping og tremor i poter, økte eksplorativt atferd og modulerte angstrelaterte parametere, uten å påvirke morfins analgetiske effekt. Resultatene indikerer etnofarmakologisk potensial.",
-        "da": "En alkaloidfraktion fra Mimosa tenuiflora rodskald, traditionelt brugt i brasiliansk folkemedicin, blev testet på morfin-afhængige C57BL/6-mus. Fraktionen (3–9 mg/kg) reducerede betydeligt somatiske abstinenssymptomer herunder hop og tremor i poter, øgede udforskningsmæssig adfærd og modulerede angstrelaterede parametre uden at påvirke morfins analgetiske effekt. Resultaterne tyder på etnofarmakologisk potentiale.",
-        "fi": "Mimosa tenuiflora -juuren kuoresta peräisin oleva alkaloidifraktio, jota käytetään perinteisesti Brasilian kansanlääkinnässä, testattiin morfiinista riippuvaisilla C57BL/6-hiirillä. Fraktio (3–9 mg/kg) vähensi merkitsevästi somaattisia vieroitusoireita, kuten hyppimistä ja tassujen tremoria, lisäsi tutkivaa käyttäytymistä ja moduloi ahdistukseen liittyviä parametreja ilman morfiiinin analyyttista vaikutusta. Tulokset viittaavat etnofarmakologiseen potentiaaliin.",
-        "is": "Alkalóíðfasi úr Mimosa tenuiflora rótarbörku, sem hefð notuð í brasilískri fólkslækningum, var prófuð á morfín-háðum C57BL/6-músum. Fasin (3–9 mg/kg) minnkaði verulega líkamlega afturköllunareinkennilíkum þar með talið stökk og titring í klónum, jók könnunarhegðun og breitti kvíðatengdum breytum án þess að hafa áhrif á sársaukalindandi áhrif morfíns. Niðurstöður benda til etnófarmakólógísks möguleika.",
-        "et": "Mimosa tenuiflora juure koort pärit alkaloidfraktsioon, mida traditsiooniliselt kasutati Brasiilia rahvameditsiinis, testiti morfiinist sõltuvatel C57BL/6-hiirtel. Fraktsioon (3–9 mg/kg) vähendasid oluliselt somaatilisi kõrvalemalojuhuseid, sealhulgas hüppamist ja käpade treemoritust, suurendasid uurivat käitumist ja moduleerisid ärevusega seotud parameetreid morfiiini analgeetilise mõju mõjutamata. Tulemused viitavad etnofarmakoterapeutilisele potentsiaalile.",
-        "lv": "Mimosa tenuiflora sakņu mizas alkalōdu frakcija, tradicionāli lietota Brazīlijas tautas medicīnā, tika pārbaudīta morfīnā atkarīgiem C57BL/6 pelēm. Frakcija (3–9 mg/kg) būtiski samazināja somatiskos atturēšanas simptomus, tostarp lēcienus un pēdiņu trīcējumu, palielināja izpētes uzvedību un modulēja trauksmes saistītus parametrus, neietekmējot morfīna analgēzo iedarbību. Rezultāti norāda uz etnofarmakologisko potenciālu.",
-        "lt": "Mimosa tenuiflora šaknies žievės alkaloidų frakcija, tradiciškai naudota Brazilijos liaudies medicinkoje, buvo išbandyta morfino priklausomybėje esančiose C57BL/6 pelėse. Frakcija (3–9 mg/kg) žymiai sumažino somatinius atsisakymo simptomus, įskaitant šuolius ir galūnių drėbimą, padidino tyrinėjamąjį elgesį ir moduliavo su nerimo drebuliu susijusius parametrus, nepaveikusi morfino analgetinio poveikio. Rezultatai rodo etnofarmakologinį potencialą."
-      },
-      "notable": false,
-      "notable_reasons": null,
-      "relevance_score": 3,
-      "study_type": "preclinical",
-      "substances": [
-        "other"
-      ],
-      "added_at": "2026-11-20T15:40:00.448250+00:00"
-    },
-    {
-      "title": "Working memory neural correlates after ketamine in treatment-resistant depression: a randomized placebo-controlled functional magnetic resonance imaging study.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42998544/",
-      "source": "PubMed",
-      "date": "2026-11-03",
-      "authors": [
-        "Fijtman Adam",
-        "Lally Níall",
-        "Evans Jennifer"
-      ],
-      "doi": "10.1016/j.pscychresns.2026.112367",
-      "summaries": {
-        "en": "Working memory neural correlates after ketamine in treatment-resistant depression: a randomized placebo-controlled functional magnetic resonance imaging study.",
-        "sv": "Working memory neural correlates after ketamine in treatment-resistant depression: a randomized placebo-controlled functional magnetic resonance imaging study.",
-        "no": "Working memory neural correlates after ketamine in treatment-resistant depression: a randomized placebo-controlled functional magnetic resonance imaging study.",
-        "da": "Working memory neural correlates after ketamine in treatment-resistant depression: a randomized placebo-controlled functional magnetic resonance imaging study.",
-        "fi": "Working memory neural correlates after ketamine in treatment-resistant depression: a randomized placebo-controlled functional magnetic resonance imaging study.",
-        "is": "Working memory neural correlates after ketamine in treatment-resistant depression: a randomized placebo-controlled functional magnetic resonance imaging study.",
-        "et": "Working memory neural correlates after ketamine in treatment-resistant depression: a randomized placebo-controlled functional magnetic resonance imaging study.",
-        "lv": "Working memory neural correlates after ketamine in treatment-resistant depression: a randomized placebo-controlled functional magnetic resonance imaging study.",
-        "lt": "Working memory neural correlates after ketamine in treatment-resistant depression: a randomized placebo-controlled functional magnetic resonance imaging study."
-      },
-      "notable": false,
-      "notable_reasons": null,
-      "relevance_score": 4,
-      "study_type": "rct",
-      "substances": [
-        "ketamine"
-      ],
-      "added_at": "2026-11-08T13:43:12.862528+00:00"
-    },
-    {
-      "title": "Psilocybin-Assisted Therapy for Cancer-Related Psychological and Existential Distress in Adults with Cancer: An Integrative Systematic Review.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42975895/",
-      "source": "PubMed",
-      "date": "2026-11-03",
-      "authors": [
-        "Pitis Athanasios",
-        "Nikoloudi Maria",
-        "Stefanis Nikos"
-      ],
-      "doi": "10.1080/15360288.2026.2756950",
-      "summaries": {
-        "en": "Psilocybin-Assisted Therapy for Cancer-Related Psychological and Existential Distress in Adults with Cancer: An Integrative Systematic Review.",
-        "sv": "Psilocybin-Assisted Therapy for Cancer-Related Psychological and Existential Distress in Adults with Cancer: An Integrative Systematic Review.",
-        "no": "Psilocybin-Assisted Therapy for Cancer-Related Psychological and Existential Distress in Adults with Cancer: An Integrative Systematic Review.",
-        "da": "Psilocybin-Assisted Therapy for Cancer-Related Psychological and Existential Distress in Adults with Cancer: An Integrative Systematic Review.",
-        "fi": "Psilocybin-Assisted Therapy for Cancer-Related Psychological and Existential Distress in Adults with Cancer: An Integrative Systematic Review.",
-        "is": "Psilocybin-Assisted Therapy for Cancer-Related Psychological and Existential Distress in Adults with Cancer: An Integrative Systematic Review.",
-        "et": "Psilocybin-Assisted Therapy for Cancer-Related Psychological and Existential Distress in Adults with Cancer: An Integrative Systematic Review.",
-        "lv": "Psilocybin-Assisted Therapy for Cancer-Related Psychological and Existential Distress in Adults with Cancer: An Integrative Systematic Review.",
-        "lt": "Psilocybin-Assisted Therapy for Cancer-Related Psychological and Existential Distress in Adults with Cancer: An Integrative Systematic Review."
-      },
-      "notable": true,
-      "notable_reasons": {
-        "en": "Systematic review synthesizing evidence across six independent clinical cohorts with long-term follow-up data (up to 4.5 years) and safety profile in a high-need clinical population.",
-        "sv": "Systematisk överblick som syntetiserar evidens från sex oberoende kliniska kohorter med långtidsuppföljningsdata (upp till 4,5 år) och säkerhetsprofil i en klinisk population med höga behov.",
-        "no": "Systematisk gjennomgang som syntetiserer evidens på tvers av seks uavhengige kliniske kohorter med langtidsfølgingsdata (opptil 4,5 år) og sikkerhetsprofil i en høyt behov klinisk populasjon.",
-        "da": "Systematisk oversigt, der syntetiserer evidens på tværs af seks uafhængige kliniske kohorter med langsigtede opfølgningsdata (op til 4,5 år) og sikkerhedsprofil i en højtbehov klinisk population.",
-        "fi": "Systemaattinen katsaus, joka syntetisoi näyttöä kuudesta riippumattomasta kliinisestä kohorttista pitkäaikaisseurantatiedoilla (jopa 4,5 vuotta) ja turvallisuusprofiililla korkean tarpeen kliinisessä populaatiossa.",
-        "is": "Kerfisbundin endurskoðun sem semur saman sönnunargögn frá sex óháðum klínískum hópum með langtíma eftirfylgnigögnum (allt að 4,5 ár) og öryggissnið í klínískri þjóð með mikla þörf.",
-        "et": "Süstemaatiline ülevaade, mis koondab tõendeid kuuest sõltumatust kliinilisest kohortest pikaajaliste jälgimisandmetega (kuni 4,5 aasta) ja ohutusprofiil kõrge vajadusega kliinilises populatsioonis.",
-        "lv": "Sistematisks pārskats, kas sintezē pierādījumus sešos neatkarīgos klīniskajos kohortos ar ilgtermiņa uzraudzības datiem (līdz 4,5 gadiem) un drošības profilu augsti nepieciešamā klīniskā populācijā.",
-        "lt": "Sisteminė apžvalga, apibendrinanti įrodymų iš šešių nepriklausomų klinikinių kohorių su ilgalaikiais stebėjimo duomenimis (iki 4,5 metų) ir saugumo profiliu aukšto poreikio klinikiniu populiacijoje."
-      },
-      "relevance_score": 5,
-      "study_type": "review",
-      "substances": [
-        "psilocybin"
-      ],
-      "added_at": "2026-11-04T14:45:13.045685+00:00"
-    },
-    {
-      "title": "Compass Says NDA Will Be Filed Within Two Weeks, Declines to Comment on Usona",
-      "url": "https://psychedelicalpha.com/news/compass-says-nda-will-be-filed-within-two-weeks-declines-to-comment-on-usona/",
-      "source": "Psychedelic Alpha",
-      "date": "2026-11-03",
-      "authors": [],
-      "doi": "",
-      "summaries": {
-        "en": "Compass Pathways announced in its Q3 2026 results that it will submit its New Drug Application (NDA) for COMP360 psilocybin within two weeks. The compound is being developed for treatment-resistant depression (TRD). The company stated that final NDA submission is nearing completion.",
-        "sv": "Compass Pathways tillkännagav i sitt Q3 2026-resultat att man kommer att lämna in en New Drug Application (NDA) för COMP360 psilocybin inom två veckor. Substansen utvecklas för behandlingsresistent depression (TRD). Företaget uppgav att slutlig NDA-inlämning närmar sig slutförande.",
-        "no": "Compass Pathways kunngjorde i sine Q3 2026-resultater at det vil innlevere en New Drug Application (NDA) for COMP360 psilocybin innen to uker. Forbindelsen utvikles for behandlingsresistent depresjon (TRD). Selskapet opplyste at endelig NDA-inlevering nærmer seg ferdigstillelse.",
-        "da": "Compass Pathways annoncerede i sine Q3 2026-resultater, at det vil indgive en New Drug Application (NDA) for COMP360 psilocybin inden for to uger. Forbindelsen udvikles til behandlingsresistent depression (TRD). Virksomheden oplyste, at endelig NDA-indgivelse nærmer sig færdiggørelse.",
-        "fi": "Compass Pathways ilmoitti Q3 2026 -tuloksissaan, että se toimittaa New Drug Application (NDA) -hakemuksen COMP360-psylossybiinille kahden viikon kuluessa. Yhdisteä kehitetään hoitoon vastustavan masennuksen (TRD) hoitoon. Yhtiö ilmoitti, että lopullinen NDA-hakemus on lähellä valmistumista.",
-        "is": "Compass Pathways tilkynnti í Q3 2026 niðurstöðum sínum að það muni leggja fram New Drug Application (NDA) fyrir COMP360 psýlósýbín innan tveggja vikna. Efnasambandið er í þróun fyrir meðferðarþola þunglyndi (TRD). Fyrirtækið tilkynnti að endanleg NDA-skil nálgast lokun.",
-        "et": "Compass Pathways teatas oma Q3 2026 tulemuste juures, et see esitab New Drug Application (NDA) avalduse COMP360 psülotsibiini jaoks kahe nädala jooksul. Ühendi arendatakse ravi resistentse depressiooni (TRD) raviks. Ettevõte teatas, et lõplik NDA-esitamine läheneb lõpetamisele.",
-        "lv": "Compass Pathways paziņoja savos Q3 2026 rezultātos, ka tas iesniegs New Drug Application (NDA) pieteikumu COMP360 psīlocibinam divu nedēļu laikā. Savienojums tiek izstrādāts ārstēšanai rezistentai depresijā (TRD). Uzņēmums paziņoja, ka galīgais NDA iesniegšana tuvojas pabeigšanai.",
-        "lt": "Compass Pathways savo Q3 2026 rezultatuose pranešė, kad į dvi savaites pateiks New Drug Application (NDA) paraišką COMP360 psilocinui. Junginis kuriamas gydyti farmakarinei depresijai (TRD) atspariems pacientams. Bendrovė pranešė, kad galutinis NDA pateikimas artėja prie pabaigos."
-      },
-      "notable": true,
-      "notable_reasons": {
-        "en": "NDA submission for COMP360 psilocybin represents a pivotal regulatory advancement toward potential FDA approval for a psychedelic therapeutic.",
-        "sv": "NDA-inlämning för COMP360 psilocybin representerar ett avgörande regulatoriskt framsteg mot potentiellt FDA-godkännande för en psykedelisk terapi.",
-        "no": "NDA-innlevering for COMP360 psilocybin representerer et avgjørende regulatorisk fremskritt mot potensiell FDA-godkjenning for en psykedelisk terapeutikk.",
-        "da": "NDA-indlevering for COMP360 psilocybin repræsenterer et afgørende regulatorisk fremskridt mod potentiel FDA-godkendelse for en psykedelisk terapeutisk.",
-        "fi": "COMP360 psilocybin -yhdistelmävalmisteen NDA-hakemus edustaa merkittävää sääntelytapahtumaa kohti mahdollista FDA:n hyväksymistä psykedeelis-terapeuttiselle lääkkeelle.",
-        "is": "NDA-innsending fyrir COMP360 psilocybin táknar afgerandi eftirlitsframfarir í átt að hugsanlegri FDA-samþykki fyrir sykedelíska meðferðar.",
-        "et": "COMP360 psilotsübiini NDA-esitamine esindab oluliste regulatoorset edusammu potentsiaalse FDA heakskiidu suunas psühhedeelikumse terapeutikumi jaoks.",
-        "lv": "COMP360 psilocibīna NDA iesniegšana ir svarīgs normatīvais solis, virzienā uz iespējamais FDA apstiprinājumu psihedeliskām terapijas līdzekliem.",
-        "lt": "COMP360 psilocibino NDA pateikimas yra svarbūs normatyvinis žingsnis link galimo FDA patvirtinimo psichedelinės terapijos vaistui."
-      },
-      "relevance_score": 4,
-      "study_type": "other",
-      "substances": [
-        "psilocybin"
-      ],
-      "added_at": "2026-11-04T14:45:13.045685+00:00"
-    },
-    {
-      "title": "Ketamine/Esketamine in Clinical Practice: Areas of Consensus and Nonconsensus from an American Society of Clinical Psychopharmacology (ASCP) Delphi Panel Task Force.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42981371/",
-      "source": "PubMed",
-      "date": "2026-11-02",
-      "authors": [
-        "Sanacora Gerard",
-        "Goldberg Joseph F",
-        "McIntyre Roger S"
-      ],
-      "doi": "10.4088/JCP.26cs16585",
-      "summaries": {
-        "en": "An ASCP Delphi panel task force examined clinical consensus on ketamine and esketamine use in psychopharmacology. The study identified areas of agreement and disagreement among experts regarding therapeutic applications, dosing, patient selection, and safety monitoring in clinical practice.",
-        "sv": "En ASCP Delphi-panel undersökte klinisk konsensus kring ketamin och esketamins användning inom psykofarmakologi. Studien identifierade områden där experter är eniga respektive oeniga om terapeutiska tillämpningar, dosering, patientval och säkerhetsövervakning.",
-        "no": "En ASCP Delphi-panel undersøkte klinisk konsensus om ketamin- og esketaminbruk innen psykofarmakologi. Studien identifiserte områder der eksperter er enige og uenige om terapeutiske anvendelser, dosering, pasientseleksjon og sikkerheitsovervåking.",
-        "da": "Et ASCP Delphi-panel undersøgte klinisk konsensus om ketamin- og esketaminbrug inden for psykofarmakologi. Studien identificerede områder, hvor eksperter var enige og uenige om terapeutiske anvendelser, dosering, patientvalg og sikkerhedsovervågning.",
-        "fi": "ASCP Delphi-paneeli tutki kliinistä konsensusta ketamiinin ja esketamiinin käytöstä psykofarmakologiassa. Tutkimuksessa määritettiin alueet, joissa asiantuntijat olivat samaa mieltä tai erimielisiä terapeutisista sovelluksista, annostelusesta, potilasvalinnasta ja turvallisuuden seurannasta.",
-        "is": "ASCP Delphi-paneli kannaðist á klínískri samstöðu um notkun ketamíns og esketamíns í sálrof-lyfjafræði. Rannsóknin benti á svæði þar sem sérfræðingar voru sammála og ósammála um meðferðarnotkun, skammta, val sjúklinga og öryggiseftirlit.",
-        "et": "ASCP Delphi-paneeli uuris kliinikutõendatud konsensust ketamiini ja esketamiini kasutamisel psühhofarmakoloogias. Uuring tuvastus valdkonnad, kus eksperdid lepivad kokku ja erimeelsused seisukohades teraapilistele rakendustele, annustamise, patsiendi valiku ja ohutuse seiramise kohta.",
-        "lv": "ASCP Delphi panelis pārbaudīja klīnisko konsensusa jautājumus par ketamīna un esketamīna lietošanu psihofarmakologijā. Pētījums identificēja jomas, kurās eksperti bija vienprātīgi un domstarpībi par terapeitiskajiem pielietojumiem, devu noteikšanu, pacientu atlasi un drošības uzraudzību.",
-        "lt": "ASCP Delphi grupė tyrė klinikinį susitarimą dėl ketamino ir esketamino naudojimo psichofarmakoligijoje. Tyrimas nustatė sritis, kuriose ekspertai sutarė ir nesutarė dėl terapinių pritaikymų, dozavimo, pacientų atrankos ir saugumo stebėsenos."
-      },
-      "notable": false,
-      "notable_reasons": null,
-      "relevance_score": 4,
-      "study_type": "other",
-      "substances": [
-        "ketamine"
-      ],
-      "added_at": "2026-11-05T14:51:05.264252+00:00"
-    },
-    {
-      "title": "From Evidence to Practice: A Systematic Review of Implementation of Psychedelic-Assisted Psychotherapy.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42978762/",
-      "source": "PubMed",
-      "date": "2026-11-02",
-      "authors": [
-        "Gault John D",
-        "Almklov Erin",
-        "Tang Shirley"
-      ],
-      "doi": "10.1177/28314425261500673",
-      "summaries": {
-        "en": "Systematic review of 2+ studies examining implementation of psychedelic-assisted psychotherapy (PAP) for PTSD, depression, and treatment-resistant conditions. Using PRISMA 2020 guidelines across six databases, researchers synthesized findings on implementing PAP interventions guided by the PRISM framework. Review identifies current implementation knowledge to support clinical integration as public and government interest in PAP access grows.",
-        "sv": "Systematisk översikt av 2+ studier om implementering av psykedelika-assisterad psykoterapi (PAP) för PTSD, depression och svårbehandlad psykisk sjukdom. Forskare använde PRISMA 2020-riktlinjer i sex databaser och syntesiserade fynd om PAP-implementering enligt PRISM-ramverket. Granskningen kartlägger aktuell implementeringskunskap för att stödja klinisk integration när intresset för PAP ökar.",
-        "no": "Systematisk gjennomgang av 2+ studier om implementering av psykedelika-assistert psykoterapi (PAP) for PTSD, depresjon og vanskelig behandlingsbar psykisk sykdom. Forskere brukte PRISMA 2020-retningslinjer i seks databaser og syntesiserte funn om PAP-implementering etter PRISM-rammeverket. Gjennomgangen kartlegger aktuell implementeringskunnskap for å støtte klinisk integrering.",
-        "da": "Systematisk oversigt over 2+ studier af implementering af psykedelika-assisteret psykoterapi (PAP) til PTSD, depression og svært behandlelig psykisk sygdom. Forskere anvendte PRISMA 2020-retningslinjer på tværs af seks databaser og syntesiserede resultater om PAP-implementering styret af PRISM-rammeværket. Oversigten kortlægger nuværende implementeringsviden for at støtte klinisk integration.",
-        "fi": "Systemaattinen katsaus 2+ tutkimukseen psykedeeliksi avustetuista psykoterapioista (PAP) PTSD:n, masennuksen ja vaikeatohtoisen psyykkisen sairauden hoitoon. Tutkijat käyttivät PRISMA 2020 -ohjeita kuuden tietokannan poikki ja syntetisoivat PAP-implementoinnin tuloksia PRISM-viitekehystä käyttäen. Katsaus kartoittaa nykyistä implementointitietoa kliinisen integraation tueksi.",
-        "is": "Kerfbundin yfirlit yfir 2+ rannsóknir á framkvæmd sýkledelsameðferðar með sálrænum þjálfun (PAP) við þraumastreitu, þunglyndi og erfendum geðsjúkdómum. Rannsakendur notuðu PRISMA 2020 leiðbeiningar á sex gagnagrunnum og sameinuðu niðurstöður um PAP-framkvæmd samkvæmt PRISM-ramma. Yfirlitið kortleggur núverandi þekkingu á framkvæmd.",
-        "et": "Süstemaatiline ülevaade 2+ uuringust psühhedeelikuga assisteeritud psühhoterapia (PAP) rakendamisest PTSD, depressiooni ja raske psüühikahäirete korral. Teadlased kasutasid kuue andmebaasi ulatuses PRISMA 2020 juhiseid ja sünteesinud PAP-rakendamise tulemusi PRISM-raamistiku alusel. Ülevaade karteerib praegust rakendamisteadmist kliinilise integreerimise toetamiseks.",
-        "lv": "Sistēmiska pārskats par 2+ pētījumiem par psihedeliku-palīdzības psihoterapijas (PAP) ieviešanu PTSD, depresijas un grūti ārstējamu psihisko slimību gadījumos. Pētnieki izmantoja PRISMA 2020 vadlīnijas sešās datu bāzēs un sintetizēja PAP ieviešanas rezultātus, vadoties pēc PRISM struktūras. Pārskats kartē pašreizējās ieviešanas zināšanas klīniskās integrācijas atbalstam.",
-        "lt": "Sisteminė 2+ tyrimų apžvalga dėl psichedelikais pagalbą teikiančios psichoterapijos (PAP) įgyvendinimo gydant PTSD, depresiją ir sunkiai gydomus psichikos sutrikimai. Tyrėjai naudojo PRISMA 2020 gaires šešiose duomenų bazėse ir sintetino PAP įgyvendinimo rezultatus pagal PRISM sistemą. Apžvalga nustato esamą įgyvendinimo žinią klininio integravimo palaikymui."
-      },
-      "notable": false,
-      "notable_reasons": null,
-      "relevance_score": 4,
-      "study_type": "review",
-      "substances": [
-        "mdma",
-        "psilocybin",
-        "lsd",
-        "ketamine"
-      ],
-      "added_at": "2026-11-04T14:45:13.045685+00:00"
     }
   ]
 }

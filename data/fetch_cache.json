@@ -1,7 +1,108 @@
 {
-  "date": "2026-12-02",
-  "cached_at": "2026-12-02T01:09:12.030286+00:00",
+  "date": "2026-12-03",
+  "cached_at": "2026-12-03T06:11:23.679840+00:00",
   "articles": [
+    {
+      "title": "When conviction borrows the authority of evidence: psychedelics deserve better.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43126009/",
+      "source": "PubMed",
+      "abstract": "",
+      "date": "2026-12-02",
+      "authors": [
+        "Bayle Franck J"
+      ],
+      "doi": "10.1016/j.drugpo.2026.105637"
+    },
+    {
+      "title": "Endogenous Metabolite-Mediated Alterations of Drug Ion Intensity in Electrospray Ionization across LC-ESI-MS and DESI-MSI.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43124981/",
+      "source": "PubMed",
+      "abstract": "Matrix effects represent a major challenge in electrospray ionization-based mass spectrometry, as they can alter analyte response and compromise data quality. Here, we investigated signal modulation of four psychoactive drugs (N,N-dimethyltryptamine, 5-methoxy-N,N-dimethyltryptamine, cocaine, and ketamine) in mouse tissues and biofluids using LC-ESI-MS and two DESI-MSI platforms coupled to quadrupole time-of-flight and triple quadrupole analyzers. Across biological matrices, alterations of drug signal intensities were highly analyte and matrix-dependent. In LC-ESI-MS, analyte signal reduction predominated, with urine producing the strongest effect, whereas, cortical tissue induced substantial enhancement for N,N-dimethyltryptamine and 5-methoxy-N,N-dimethyltryptamine. In DESI-MSI, brain tissues exerted the most pronounced signal attenuation, whereas liver and heart predominantly enhanced drug ion responses. We found that, in LC-ESI-MS, combining untargeted metabolomic profiling of co-eluting compounds with anti-correlation analysis between drug and metabolite signal intensities forms the basis of a suppressor-discovery strategy for identifying endogenous modulators of analyte ionization. Using this approach, trimethylglycine and stachydrine were identified and validated as suppressors of the N,N-dimethyltryptamine signal under chromatographic and direct injection conditions. Follow-up validation study showed that suppression could not be explained by either the extent of chromatographic overlap or metabolite ionization efficiency alone. Rather, the results obtained through this strategy indicate that ion suppression in LC-ESI-MS is a pairwise phenomenon, in which suppression magnitude is jointly determined by the specific identities of both the analyte and the co-ionized compound. The attenuation of the DMT signal by trimethylglycine both on a glass and tissue surface suggests the potential applicability of the suppressor-discovery strategy under DESI-MSI conditions as well.",
+      "date": "2026-11-24",
+      "authors": [
+        "Morshina Anna",
+        "Eliassaf Alexandra",
+        "Lotan Amit"
+      ],
+      "doi": "10.1021/acs.analchem.6c04639"
+    },
+    {
+      "title": "Pharmacological Inhibition of MAPK Signaling Attenuates LSD-Induced Hallucinogenic-like Effects and Differentially Modulates Persistent Behavioral and Structural Plasticity in Mice.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43124893/",
+      "source": "PubMed",
+      "abstract": "Lysergic acid diethylamide (LSD) produces profound behavioral effects principally through activation of the serotonin 5-HT2A receptor (5-HT2AR) and subsequent engagement of downstream molecular pathways. Although substantial evidence indicates that other classical psychedelics, including psilocybin and N,N-dimethyltryptamine (DMT), promote structural plasticity and alter cortical dendritic spine density, the effects of LSD remain comparatively understudied. Here, we investigated the contribution of the mitogen-activated protein kinase/extracellular signal-regulated kinase (MAPK/ERK) pathway to the acute and persistent effects of LSD in male mice using the brain-penetrant MEK inhibitor SL327. In mouse frontal cortex, SL327 dose-dependently attenuated LSD-induced expression of the immediate early genes c-Fos, Egr-1, and Egr-2. SL327 also markedly attenuated the acute head-twitch response (HTR), a rodent behavioral proxy for hallucinogenic activity, without altering locomotor behavior. Repeated daily LSD administration produced robust HTR tolerance that was not prevented by MAPK inhibition. LSD did not affect immobility time in the forced-swim test (FST), a measure of passive coping behavior, 24 h after a single administration but reduced immobility 7 days later, an effect that was prevented by SL327. LSD also produced persistent, subtype-specific dendritic spine remodeling in the frontal cortex, reducing thin spine density at both 24 h and 7 days and increasing mushroom spine density at 7 days without altering total spine density. MAPK inhibition prevented the LSD-associated reduction in thin spine density but did not block the increase in mushroom spine density and independently increased total and mushroom spine density. Finally, genetic deletion of β-arrestin-2 modestly enhanced LSD-induced HTR during repeated administration without preventing tolerance. The exclusive use of male mice limits the generalization of these findings to females, particularly given previously reported sex differences in psychedelic responses. Together, these findings identify MAPK/ERK signaling as an important contributor to psychedelic-specific transcription and acute and delayed behavioral responses to LSD while revealing a more complex, spine subtype-dependent contribution to persistent cortical structural plasticity.",
+      "date": "2026-11-23",
+      "authors": [
+        "Maltman Jessica L",
+        "Fiorillo Michael",
+        "Kozlenkov Alexey"
+      ],
+      "doi": "10.1021/acschemneuro.6c00716"
+    },
+    {
+      "title": "Precision imaging drug trials to assess target engagement of CNS therapeutics.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43124247/",
+      "source": "PubMed",
+      "abstract": "Reliable biomarkers of human brain circuit target engagement are critical for advancing drug development. Conventional fMRI has limited sensitivity and high interindividual variability. Here, we describe precision imaging drug trials (PIDTs), a pharmaco-fMRI paradigm that combines (i) precision functional mapping of brain networks at the individual level to control for individual differences, with (ii) repeated fMRI scans pre- and posttreatment to control for day-to-day differences. In controlling for these key sources of variability, PIDTs make it possible to detect changes in brain activity and connectivity in small cohorts. We compare PIDTs with established translational imaging modalities and review emerging examples.",
+      "date": "2026-12-02",
+      "authors": [
+        "Siegel Joshua S",
+        "Kay Benjamin P",
+        "Shinohara Russell T"
+      ],
+      "doi": "10.1126/scitranslmed.aee9231"
+    },
+    {
+      "title": "A scoping review of the therapeutic efficacy and safety of combined repetitive Transcranial Magnetic Stimulation (rTMS) and ketamine for treatment-resistant depression.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43123840/",
+      "source": "PubMed",
+      "abstract": "Treatment-resistant depression (TRD) is associated with greater functional impairment, increased suicide risk, higher healthcare utilization, and lower overall quality of life, with limited success from standard antidepressant treatments. The main aim of this scoping review is to explore the existing literature on the effectiveness and safety of combining repetitive transcranial magnetic stimulation with ketamine for managing treatment-resistant depression. Relevant peer-reviewed articles were identified through a comprehensive search of five electronic databases. Full-text records were then independently evaluated by two reviewers, followed by a structured screening process to determine eligibility for inclusion in the scoping review. The PRISMA framework was used, and 7 articles were identified as eligible for review using Covidence. Data extraction, collation, and summary were performed, and the findings were reported. Seven articles were analyzed. The review indicates that this combined intervention may provide significant clinical benefits, especially in symptom remission or reduction, improvements in standardized clinical scale scores, and decreases in suicidal ideation, along with better psychosocial functioning. No significant adverse effects were specifically reported. Combining repetitive transcranial magnetic stimulation (rTMS) with ketamine therapy offers an innovative and promising approach for treatment-resistant depression. This method was associated with improvements in depressive symptoms, suicidal thoughts, clinical scale scores, and psychosocial functioning, with no adverse effects reported. These findings suggest it may provide both rapid relief and long-lasting therapeutic benefits.",
+      "date": "2026-12-02",
+      "authors": [
+        "Owusu Ernest",
+        "Nkire Nnamdi",
+        "Orimalade Funto"
+      ],
+      "doi": "10.1371/journal.pmen.0000763"
+    },
+    {
+      "title": "Pharmacological Management of Anorexia Nervosa: Current and Emerging Strategies.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43123447/",
+      "source": "PubMed",
+      "abstract": "Anorexia nervosa (AN) is a severe psychiatric disorder with one of the highest mortality rates of any mental illness. However, no pharmacological treatment has received regulatory approval for AN. This narrative review provides a comprehensive, evidence-based appraisal of current and emerging pharmacological strategies. We examine traditional agents, including antidepressants, antipsychotics, anxiolytics, mood stabilizers, appetite stimulants, and hormone therapies, most of which have demonstrated limited efficacy against the core features of AN. We then discuss a growing option of novel interventions targeting distinct neurobiological mechanisms: dissociative anesthetics (ketamine/esketamine), serotonergic psychedelics (psilocybin), recombinant leptin (metreleptin), neuroactive steroids (zuranolone), cannabinoids (cannabidiol), cholinesterase inhibitors (donepezil), and ketogenic therapy. We discuss the current state of research of these agents, safety considerations, treatment challenges, and future directions including personalized medicine. The available evidence supports a neuroscience-guided, multimodal approach targeting fear conditioning, dopamine circuits, and metabolic pathways. Anorexia nervosa is a serious mental illness in which a person severely limits eating, fears gaining weight, and sees their body weight and shape differently from how others see them. It is one of the deadliest mental illnesses, yet no medicine is currently approved to treat it. The etiology of anorexia nervosa is complex, and research suggests anorexia is not driven by a lack of hunger, but by a fear of eating and weight gain. Studies have therefore compared the brain circuits controlling fear, reward, and motivation in people who are currently ill, have restored their weight, or fully recovered. Some brain circuits may remain altered even after weight is restored, suggesting they are part of the illness itself rather than only a result of starvation and could become treatment targets. This paper reviews the medicines that have been tried and those now being studied. Medicines used off-label have shown limited results. Antidepressants do not reliably aid weight gain but can help co-existing depression or anxiety. Antipsychotics may add small weight gain without changing eating-disorder thoughts. Anti-anxiety drugs, mood stabilizers, hormones, and appetite stimulants have not effectively resolved the disorder. Newer treatments aimed at the brain systems involved in the disorder are promising, though none is yet approved. These include ketamine, psilocybin, metreleptin, zuranolone, cannabidiol, donepezil, and ketogenic therapy. The most promising direction is to develop treatments tailored to each person’s specific biology, targeting the brain’s fear, reward, and energy systems rather than weight restoration alone. This work is still early in its development, and more research is needed to address the complex underpinnings of anorexia nervosa.",
+      "date": "2026-12-02",
+      "authors": [
+        "Pinson Claire",
+        "Frank Guido K W"
+      ],
+      "doi": "10.1007/s40263-026-01355-z"
+    },
+    {
+      "title": "Rapid antidepressant effects of anesthetic and perioperative drugs: mechanisms, clinical evidence, and translational boundaries.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43121772/",
+      "source": "PubMed",
+      "abstract": "Rapid symptom relief remains an important unmet need in treatment-resistant depression (TRD) and in depressive episodes accompanied by acute suicidal ideation or behavior. This narrative review examines anesthetic and perioperative drugs that have been proposed as rapid-acting antidepressants. N-methyl-D-aspartate (NMDA)-receptor blockade, increased α-amino-3-hydroxy-5-methyl-4-isoxazolepropionic acid (AMPA) throughput, and brain-derived neurotrophic factor (BDNF)-tropomyosin receptor kinase B (TrkB)-mechanistic target of rapamycin complex 1 (mTORC1) signaling provide a predominantly preclinical account of rapid synaptic plasticity, and randomized trials show improvement in depressive symptoms within hours to days. Ketamine and esketamine have the strongest evidence, with variable response- and remission-rates and limited sustained duration of benefit across studies. Intravenous ketamine can rapidly reduce suicidal ideation, but it does not replace comprehensive suicide-prevention care. Intranasal esketamine reduces depressive symptoms in TRD and in adults with major depressive disorder (MDD) and acute suicidal ideation or behavior; a separate effect on suicidal ideation or suicide prevention has not been demonstrated. Nitrous oxide has encouraging phase 2 evidence, though the primary-outcome point estimate was modest with wide confidence intervals and narrowly missed conventional statistical significance. Evidence for propofol and volatile anesthetics remains limited to small experimental studies. Tramadol is better viewed as a pharmacologic clue than as an antidepressant treatment. Clinical translation requires agent-specific monitoring, defined maintenance and stopping rules, and attention to cardiovascular, respiratory, cognitive, urinary, hepatic, and misuse risks. This is a narrative review without formal meta-analysis; findings should be interpreted considering heterogeneous trial designs and variable sample sizes.",
+      "date": "2026-11-17",
+      "authors": [
+        "Wang Xinyi",
+        "Ma Jinqi",
+        "Ren Shujun"
+      ],
+      "doi": "10.3389/fpsyt.2026.1995965"
+    },
+    {
+      "title": "Pregabalin Positivity Among Individuals Under Probation: Findings From Targeted LC-MS/MS Analysis and Implications for Drug Screening.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43118998/",
+      "source": "PubMed",
+      "abstract": "Pregabalin non-medical use is a growing clinical and forensic concern, particularly among individuals with substance use disorders. Data on pregabalin detection among individuals under probation remain limited. This retrospective study analyzed immunoassay-positive urine samples from individuals under probation that underwent LC-MS/MS analysis in routine clinical practice. Demographic and clinical characteristics and LC-MS/MS findings were compared between pregabalin-positive and pregabalin-negative individuals, and multivariable logistic regression was used to identify independent associations. Paired immunoassay and LC-MS/MS results were compared using percentage agreement, Cohen's kappa, and the exact McNemar test. Pregabalin was detected in 109 of 874 samples (12.5%). None of the pregabalin-positive individuals had a recorded prescription, and only two self-reported pregabalin use. Pregabalin positivity was independently associated with younger age (AOR 0.93) and LC-MS/MS detection of cocaine/benzoylecgonine (AOR 3.88), amphetamine/methamphetamine (AOR 2.37), MDMA/MDA (AOR 3.19), and quetiapine (AOR 6.88). Screening-LC-MS/MS agreement ranged from 92.1% to 99.9% (κ = 0.40-0.81), with significant discordance for most analytes. Discordance was predominantly screening-negative/LC-MS/MS-positive, whereas cannabinoid discordance was predominantly screening-positive/LC-MS/MS-negative, and all synthetic cannabinoid screening-positive results were negative on LC-MS/MS. Among immunoassay-positive samples from individuals under probation, pregabalin was detected in 12.5%, was rarely self-reported, and was associated with stimulant, cocaine, and quetiapine co-detection. Paired comparisons revealed analyte-specific limitations of routine immunoassay screening. Considering pregabalin in toxicological monitoring of selected high-risk populations and confirming legally consequential screening results with LC-MS/MS may improve identification of clinically and forensically relevant exposure.",
+      "date": "2026-12-01",
+      "authors": [
+        "Özdemir Necla Keskin",
+        "Ege Funda Çiçek",
+        "Başaran Recep"
+      ],
+      "doi": "10.1002/dta.70203"
+    },
     {
       "title": "Effect of psychedelic therapies on sleep in psychiatric disorders: A systematic review and meta-analysis of randomized clinical trials.",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43116541/",
@@ -158,109 +259,6 @@
       "doi": "10.1038/s41398-026-04399-3"
     },
     {
-      "title": "Hormones, plasticity and rapid antidepressant response in women: a neuroendocrine framework for ketamine and esketamine.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43103547/",
-      "source": "PubMed",
-      "abstract": "Reproductive endocrine biology may contribute to heterogeneity in ketamine and esketamine response, but concentrations, within-person fluctuations and sensitivity to hormonal change are distinct constructs. This critical narrative review integrates mechanistic, preclinical, pharmacokinetic and clinical evidence within a bounded evidence map. Selected animal experiments support context-dependent hormone sensitivity but do not establish human thresholds or cycle-based prescribing. Human evidence includes baseline endocrine interaction tests, reproductive-stage subgroups and treated-cohort predictor analyses; null findings do not demonstrate equivalence, and the appraised evidence does not establish an endocrine-guided treatment rule. We refine the Reproductive Endocrine Response Framework around observable dimensions, measurement timing, exposure and the active-versus-control contrast. Its tabular representation distinguishes experimental support from untested clinical interactions. Evidence categories organise questions rather than provide a validated score. Future trials should separate baseline effect modification from post-treatment mechanisms and avoid identifying pharmacodynamics through exposure adjustment alone. Incomplete assessment of supplementary search results limits the coverage of the synthesis. The framework specifies a research agenda, not a clinical prescribing algorithm.",
-      "date": "2026-11-27",
-      "authors": [
-        "Rescalli Maria Beatrice",
-        "Fagiolini Andrea",
-        "Pinzi Mario"
-      ],
-      "doi": "10.1016/j.yfrne.2026.101298"
-    },
-    {
-      "title": "Online Acceptance and Commitment Therapy With Contingency Management for Women With Methamphetamine Use Disorder: Mixed Methods Feasibility Study.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43102957/",
-      "source": "PubMed",
-      "abstract": "Methamphetamine use disorder (MUD) is an escalating public health concern that disproportionately affects women and gender-diverse individuals and is frequently accompanied by trauma exposure and psychiatric comorbidity. Evidence-based psychosocial treatments remain limited, particularly interventions that are feasible, scalable, and responsive to these intersecting vulnerabilities. This pilot study evaluated the feasibility, acceptability, and preliminary outcomes of an online acceptance and commitment therapy (ACT) group intervention combined with contingency management (CM) for individuals with MUD, with a primary focus on women and gender-diverse participants. A single-arm, open-label feasibility trial was conducted with 61 (n=57, 93% women; n=4, 7% gender-diverse; mean age 39.8, SD 9.4 years) participants. The intervention comprised 15 online ACT group sessions delivered over 8 weeks, preceded by an individual motivational interviewing session, and supported by CM to reinforce session attendance. Primary outcomes were methamphetamine use (grams and days) assessed using the timeline follow-back method. Secondary outcomes included anxiety, depression, and trauma symptoms, psychological flexibility, craving, functional impairment, and quality of life. Changes over time were analyzed using linear mixed-effects models under an intention-to-treat framework. Effect sizes were calculated using standardized mean change relative to baseline. Postintervention, individual semistructured interviews were conducted via videoconferencing with all completers to evaluate satisfaction and perceived active ingredients of the intervention. Transcripts were analyzed using software-supported thematic analysis, and the themes were refined through discussions with the research team. Retention was moderate, with 50 participants attending at least 1 session and 30 completing the intervention (≥10 sessions). Significant reductions in methamphetamine use occurred across all timeline follow-back measures and were maintained at the 1-month follow-up. Significant improvements were observed in anxiety, depression, trauma symptoms, and psychological flexibility. Craving and quality-of-life domains did not show significant changes after correction. Qualitative thematic analysis revealed high acceptability across 4 primary themes. Participants emphasized emotional connection, normalization of experiences, and mutual accountability as key drivers of engagement, active monitoring of use, values-based reflection, and mindfulness tools useful for coping with cravings. They also highlighted platform convenience, a safe women-focused composition, and the role of financial incentives as external motivators supporting clinical adherence. Constructive requests were made for additional trauma-focused content and emotional literacy. This online ACT protocol combined with CM appears feasible and acceptable for women and gender-diverse individuals with MUD and was associated with meaningful reductions in methamphetamine use and improvements in psychological functioning. While these preliminary results are limited by a single-arm design, a relatively short follow-up period, and reliance on self-report measures, they provide a strong foundation for future research. These findings support further evaluation of the integrated ACT+CM protocol in larger randomized controlled trials to assess long-term efficacy and help to close critical digital health treatment gaps for this population.",
-      "date": "2026-11-27",
-      "authors": [
-        "Ramos Anna Carolina",
-        "Sabioni Pamela",
-        "Hauck Tanya S"
-      ],
-      "doi": "10.2196/92798"
-    },
-    {
-      "title": "Esketamine for treatment-resistant depression: Comparing two maintenance schedules in an exploratory observational real-world study.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43099795/",
-      "source": "PubMed",
-      "abstract": "",
-      "date": "2026-11-27",
-      "authors": [
-        "Westenhöfer Samuel",
-        "Ehrt-Schäfer Yamina",
-        "Provaznikova Barbora"
-      ],
-      "doi": "10.1192/j.eurpsy.2026.12286"
-    },
-    {
-      "title": "Efficacy, location and kinetics at the 5-HT₂A receptor: A narrative review and testable framework for psychoplastogen design.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43098249/",
-      "source": "PubMed",
-      "abstract": "Treatment-resistant depression (TRD) remains a major clinical problem and has driven interest in rapid-acting antidepressant approaches. Classical serotonergic psychedelics can produce rapid remission of depressive symptoms and promote neuroplasticity, but acute perceptual effects, cardiovascular and psychiatric risks, the need for supervised administration and limited long-term safety data complicate their development as conventional drugs. The 5-HT₂A receptor has long been considered the primary target mediating psychedelic effects, yet the relationship between its activation, the psychedelic experience and therapeutic neuroplasticity is more complex than a simple on/off or G-protein versus β-arrestin model. Direct binding of some psychedelics to tropomyosin receptor kinase B (TrkB), the receptor for brain-derived neurotrophic factor (BDNF), has been proposed as an alternative or parallel route to neuroplasticity. This proposal is disputed, as independent attempts to date have not reproduced it, and its sufficiency and clinical relevance are uncertain. Tabernanthalog, zalsupindole, 2-bromo-LSD and 25C-NBF are discussed as medicinal chemistry examples that differ widely in supporting evidence. Most of this evidence is preclinical, and none of it establishes clinical non-hallucinogenicity or therapeutic efficacy. No quantitative or transferable structure-activity relationship is asserted; scaffold-level design logic is identified instead. We propose the term \"spatiotemporal signalling phenotype\" for a set of components spanning receptor localisation, signalling efficacy, G-protein subtype engagement, receptor trafficking, signal duration and downstream pathway convergence. Each component is paired with a candidate experimental readout and an explicit falsification criterion. This is a hypothesis-generating medicinal chemistry framework, not a validated biological mechanism or a causal model of clinical antidepressant action.",
-      "date": "2026-11-26",
-      "authors": [
-        "Biswal Satyabrat",
-        "Panigrahi Debadash",
-        "Banerjee Mrityunjay"
-      ],
-      "doi": "10.1016/j.pnpbp.2026.112026"
-    },
-    {
-      "title": "A longitudinal data-driven approach to cluster treatment-resistant depressed patients treated with ketamine using immunomethylomics with 12 estimated immunological cell types.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43098226/",
-      "source": "PubMed",
-      "abstract": "As the understanding of the involvement of immunological processes in the cause and treatment of depression increases, immunological markers become more relevant for response stratification. Based on cell type-specific DNA methylation, cell type compositions can be estimated for immunological cells. We used the DNA-methylation-based cell type estimates of 12 immunological cell types and tested whether these immune-based parameters can be useful for patient profiling. We then tested these profiles and their validity in the context of treatment response for a sample with treatment-resistant depression (TRD) treated with ketamine as part of a randomized controlled trial. From a sample of 181 participants with depression, 113 participants had blood available for biomarker research. Participants were treated with midazolam or ketamine as part of a randomized controlled trial (RCT). Blood and phenotype data were collected at multiple time points. We estimated multivariate functional principal components (PC) over 12 DNA-methylation-based cell type proportion estimates over the course of 4 time points (Baseline, Day 1, End of RCT, and 4 weeks Follow-up) based on the individuals with at least two measuring time points available (N = 91: 40 individuals received ketamine, 51 received midazolam; 32% female; M Our multivariate functional principal components analysis returned seven PCs. These seven PCs were mapped back onto three distinct clusters. There was a significant cluster-by-treatment interaction: individuals of cluster 1 benefited significantly more from treatment with ketamine (F Immunomethylomics based on 12 DNA-methylation-based cell type proportion estimates provides a useful tool to investigate immunological involvement in major depressive disorder and treatment response. By summarizing the longitudinal course of each of the cell types into PCs, we could build patient clusters, which were related to treatment response, particularly for individuals receiving ketamine. Our data contribute to the growing evidence that immune-related markers, including immunomethylomics, can contribute to patient stratification for treatment optimization.",
-      "date": "2026-11-26",
-      "authors": [
-        "Van Assche Evelien",
-        "Hohoff Christa",
-        "Su Atil Ecem"
-      ],
-      "doi": "10.1016/j.bbi.2026.107286"
-    },
-    {
-      "title": "A license to use? Evaluating consumer licensure for psychedelics.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43097936/",
-      "source": "PubMed",
-      "abstract": "As psychedelic policy continues to evolve, policymakers face the challenge of balancing the promotion of public safety with respect for individual autonomy. This article examines consumer licensure as a potential method of promoting public safety, under which licensure would require adults to demonstrate basic knowledge of psychedelics' risks and safety practices before purchase. We identify several unresolved empirical and ethical questions that would need to be addressed before such a policy could be justified, including whether safety education reduces the harms associated with psychedelic use, whether licensure is the least restrictive means of achieving safety and education goals, whether it can be implemented equitably, and how the safety curriculum for licensure should be designed. As an increasing number of jurisdictions consider enacting policies to facilitate access to psychedelics, these considerations can help policymakers assess whether consumer licensure offers an appropriate and proportionate means for reducing the harms associated with psychedelic use.",
-      "date": "2026-11-26",
-      "authors": [
-        "Cheung Katherine",
-        "Jacobs Edward",
-        "Yaden David B"
-      ],
-      "doi": "10.1016/j.drugpo.2026.105615"
-    },
-    {
-      "title": "Development and internal evaluation of baseline and pre-dose prognostic models for early response and remission during extended-release oral ketamine treatment in treatment-resistant depression: a secondary analysis of BEDROC.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43097803/",
-      "source": "PubMed",
-      "abstract": "This post-hoc analysis tested whether routine baseline and pre-dose measures improved prediction of Day-8 outcomes beyond baseline depression severity and prior treatment failures during extended-release oral ketamine (R-107) treatment in BEDROC. Of 231 open-label participants, 224 had observed Day-1 and Day-8 Montgomery-Åsberg Depression Rating Scale (MADRS) scores. Response (≥50% reduction) occurred in 172 (76.8%) and point remission (MADRS ≤10) in 132 (58.9%). Elastic-net models used five outer and five inner cross-validation folds within each feature tier. The originally reported tiers were chosen using the outer-fold results. When tier selection was moved inside the outer training folds, the area under the receiver operating characteristic curve (AUC) was 0.58 for response and 0.67 for remission, with calibration slopes of 0.02 and 0.63, respectively. Compared with the two-variable benchmark evaluated on the same folds, the AUC and Brier score differences were -0.051 and +0.023 for response and +0.064 and -0.009 for remission. Both remission intervals included zero in paired bootstraps conditional on fixed out-of-fold predictions. The single-arm analysis estimates prognosis during treatment. Response prediction was weak, and the incremental value for remission was uncertain. Independent validation is needed to determine whether routine pretreatment measures improve prediction enough to inform clinical decisions.",
-      "date": "2026-11-20",
-      "authors": [
-        "Long Yuefeng",
-        "Surman Peter"
-      ],
-      "doi": "10.1016/j.psychres.2026.117620"
-    },
-    {
-      "title": "The neurobiological complexity of brain dynamics: The neurogliovascular unit and its relevance for psychiatry.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43095289/",
-      "source": "PubMed",
-      "abstract": "Modern neuroscience understands the brain as a complex system whose functional properties are determined by the myriad of interactions of its cellular components. In the difficult route to obtain better understanding of this organ, mathematical tools have become ever more effective, and we are now able to simulate the dynamics of brain signals from digital representations that have high fidelity to experimental data. However, these simulations are generated by inherently simple neuronal models that contain assumptions that, by necessity, can be at times far removed from the underlying neurobiology. Here, we develop an integrated view of brain dynamics that describes how the neurovascular units-made of neurons, capillaries, and glia-collectively determine the development of the functional properties of brain neuronal populations and maintain their homeostatic control. These interactions are instructed by genetic programs modulated by local environmental conditions. These complexities can be integrated into generative models and supply helpful analytics able to link the observable data to neurobiological entities if detailed brain mappings of molecular and cellular components are available. We further highlight how the development of these generative models could be relevant to the understanding of psychiatric conditions.",
-      "date": "2026-10-22",
-      "authors": [
-        "Turkheimer Federico E",
-        "Hancock Fran",
-        "Rosas Fernando E"
-      ],
-      "doi": "10.1162/NETN.a.588"
-    },
-    {
       "title": "AbbVie Doubles Down: Bretisilocin Advances to Phase 3 as a Single IM Dose Despite Muddied Phase 2 Data",
       "url": "https://psychedelicalpha.com/news/abbvie-doubles-down-bretisilocin-advances-to-phase-3-as-a-single-im-dose-despite-muddied-phase-2-data/",
       "source": "Psychedelic Alpha",
@@ -351,140 +349,101 @@
       "doi": ""
     },
     {
-      "title": "A let-7a-5p-engineered extracellular vesicle-laden bioactive scaffold promotes immunomodulation and regeneration of segmental tracheal defects.",
-      "url": "https://doi.org/10.1016/j.bioactmat.2026.10.008",
-      "source": "Europe PMC",
-      "abstract": "Segmental tracheal defects resulting from trauma, tumor resection, or congenital malformations pose significant challenges for reconstruction. Persistent post-injury inflammation, inadequate neovascularization, and delayed epithelial restoration contribute to the formation of granulation tissue and subsequent graft failure. In this study, we developed a bioactive tracheal scaffold for sustained local delivery of let-7a-5p-engineered extracellular vesicles (let-7a-5p-EVs) to modulate the regenerative microenvironment during tracheal repair. The scaffold was constructed by integrating a mechanically optimized polycaprolactone (PCL) framework with a 20% Pluronic F127 hydrogel, which served as a local reservoir for EV retention and sustained release. Let-7a-5p-EVs were generated from lentivirally engineered human gingiva-derived mesenchymal stem cells and showed typical EV morphology, representative EV marker expression, and efficient uptake by airway epithelial cells. In vitro, let-7a-5p-EVs enhanced airway epithelial cell migration and shifted lipopolysaccharide (LPS)-induced macrophages from a pro-inflammatory M1-like phenotype toward a reparative M2-like phenotype, accompanied by reduced inflammatory cytokine expression. In a rabbit segmental tracheal defect model, the let-7a-5p-EV-laden scaffold enhanced neovascularization, mitigated local inflammatory responses, promoted mucociliary epithelial reconstruction, and maintained airway patency. The let-7a-5p-EV scaffold improved biomechanical recovery, and increased survival rates. Transcriptomic profiling and molecular validation indicated that these effects were associated with the attenuation of nuclear factor kappa B (NF-κB)-associated inflammatory activation, as evidenced by reduced p65 phosphorylation and nuclear localization. These findings demonstrate that sustained local delivery of engineered EVs from a mechanically competent bioactive scaffold provides an effective immunomodulatory strategy for the regenerative repair of segmental tracheal defects and offers translational potential for functional airway reconstruction.",
-      "date": "2026-10-30",
-      "authors": [
-        "Liu B",
-        "Wei N",
-        "Liang L"
-      ],
-      "doi": "10.1016/j.bioactmat.2026.10.008"
+      "title": "A dose of therapy with psilocybin - A meta-analysis of the relationship between the amount of therapy hours and treatment outcomes in psychedelic-assisted therapy",
+      "url": "http://urn.kb.se/resolve?urn=urn:nbn:se:su:diva-246664",
+      "source": "DiVA",
+      "abstract": "Background: Psilocybin-assisted therapy (PAT) has shown promising effects in treating depressive symptoms, but the role of the therapeutic component remains unclear. While most research has focused on the pharmacological effects of psilocybin, the contribution of therapy has been largely overlooked.ObjectiveThis meta-analysis investigated whether the amount of therapy hours provided is associated with treatment outcomes in psilocybin-assisted therapy for depression.Methods: A systematic search o",
+      "date": "2025-09-09",
+      "authors": [],
+      "doi": ""
     },
     {
-      "title": "Update on Sedation for Upper Gastrointestinal Endoscopy in Japan: Current Evidence on Remimazolam.",
-      "url": "https://doi.org/10.1002/deo2.70402",
-      "source": "Europe PMC",
-      "abstract": "Sedation is an essential component of upper gastrointestinal endoscopy because it reduces patient discomfort and anxiety while improving patient acceptance and procedural quality. In Japan, benzodiazepines such as midazolam and opioid analgesics have long been widely used in routine clinical practice; however, many of these agents historically lacked formal insurance approval for sedation during gastrointestinal endoscopy. Propofol is also a useful sedative because of its rapid onset and recovery, but its use in Japan has been limited because of concerns regarding respiratory and cardiovascular depression and the need for management by anesthesia-trained personnel. Against this background, the approval of remimazolam for sedation during gastrointestinal endoscopy in June 2025 represented a major turning point in Japanese endoscopic sedation practice. Remimazolam is an ultra-short-acting benzodiazepine rapidly metabolized by carboxylesterases and reversible with flumazenil. Japanese phase III trials demonstrated high sedation success rates and rapid recovery during upper gastrointestinal endoscopy, including in elderly patients. Compared with midazolam, remimazolam shortened awakening and ambulation times, whereas compared with propofol, it may cause fewer respiratory and cardiovascular adverse events. This review summarizes the current status of upper gastrointestinal endoscopic sedation in Japan, focusing on the clinical evidence and positioning of the newly approved ultra-short-acting benzodiazepine, remimazolam.",
-      "date": "2026-08-12",
-      "authors": [
-        "Ichijima R",
-        "Toyama M",
-        "Shishido T"
-      ],
-      "doi": "10.1002/deo2.70402"
+      "title": "A double-edged sword : Insights from practitioners on the short and long-term negative effects of psilocybin-assisted psychological interventions",
+      "url": "http://urn.kb.se/resolve?urn=urn:nbn:se:su:diva-233947",
+      "source": "DiVA",
+      "abstract": "Background and aims: Interest in psychedelic research has grown significantly in recent years and the naturally derived substance psilocybin, in combination with therapy, has shown promising results as a treatment for a range of psychiatric conditions. However, the negative effects and risks of psilocybin-assisted treatment are not well-established. The purpose of this study was to investigate the potential negative effects of psilocybin-assisted psychological interventions in both the short and",
+      "date": "2024-10-01",
+      "authors": [],
+      "doi": ""
     },
     {
-      "title": "3D printed Bouncy Bioglass enhances articular cartilage regeneration.",
-      "url": "https://doi.org/10.1016/j.bioactmat.2026.09.023",
-      "source": "Europe PMC",
-      "abstract": "Articular cartilage is an avascular tissue with limited intrinsic repair capacity, and untreated defects will deteriorate progressively over time. Lining the ends of bones, it plays a critical role in joint lubrication and shock absorption. Current surgical interventions, such as microfracture, typically result in the formation of mechanically inferior fibrocartilage. There remains a significant unmet clinical need for biomaterials that can support the regeneration of functional articular cartilage. We present a non-cytotoxic sol-gel hybrid scaffold, of composition silica/poly(tetrahydrofuran)/polycaprolactone (SiO<sub>2</sub>/PTHF/PCL-diCOOH), termed 'Bouncy Bioglass' to address that need. Our ovine model revealed that Bouncy Bioglass scaffolds with 250 μm channels stimulated hyaline cartilage regeneration. They outperformed scaffolds with 500 μm channel and microfracture alone, by improved integration and filling of the defect site with articular-like cartilage tissue. This tissue showed a significant increase in collagen type II and other primary components of healthy articular cartilage, compared to the tissue formed from the other two conditions. Our hybrid biomaterial, Bouncy Bioglass, enhances the regeneration of articular cartilage and may offer an 'off-the-shelf' synthetic implant option to treat localised articular defects and prevent their continued degeneration.",
-      "date": "2026-09-22",
-      "authors": [
-        "Heyraud A",
-        "Tallia F",
-        "Al-Jabri T"
-      ],
-      "doi": "10.1016/j.bioactmat.2026.09.023"
+      "title": "A psilocybin haven : the use of comparison to legitimate transgression at a psychedelic retreat",
+      "url": "http://urn.kb.se/resolve?urn=urn:nbn:se:su:diva-238927",
+      "source": "DiVA",
+      "abstract": "Background: Currently, there are great hopes for psychedelic substances in treating psychiatric conditions and improving well-being. These substances are illegal in many countries, and we lack knowledge of how conflicting discourses shape psychedelic use in naturalistic settings. This study explores how psilocybin use is made meaningful by participants and staff at a retreat including psychedelic ceremonies aimed at personal growth. Methods: Ethnographic fieldwork was conducted at a psychedelic ",
+      "date": "2025-02-06",
+      "authors": [],
+      "doi": ""
     },
     {
-      "title": "Pain Management in the Trauma Patient.",
-      "url": "https://doi.org/10.1016/j.emc.2026.07.006",
-      "source": "Europe PMC",
-      "abstract": "Effective pain management in adult trauma patients is essential to improve recovery, reduce complications, and prevent long-term consequences such as chronic pain, depression, and PTSD. Multimodal analgesia combines medications and nonpharmacologic strategies to achieve better pain control while minimizing opioid use and associated risks. Key agents include acetaminophen, nonsteroidal anti-inflammatory agents, ketamine, topical and systemic lidocaine, gabapentinoids, muscle relaxants, and carefully selected opioids when necessary. Pain management should be individualized based on patient factors, including age, comorbidities, traumatic brain injury, and substance use disorders. Early assessment, regular reassessment, and coordinated multidisciplinary care optimize outcomes across trauma settings.",
-      "date": "2026-08-25",
-      "authors": [
-        "Coughlin RF",
-        "Couturier K."
-      ],
-      "doi": "10.1016/j.emc.2026.07.006"
+      "title": "A Relationally Informed Psychedelic Science : Conceptual framework and empirical studies",
+      "url": "http://urn.kb.se/resolve?urn=urn:nbn:se:su:diva-248522",
+      "source": "DiVA",
+      "abstract": "Recent years have seen a revival of neurobiological, psychiatric, and psychological research into psychedelics (i.e., 5-HT 2A receptor agonists), their effects on sensory perception, mood, and thought, their associated risks, and their therapeutic potential. However, evidence-based explanatory models are still nascent, and there is a need for comprehensive, widely agreed-upon theoretical frameworks to explain the underlying processes and mechanisms of change. This dissertation describes a relati",
+      "date": "2025-11-18",
+      "authors": [],
+      "doi": ""
     },
     {
-      "title": "MDMA-assisted therapy for social anxiety disorder: A randomized, open-label, wait-list controlled trial.",
-      "url": "https://doi.org/10.1016/j.jad.2026.122710",
-      "source": "Europe PMC",
-      "abstract": "<h4>Background</h4>±3, 4-methylenedioxymethamphetamine (MDMA) has positive effects on socio-emotional processing and MDMA-Assisted Therapy (MDMA-AT) showed promise for treating Social Anxiety Disorder (SAD) in a previous placebo-controlled trial.<h4>Aims</h4>Develop a preliminary estimate of clinical response and safety for MDMA-AT versus waitlist in adults with SAD. Secondary aims included refinement of a standardized psychotherapy manual and assessment of candidate therapeutic processes.<h4>Method</h4>This randomized, open-label, wait-list controlled clinical trial recruited and enrolled 20 participants diagnosed with SAD from April 2022 to March 2024. They were randomly assigned to either immediate treatment with MDMA-AT or a 16-week waitlist condition followed by MDMA-AT equivalent to the immediate treatment arm. MDMA-AT consisted of three 90-min preparation sessions, two MDMA sessions, and six 90-min integration sessions. The preregistered primary outcome was the Liebowitz Social Anxiety Scale; secondary outcomes were functioning, shame, acceptance, belongingness, self-concealment, and self-compassion.<h4>Results</h4>Across 20 participants (45% women, 40% men, 15% transgender; 85% White; mean age 38) we observed a mean difference on the Liebowitz Social Anxiety Scale at 16-week primary outcome of -43.3 (SD = 14.7; 95% CI, -29.5 to -57.1; p < .0001; Hedges' g = 2.8) indicating greater improvement in the MDMA-AT condition. No serious adverse events occurred; adverse events were mild to moderate and transient.<h4>Conclusions</h4>MDMA-AT resulted in a significant reduction in social anxiety symptoms and improvement in functioning compared to waitlist. There were no serious adverse events. Findings provide preliminary data for clinical response, safety, and feasibility of MDMA-AT for SAD, supporting the need for further investigation. Trial Registration https://clinicaltrials.gov/study/NCT05138068.",
-      "date": "2026-11-06",
-      "authors": [
-        "Luoma JB",
-        "Lear MK",
-        "Pilecki B"
-      ],
-      "doi": "10.1016/j.jad.2026.122710"
+      "title": "Altered states of leadership : mindfulness meditation, psychedelic use, and leadership development",
+      "url": "http://urn.kb.se/resolve?urn=urn:nbn:se:su:diva-238959",
+      "source": "DiVA",
+      "abstract": "Background: Previous research suggests that mindfulness meditation and psychedelic substances show promise as mental health interventions, but relatively little remains known about their potential impact on leadership outcomes.Aims: This study aimed to investigate if and how mindfulness meditation and psychedelic use may impact leadership among respondents with a management position as their primary role at work.Methods: Using samples representative of the US and UK adult populations with regard",
+      "date": "2025-02-03",
+      "authors": [],
+      "doi": ""
     },
     {
-      "title": "TrkB and NMDA receptor mRNA expression in phrenic motor neurons following cervical spinal hemisection.",
-      "url": "https://doi.org/10.1016/j.expneurol.2026.116098",
-      "source": "Europe PMC",
-      "abstract": "Cervical spinal cord injury (SCI) can interrupt descending bulbospinal pathways that support breathing, increasing the risk of serious respiratory complications and death. The C2 spinal hemisection (C2SH) model reduces neural drive to the phrenic motor pool, impairing ventilatory-related diaphragm activity with incomplete spontaneous recovery. Signaling via the tropomyosin receptor kinase B (TrkB) and glutamatergic transmission through N-methyl-d-aspartate receptors (NMDA-R) have been implicated in this recovery, but whether injury-related changes in TrkB and NMDA-R mRNA expression are uniform across phrenic motor neurons (PhMNs) remains unknown. We hypothesized that TrkB and NMDA-R mRNA transcript number or density would show size- and side-dependent regulation after C2SH. RNAscope was used to quantify the number and density of TrkB and NMDA-R mRNA transcripts in PhMNs ipsilateral and contralateral to C2SH in adult male rats. In mixed linear models with animal as a random effect, there was no effect of PhMN surface area, spinal cord side relative to C2SH or experimental group on TrkB or NMDA-R mRNA transcript number per PhMN. Interaction effects showed TrkB mRNA transcript number increased after C2SH, predominantly ipsilaterally and at larger PhMNs by 21 days post-C2SH (21DSH). Within individual PhMNs, concurrent increases in TrkB and NMDA-R mRNA transcript number were evident by 21DSH. Results were concordant for TrkB and NMDA-R mRNA density within motor neurons. These findings suggest size- and side-dependent changes in TrkB and NMDA-R mRNA regulation within the phrenic motor pool after C2SH, consistent with motor unit-specific plasticity that may contribute to spontaneous respiratory recovery after cervical SCI.",
-      "date": "2026-11-03",
-      "authors": [
-        "Martinez RC",
-        "Rana S",
-        "Gransee HM"
-      ],
-      "doi": "10.1016/j.expneurol.2026.116098"
+      "title": "Alternativa behandlingsmetoder för behandlingsresistent bipolär depression: en litteraturstudie",
+      "url": "http://urn.kb.se/resolve?urn=urn:nbn:se:lnu:diva-135665",
+      "source": "DiVA",
+      "abstract": "Introduktion: Bipolär sjukdom (BD) är en kronisk psykisk störning med återkommande episoder av mani, hypomani och depression. Sjukdomen delas in i två typer: BD-I och BD-II, där maniska och hypomaniska episoder är centrala. Personer med BD har hög självmordsrisk, och behandlingen består ofta av stämningsstabiliserande medel som litium och valproat samt antidepressiva läkemedel. Patienter med bipolär sjukdom kan utveckla behandlingsresistens. Alternativa behandlingar inkluderar psilocybin, ketami",
+      "date": "2025-01-31",
+      "authors": [],
+      "doi": ""
     },
     {
-      "title": "A psychedelic-rich alkaloid fraction obtained from Mimosa tenuiflora (Willd.) Poir attenuates somatic and affective symptoms of naloxone-precipitated morphine withdrawal in C57BL/6 mice.",
-      "url": "https://doi.org/10.1016/j.jep.2026.122602",
-      "source": "Europe PMC",
-      "abstract": "<h4>Ethnopharmacological relevance</h4>Mimosa tenuiflora (Willd.) Poir. root bark is traditionally used in northeastern Brazil to prepare \"Jurema wine\", a beverage employed to relieve emotional distress and restore psychological well-being. However, validating its traditional preparations in central substance withdrawal states remains underexplored.<h4>Aim of the study</h4>To evaluate the ethnopharmacological potential of M. tenuiflora, we investigated the effects of an alkaloid fraction (AF II) from its root bark on somatic and affective morphine withdrawal symptoms in mice, without compromising analgesia.<h4>Materials and methods</h4>Male C57BL/6 mice were used for the tests. Possible interference with morphine-induced analgesia was assessed using the acetic acid-induced writhing test. The animals were made morphine-dependent using a dose-escalation regimen, and withdrawal syndrome was precipitated with naloxone. AF II (3, 6, or 9 mg/kg, s.c.) was administered before withdrawal induction.<h4>Results</h4>AF II did not interfere with morphine analgesia. AF II significantly reduced key somatic signs of morphine withdrawal, decreasing jumping and paw tremor without affecting Walk in reverse. During withdrawal, AF II increased exploratory behavior in the open field and modulated anxiety-related parameters.<h4>Conclusions</h4>The AF II from Mimosa tenuiflora, rich in serotonergic compounds, selectively attenuates somatic and affective components of opioid withdrawal in mice without compromising opioid analgesia, supporting its potential as a preliminary candidate for acute opioid withdrawal modulation. These findings provide scientific support for the traditional knowledge surrounding the central psychoactive and restorative properties of M. tenuiflora preparations.",
-      "date": "2026-11-03",
-      "authors": [
-        "da Silva TR",
-        "Machado KLB",
-        "Carvalho IMM"
-      ],
-      "doi": "10.1016/j.jep.2026.122602"
+      "title": "Assessing the risk of symptom worsening in psilocybin-assisted therapy for depression : A systematic review and individual participant data meta-analysis",
+      "url": "http://urn.kb.se/resolve?urn=urn:nbn:se:su:diva-219843",
+      "source": "DiVA",
+      "abstract": "We conducted a meta-analysis using individual participant data from three, two-dose psilocybin trials for depression (N = 102) with the aim of assessing the risk of symptom worsening. Clinically significant symptom worsening occurred for a minority of participants in the psilocybin and escitalopram conditions (∼10%) and for a majority of participants in the waitlist condition (63.6%). Using data from the two trials with control arms, the psilocybin arm showed a lower likelihood of symptom worsen",
+      "date": "2023-08-03",
+      "authors": [],
+      "doi": ""
     },
     {
-      "title": "Tissue engineering polymeric formulations enable lymphangiogenesis for myocardial repair.",
-      "url": "https://doi.org/10.1016/j.bioactmat.2026.08.048",
-      "source": "Europe PMC",
-      "abstract": "<h4>Purpose</h4>Emerging evidence emphasizes the pivotal contribution of cardiac lymphatic activation following ischemic heart injury, with induced lymphangiogenesis driving edema resolution and inflammatory cell clearance. The aim of this study was to identify a bioactive small molecule with pro-lymphangiogenic activity and to develop a tissue engineering polymeric formulation for sustained local delivery in myocardial repair.<h4>Methods</h4>Through a high-throughput screen, we identified the bioactive molecule β-(3,4-dihydroxyphenyl) lactic acid (3,4-DHPLA) as a potent stimulator of lymphatic endothelial cells (LECs). To leverage this finding, we engineered a tissue engineering polymeric formulation (TEPF) to promote lymphangiogenesis during myocardial repair. The TEPF was fabricated via an integrated strategy combining 3D printing and near-field electrospinning to incorporate 3,4-DHPLA into a biodegradable polyurethane scaffold. The resulting structure mimics the microstructure of the cardiac extracellular matrix while supporting the microenvironment-responsive release of 3,4-DHPLA.<h4>Results</h4>We evaluated the therapeutic efficacy of TEPF in rat and porcine ischemia/reperfusion injury models, which markedly improved cardiac function and significantly attenuated adverse ventricular remodeling. Single-cell RNA sequencing and <i>in vitro</i> data further revealed the dual mechanisms of TEPF, not only promoting lymphangiogenesis but also orchestrating a pro-regenerative niche via expansion of Tregs, M2 macrophages, and pro-regenerative fibroblasts (COL12A1<sup>+</sup>, COL11A1<sup>+</sup>, NRG1<sup>+</sup>).<h4>Conclusions</h4>Thus, the tissue engineering polymeric formulations may enable sustained drug release during myocardial tissue repair, thereby alleviating the pain of injection administration for patients with cardiovascular diseases and potentially facilitating patient-friendly use of other functional molecules-based therapeutic tissue engineering formulations through durable delivery.",
-      "date": "2026-10-12",
-      "authors": [
-        "Liu Z",
-        "Li R",
-        "Huang W"
-      ],
-      "doi": "10.1016/j.bioactmat.2026.08.048"
+      "title": "Association between Lifetime Classic Psychedelic Use and Sick Leave in a Population-Based Sample",
+      "url": "http://urn.kb.se/resolve?urn=urn:nbn:se:su:diva-210355",
+      "source": "DiVA",
+      "abstract": "Objectives: Absenteeism from work due to illness, and related costs, has increased steadily during the past decades. In recent years, there has been a reemergence of research on the therapeutic effects of classic psychedelics showing associations with both physical and mental health. However, the association between classic psychedelics and sick leave remains unknown. The aim of this study is to investigate the association between lifetime classic psychedelic use and sick leave in the past 30 da",
+      "date": "2022-10-12",
+      "authors": [],
+      "doi": ""
     },
     {
-      "title": "Glis1 regulates metabolic programming by promoting H3K18 lactylation to alleviate neuronal senescence following spinal cord injury.",
-      "url": "https://doi.org/10.1016/j.gendis.2026.102382",
-      "source": "Europe PMC",
-      "abstract": "Neuronal senescence is a significant factor impeding spinal cord injury (SCI) repair. Research indicates that Glis1, a Kruppel-like zinc finger transcription factor, is pivotal in reprogramming senescent cells and enhancing genomic stability via lactylation. Histone lactylation, an epigenetic modification using lactate as a substrate, becomes prominent post-SCI due to increased neuronal lactate levels. However, the mechanisms linking neuronal senescence and histone lactylation following SCI remain poorly understood. This study elucidates the roles of Glis1, H3K18 lactylation, and neuronal senescence through comprehensive <i>in vivo</i> and <i>in vitro</i> investigations. The findings reveal a post-SCI rise in neuronal lactate levels, accompanied by cellular senescence. Furthermore, upregulation of Glis1 attenuates senescence and promotes histone lactylation. The downstream target secretogranin II (SCG2), identified via ChIP-seq and RNA-seq, was found to exert negative feedback on glycolytic metabolism and lactylation, thereby suppressing neuronal senescence. These results unveil a novel regulatory mechanism of Glis1 in neuronal senescence following SCI through the p300/H3K18la/SCG2 axis, offering a new therapeutic target for spinal cord repair.",
-      "date": "2026-07-23",
-      "authors": [
-        "Li D",
-        "Lu X",
-        "Gong Z"
-      ],
-      "doi": "10.1016/j.gendis.2026.102382"
+      "title": "Att möta Gud genom psykedeliska substanser : En innehållsanalytisk rapport av psykedeliska substansers effekt på människors livsåskådning och upplevelser av gudsmöten ur ett religionsvetenskapligt perspektiv",
+      "url": "http://urn.kb.se/resolve?urn=urn:nbn:se:kau:diva-74736",
+      "source": "DiVA",
+      "abstract": "Ändamålet med föreliggande rapport har varit att undersöka åtta personliga skildringar för att ta reda på hur deras livsåskådning ser ut efter att ha brukat psykedeliska substanser, samt undersöka huruvida något möte med Gud eller någon annan ”högre makt”, förekom under rusningstiden. För att besvara ändamålet har rapporten brutits ner till två frågeställningar, där den första hanterar vad som händer med livsåskådningen och det andra gudsmötet. För att besvara frågeställningarna har en kvalitati",
+      "date": "2019-09-18",
+      "authors": [],
+      "doi": ""
     },
     {
-      "title": "Unveiling Ayahuasca: Comprehensive study of botanical and chemical diversity.",
-      "url": "https://doi.org/10.1016/j.jep.2026.122404",
-      "source": "Europe PMC",
-      "abstract": "Ayahuasca is an entheogenic beverage traditionally used by Indigenous peoples and local communities throughout Amazonia. Its preparation typically involves the vine Banisteriopsis caapi and the leaves of Psychotria viridis, widely recognized as its principal ingredients. Other plant species and ethnotaxa have also been historically reported in association with ayahuasca preparation, but their identities and supporting evidence remain unclear.<h4>Aim of the study</h4>This study compiles plant species and ethnotaxa historically reported in association with ayahuasca preparation and evaluates the ethnobotanical, taxonomic, and phytochemical evidence supporting these records.<h4>Materials and methods</h4>A narrative review of ethnobotanical and phytochemical literature was integrated with herbarium voucher data. Species were assessed according to the strength of available evidence, including peer-reviewed records, herbarium voucher records associated with vernacular names, and current taxonomic concepts. This framework distinguished taxa with robust support from those with limited documentation.<h4>Results</h4>Twenty-four vine species (Malpighiaceae) and thirteen species reported as leaf ingredients (Malpighiaceae and Rubiaceae) were identified, together with 119 B. caapi and two P. viridis ethnotaxa. Five vine and four leaf species were supported by both literature and voucher records and classified as historically confirmed ingredients. Ten vine and three leaf species were supported only by voucher records and classified as putative ayahuasca-associated taxa, whereas nine vine and six leaf species lacked sufficient evidence and were excluded. In addition, eighty species were identified as occasional additives to the ayahuasca beverage. Phytochemical data remain heavily concentrated on B. caapi and P. viridis.<h4>Conclusions</h4>Ayahuasca is associated with greater botanical diversity than is currently recognized, although supporting evidence varies among taxa. An evidence-based framework is essential for distinguishing historically supported ingredients from putative taxa and for guiding future research.",
-      "date": "2026-09-24",
-      "authors": [
-        "Saavedra-Saenz YC",
-        "E Silva MS",
-        "Estrada Semprun OE"
-      ],
-      "doi": "10.1016/j.jep.2026.122404"
+      "title": "Att negera verkligheten - En utforskning av ontologisk chock och psykedeliska erfarenheter : En översiktsstudie",
+      "url": "http://urn.kb.se/resolve?urn=urn:nbn:se:kau:diva-99980",
+      "source": "DiVA",
+      "abstract": "Background: Psychedelics are currently undergoing a renaissance both within and outside healthcare contexts. There is general agreement that these substances have potential in healthcare, but the risks are still not fully understood. The concept of ontological shock is used sparingly and unclearly, especially for therapeutic purposes. Therefore, we believe there is a knowledge gap to illuminate, which this paper aims to do. Purpose: The purpose of the study is to explore and understand the pheno",
+      "date": "2024-07-01",
+      "authors": [],
+      "doi": ""
     },
     {
       "title": "CZ",
       "url": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2018-004480-31/CZ",
       "source": "EU Clinical Trials Register",
       "abstract": "",
-      "date": "2026-12-02",
+      "date": "2026-12-03",
       "authors": [],
       "doi": ""
     },
@@ -493,7 +452,7 @@
       "url": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2020-005037-32/CZ",
       "source": "EU Clinical Trials Register",
       "abstract": "",
-      "date": "2026-12-02",
+      "date": "2026-12-03",
       "authors": [],
       "doi": ""
     },
@@ -502,7 +461,7 @@
       "url": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2021-002909-10/NL",
       "source": "EU Clinical Trials Register",
       "abstract": "",
-      "date": "2026-12-02",
+      "date": "2026-12-03",
       "authors": [],
       "doi": ""
     },
@@ -511,7 +470,7 @@
       "url": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2015-000550-37/NL",
       "source": "EU Clinical Trials Register",
       "abstract": "",
-      "date": "2026-12-02",
+      "date": "2026-12-03",
       "authors": [],
       "doi": ""
     },
@@ -520,7 +479,7 @@
       "url": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2021-000041-40/NL",
       "source": "EU Clinical Trials Register",
       "abstract": "",
-      "date": "2026-12-02",
+      "date": "2026-12-03",
       "authors": [],
       "doi": ""
     },
@@ -529,7 +488,7 @@
       "url": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2020-000829-55/DK",
       "source": "EU Clinical Trials Register",
       "abstract": "",
-      "date": "2026-12-02",
+      "date": "2026-12-03",
       "authors": [],
       "doi": ""
     },
@@ -538,7 +497,7 @@
       "url": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2020-002790-94/SE",
       "source": "EU Clinical Trials Register",
       "abstract": "",
-      "date": "2026-12-02",
+      "date": "2026-12-03",
       "authors": [],
       "doi": ""
     },
@@ -547,7 +506,7 @@
       "url": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2021-006200-33/FI",
       "source": "EU Clinical Trials Register",
       "abstract": "",
-      "date": "2026-12-02",
+      "date": "2026-12-03",
       "authors": [],
       "doi": ""
     },
@@ -556,7 +515,7 @@
       "url": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2019-004812-73/NL",
       "source": "EU Clinical Trials Register",
       "abstract": "",
-      "date": "2026-12-02",
+      "date": "2026-12-03",
       "authors": [],
       "doi": ""
     },
@@ -565,7 +524,7 @@
       "url": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2022-002369-14/BE",
       "source": "EU Clinical Trials Register",
       "abstract": "",
-      "date": "2026-12-02",
+      "date": "2026-12-03",
       "authors": [],
       "doi": ""
     },

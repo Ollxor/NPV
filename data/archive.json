@@ -1,6 +1,110 @@
 {
   "items": [
     {
+      "title": "5-HT2A receptor and psychedelics: a trip through the mechanisms of action and therapeutic potential in mental disorders.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43132790/",
+      "source": "PubMed",
+      "date": "2026-09-14",
+      "authors": [
+        "Asim Muhammad",
+        "Soares Julia A Galiza",
+        "Tucciarone Jason M"
+      ],
+      "doi": "10.1038/s41398-026-04455-y",
+      "summary_en": "Review examining the 5-HT2A serotonin receptor's role in mediating psychedelic effects. Evidence shows psychedelics act as agonists at this receptor, altering cognition, perception, and mood through circuit-specific neurotransmission and neuroplasticity promotion. The review synthesizes neuroanatomical distribution, signaling pathways, and psychiatric implications, identifying the receptor as a therapeutic target. Key challenge: mapping neural circuits linking 5-HT2A activation to specific behavioral outcomes in neuropsychiatric disorders.",
+      "notable": false,
+      "notable_reason": null,
+      "study_type": "review",
+      "substances": [
+        "psilocybin",
+        "lsd",
+        "mescaline",
+        "other"
+      ],
+      "added_at": "2026-12-04T15:11:26.924658+00:00"
+    },
+    {
+      "title": "Repeated intravenous ketamine treatment and paired associative stimulation-related changes in TMS-evoked activity of the dorsolateral prefrontal cortex in treatment-resistant depression: A TMS-EEG study.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43131784/",
+      "source": "PubMed",
+      "date": "2026-11-30",
+      "authors": [
+        "Taniguchi Keita",
+        "Kaneko Naotsugu",
+        "Wada Masataka"
+      ],
+      "doi": "10.1016/j.psychres.2026.117663",
+      "summary_en": "Double-blind RCT (n=29) using TMS-EEG to measure brain activity changes in treatment-resistant depression patients. Repeated ketamine (n=13) versus placebo (n=16) followed by paired associative stimulation. Ketamine increased beta-band oscillations (23-28 Hz) at 15 min post-stimulation in dorsolateral prefrontal cortex, while placebo decreased them. No significant correlation with symptom improvement observed.",
+      "notable": false,
+      "notable_reason": null,
+      "study_type": "rct",
+      "substances": [
+        "ketamine"
+      ],
+      "added_at": "2026-12-04T15:11:26.924658+00:00"
+    },
+    {
+      "title": "Preclinical pharmacology of psilocybin: review of pharmacokinetics, behavioral effects, and transcriptomic insights in healthy rodents.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43126858/",
+      "source": "PubMed",
+      "date": "2026-12-02",
+      "authors": [
+        "Mlost Jakub",
+        "Pollak Dorocic Iskra"
+      ],
+      "doi": "10.1038/s41398-026-04563-9",
+      "summary_en": "Preclinical pharmacology of psilocybin: review of pharmacokinetics, behavioral effects, and transcriptomic insights in healthy rodents.",
+      "notable": false,
+      "notable_reason": null,
+      "study_type": "review",
+      "substances": [
+        "psilocybin"
+      ],
+      "added_at": "2026-12-04T15:11:26.924658+00:00"
+    },
+    {
+      "title": "Esketamine ameliorates depression-associated cognitive impairment accompanied by restoration of prefrontal GABAergic-related molecular expression and neuroplasticity.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43132169/",
+      "source": "PubMed",
+      "date": "2026-12-03",
+      "authors": [
+        "Liu Longfei",
+        "Hu Yongxue",
+        "Li Peifan"
+      ],
+      "doi": "10.1016/j.pnpbp.2026.112033",
+      "summary_en": "Rat study (CUMS + isolation model) found esketamine reversed depression-linked cognitive deficits and restored prefrontal GABAergic signaling and neuroplasticity markers. Behavioral tests showed improved learning, memory, and social cognition; histological analysis revealed restored dendritic structure and synaptic density. Molecular docking suggested esketamine interacts with GABAergic targets.",
+      "notable": false,
+      "notable_reason": null,
+      "study_type": "preclinical",
+      "substances": [
+        "ketamine"
+      ],
+      "added_at": "2026-12-04T15:11:26.924658+00:00"
+    },
+    {
+      "title": "Corrigendum to \"Microdosing psychedelics: What, why, when, and how often? Insights from an international survey of people who use psychedelics\" [International Journal of Drug Policy, Volume 156, 105459].",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43131880/",
+      "source": "PubMed",
+      "date": "2026-12-03",
+      "authors": [
+        "Petranker Rotem",
+        "Syed Omer A",
+        "Sobolenko Valentyn"
+      ],
+      "doi": "10.1016/j.drugpo.2026.105626",
+      "summary_en": "Corrigendum to a study on microdosing hallucinogens based on an international survey of users. The original article examined patterns, motivations, and frequencies of microdosing practices. This correction addresses errors in the published version in the International Journal of Drug Policy.",
+      "notable": false,
+      "notable_reason": null,
+      "study_type": "qualitative",
+      "substances": [
+        "psilocybin",
+        "lsd",
+        "other"
+      ],
+      "added_at": "2026-12-04T15:11:26.924658+00:00"
+    },
+    {
       "title": "Pharmacological Inhibition of MAPK Signaling Attenuates LSD-Induced Hallucinogenic-like Effects and Differentially Modulates Persistent Behavioral and Structural Plasticity in Mice.",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43124893/",
       "source": "PubMed",

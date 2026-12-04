@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T08:00:12.903131+00:00",
+  "generated_at": "2026-12-04T15:12:45.259723+00:00",
   "items": [
     {
       "title": "Feasibility and tolerability of psilocybin for phantom limb pain",
@@ -63,6 +63,100 @@
         "other"
       ],
       "added_at": "2026-11-02T16:23:16.533919+00:00"
+    },
+    {
+      "title": "Esketamine ameliorates depression-associated cognitive impairment accompanied by restoration of prefrontal GABAergic-related molecular expression and neuroplasticity.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43132169/",
+      "source": "PubMed",
+      "date": "2026-12-03",
+      "authors": [
+        "Liu Longfei",
+        "Hu Yongxue",
+        "Li Peifan"
+      ],
+      "doi": "10.1016/j.pnpbp.2026.112033",
+      "summaries": {
+        "en": "Rat study (CUMS + isolation model) found esketamine reversed depression-linked cognitive deficits and restored prefrontal GABAergic signaling and neuroplasticity markers. Behavioral tests showed improved learning, memory, and social cognition; histological analysis revealed restored dendritic structure and synaptic density. Molecular docking suggested esketamine interacts with GABAergic targets.",
+        "sv": "Råttstudie (CUMS + isoleringsmodell) visade att esketamin reverserade depressionskopplad kognitiv nedsättning och återställde prefrontala GABAerga signaler och neuroplasticitetmarkörer. Beteendetester visade förbättrat lärande, minne och social kognition; histologisk analys visade återställd dendritsstruktur och synaptisk densitet.",
+        "no": "Rottetudie (CUMS + isoleringsmodell) viste at esketamin reverserte depresjonsassosiert kognitiv svikt og gjenopprettet prefrontale GABAerge signaler og neuroplastisitetsmarkører. Atferdstester viste forbedret læring, minne og sosial kognisjon; histologisk analyse viste gjenopprettet dendritstruktur og synaptisk tetthet.",
+        "da": "Rottestudie (CUMS + isoleringsmodel) viste, at esketamin reverserede depressionsrelateret kognitiv svækkelse og genoprattede præfrontale GABAerge signaler og neuroplasticitetsmærkører. Adfærdstests viste forbedret læring, hukommelse og social kognition; histologisk analyse viste genoprættet dendritustruktur og synaptisk tæthed.",
+        "fi": "Rottakoe (CUMS + eristysmallia) osoitti esketamiinin käänteistävän depression-liittyvää kognitiivista heikkenemistä ja palauttavan prefrontaalisia GABAergisia signaaleja ja neuroplastisuusmarkkereja. Käyttäytymistestit osoittivat parantuneita oppimista, muistia ja sosiaalista kognitiota; histologinen analyysi paljasti palautuneen denriittirakenteet ja synaptisen tiheyden.",
+        "is": "Rotnarannsókn (CUMS + einangrunarlíkan) sýndi að esketamín sneri við þunglyndi-tengdri vitsmunakreppu og endurheimti framhiminakúpulæg GABA-merki og taugasveigjanleikamerkra. Hegðunarpróf sýndu bætta nám, minni og samfélagslega hugsun; sæfræðileg greining sýndi endurheimta greinum og synaptiskri þéttleika.",
+        "et": "Rottide uuring (CUMS + isoleerimismudel) näitas, et esketamiin pöördis depressiooniaga seotud kognitiivset kahjustust ja taastas prefrontaalseid GABAergseid signaale ning neuroplastitsusmarkereid. Käitumistestid näitasid paranenud õpet, mälu ja sotsiaalset tunnetust; histoloogiline analüüs näitas taastunud dendriitide struktuuri ja sünaptilist tihedust.",
+        "lv": "Žurku pētījums (CUMS + izolācijas modelis) parādīja, ka esketamīns apvērsa ar depresiju saistītu kognitīvu pasliktināšanos un atjaunoja prefrontālos GABAerģos signālus un neuroplastitātes marķierus. Uzvedības testi parādīja uzlabotu mācīšanos, atmiņu un sociālo izziņu; histoloģiskā analīze parādīja atjaunotu dendītu struktūru un sinaptisko blīvumu.",
+        "lt": "Žiurkių tyrimas (CUMS + izoliavimo modelis) parodė, kad esketaminas atkeičia su depresija susijusią kognityvinę negalią ir atkuria prefrontalinius GABA signalus bei neuroplastiškumo žymeklius. Elgesio testai parodė pagerėjusią mokymąsi, atmintį ir socialinį pažinimą; histologinė analizė atskleidė atkurtą dendritinę struktūrą ir sinaptinį tankį."
+      },
+      "notable": false,
+      "notable_reasons": null,
+      "relevance_score": 3,
+      "study_type": "preclinical",
+      "substances": [
+        "ketamine"
+      ],
+      "added_at": "2026-12-04T15:11:26.924658+00:00"
+    },
+    {
+      "title": "Corrigendum to \"Microdosing psychedelics: What, why, when, and how often? Insights from an international survey of people who use psychedelics\" [International Journal of Drug Policy, Volume 156, 105459].",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43131880/",
+      "source": "PubMed",
+      "date": "2026-12-03",
+      "authors": [
+        "Petranker Rotem",
+        "Syed Omer A",
+        "Sobolenko Valentyn"
+      ],
+      "doi": "10.1016/j.drugpo.2026.105626",
+      "summaries": {
+        "en": "Corrigendum to a study on microdosing hallucinogens based on an international survey of users. The original article examined patterns, motivations, and frequencies of microdosing practices. This correction addresses errors in the published version in the International Journal of Drug Policy.",
+        "sv": "Rättelse till en studie om microdosering av hallucogener baserad på en internationell enkät bland användare. Originalartikeln undersökte mönster, motiv och frekvens för microdoseringspraxis. Denna rättelse åtgärdar fel i den publicerade versionen i International Journal of Drug Policy.",
+        "no": "Rettelse til en studie om microdosering av hallusinogener basert på en internasjonal undersøkelse av brukere. Originalartikkelen undersøkte mønstre, motivasjoner og frekvens for microdoseringspraksis. Denne rettelsen adresserer feil i den publiserte versjonen i International Journal of Drug Policy.",
+        "da": "Rettelse til en undersøgelse om microdosering af hallucinogener baseret på en international survey blandt brugere. Originalartiklen undersøgte mønstre, motivationer og hyppighed for microdoseringspraksis. Denne rettelse behandler fejl i den publicerede version i International Journal of Drug Policy.",
+        "fi": "Korjaus hallusinogeenien mikrodosointia koskevaan tutkimukseen, joka perustui käyttäjille suunnattuun kansainväliseen kyselyyn. Alkuperäinen artikkeli tutki mikrodosointiharjoitusten malleja, motivaatioita ja tiheyttä. Tämä korjaus osoittelee virheitä International Journal of Drug Policyn julkaistussa versiossa.",
+        "is": "Leiðrétting á rannsókn um örsmádosir hallusnógena byggð á alþjóðlegri könnun meðal notenda. Upprunalega greinin kannaði mynstur, hvatir og tíðni örsmádosaframkvæmda. Þessi leiðrétting bætir villur í birtri útgáfu í International Journal of Drug Policy.",
+        "et": "Parandustäiendus psühhodeleenide mikrodoosimine käsitleva uuringu kohta, mis põhines kasutajatele suunatud rahvusvahelisel uuringul. Algne artikkel uuris mikrodoseerimispraktika mustreid, põhjuseid ja sagedust. See parandus käsitleb vigu International Journal of Drug Policy avaldatud versioonis.",
+        "lv": "Labojums pētījumam par psihodēlisko vielu mikrodozēšanu, kas balstīts uz starptautisku aptauju starp lietotājiem. Sākotnējais raksts pētīja mikrodozēšanas prakses modeļus, motīvus un biežumu. Šis labojums novērš kļūdas, kas atrodas publicētajā versijā International Journal of Drug Policy.",
+        "lt": "Pataisa studijoje apie psichedelinių medžiagų mikrodozavimą, kuri grindžiama tarptautine vartotojų apklausa. Originalus straipsnis nagrinėjo mikrodozavimo praktikos modelius, motyvus ir dažnumą. Šis pataisos straipsnis ištaiso klaidus, esančias International Journal of Drug Policy publikuotoje versijoje."
+      },
+      "notable": false,
+      "notable_reasons": null,
+      "relevance_score": 3,
+      "study_type": "qualitative",
+      "substances": [
+        "psilocybin",
+        "lsd",
+        "other"
+      ],
+      "added_at": "2026-12-04T15:11:26.924658+00:00"
+    },
+    {
+      "title": "Preclinical pharmacology of psilocybin: review of pharmacokinetics, behavioral effects, and transcriptomic insights in healthy rodents.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43126858/",
+      "source": "PubMed",
+      "date": "2026-12-02",
+      "authors": [
+        "Mlost Jakub",
+        "Pollak Dorocic Iskra"
+      ],
+      "doi": "10.1038/s41398-026-04563-9",
+      "summaries": {
+        "en": "Preclinical pharmacology of psilocybin: review of pharmacokinetics, behavioral effects, and transcriptomic insights in healthy rodents.",
+        "sv": "Preclinical pharmacology of psilocybin: review of pharmacokinetics, behavioral effects, and transcriptomic insights in healthy rodents.",
+        "no": "Preclinical pharmacology of psilocybin: review of pharmacokinetics, behavioral effects, and transcriptomic insights in healthy rodents.",
+        "da": "Preclinical pharmacology of psilocybin: review of pharmacokinetics, behavioral effects, and transcriptomic insights in healthy rodents.",
+        "fi": "Preclinical pharmacology of psilocybin: review of pharmacokinetics, behavioral effects, and transcriptomic insights in healthy rodents.",
+        "is": "Preclinical pharmacology of psilocybin: review of pharmacokinetics, behavioral effects, and transcriptomic insights in healthy rodents.",
+        "et": "Preclinical pharmacology of psilocybin: review of pharmacokinetics, behavioral effects, and transcriptomic insights in healthy rodents.",
+        "lv": "Preclinical pharmacology of psilocybin: review of pharmacokinetics, behavioral effects, and transcriptomic insights in healthy rodents.",
+        "lt": "Preclinical pharmacology of psilocybin: review of pharmacokinetics, behavioral effects, and transcriptomic insights in healthy rodents."
+      },
+      "notable": false,
+      "notable_reasons": null,
+      "relevance_score": 4,
+      "study_type": "review",
+      "substances": [
+        "psilocybin"
+      ],
+      "added_at": "2026-12-04T15:11:26.924658+00:00"
     },
     {
       "title": "When conviction borrows the authority of evidence: psychedelics deserve better.",
@@ -293,6 +387,37 @@
         "mdma"
       ],
       "added_at": "2026-11-30T19:35:37.968060+00:00"
+    },
+    {
+      "title": "Repeated intravenous ketamine treatment and paired associative stimulation-related changes in TMS-evoked activity of the dorsolateral prefrontal cortex in treatment-resistant depression: A TMS-EEG study.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43131784/",
+      "source": "PubMed",
+      "date": "2026-11-30",
+      "authors": [
+        "Taniguchi Keita",
+        "Kaneko Naotsugu",
+        "Wada Masataka"
+      ],
+      "doi": "10.1016/j.psychres.2026.117663",
+      "summaries": {
+        "en": "Double-blind RCT (n=29) using TMS-EEG to measure brain activity changes in treatment-resistant depression patients. Repeated ketamine (n=13) versus placebo (n=16) followed by paired associative stimulation. Ketamine increased beta-band oscillations (23-28 Hz) at 15 min post-stimulation in dorsolateral prefrontal cortex, while placebo decreased them. No significant correlation with symptom improvement observed.",
+        "sv": "Dubbelblind RCT (n=29) med TMS-EEG för att mäta hjärnaktivitet hos patienter med behandlingsresistent depression. Upprepad ketamin (n=13) mot placebo (n=16) följt av parad associativ stimulering. Ketamin ökade beta-bandoscillationer (23-28 Hz) 15 min efter stimulering i dorsolateral prefrontal cortex, medan placebo minskade dem. Ingen signifikant korrelation med symptomförbättring observerades.",
+        "no": "Dobbeltblindet RCT (n=29) med TMS-EEG for å måle hjerneaktivitet hos pasienter med behandlingsresistent depresjon. Gjentatt ketamin (n=13) versus placebo (n=16) fulgt av sammenkoblet assosativ stimulering. Ketamin økte beta-båndoscillasjoner (23-28 Hz) 15 min etter stimulering i dorsolateral prefrontal cortex, mens placebo reduserte dem. Ingen signifikant korrelasjon med symptomforbedring ble observert.",
+        "da": "Dobbeltblindet RCT (n=29) med TMS-EEG til måling af hjerneaktivitet hos patienter med behandlingsresistent depression. Gentagen ketamin (n=13) versus placebo (n=16) efterfulgt af paaret associativ stimulation. Ketamin øgede beta-båndoscillationer (23-28 Hz) 15 min efter stimulation i dorsolateral prefrontal cortex, mens placebo reducerede dem. Ingen signifikant korrelation med symptomforbedring blev observeret.",
+        "fi": "Kaksoissokkoutettu satunnaistettu kontrolloitu tutkimus (n=29) TMS-EEG:llä mitattiin aivoaktiivisuutta hoitoresistenteillä masennuspotilailla. Toistuva ketamiini (n=13) versus placebo (n=16) seurattuna pareittain assosoidulla stimulaatiolla. Ketamiini lisäsi beta-kaistojen värähtelyä (23-28 Hz) 15 minuuttia stimulaation jälkeen dorsolateraalisessa prefrontaalikorteksissa, kun taas placebo vähensi sitä. Merkittävää korrelaatiota oireiston paranemisen kanssa ei havaittu.",
+        "is": "Tvöfalt blindað slembiraðað samanburðarrannsókn (n=29) með TMS-EEG til að mæla heilastarfsemi hjá sjúklingum með meðferðarþolna þunglyndi. Endurtekin ketamín (n=13) á móti lyfleysu (n=16) og pöruð samtenging stimúlunar. Ketamín jók beta-benda sveiflur (23-28 Hz) 15 mínútum eftir stimúlun í dorsolateral prefrontal cortex, en lyfleysa minnkaði þær. Engin marktæk fylgni við bata einkennafléttu kom fram.",
+        "et": "Topeltpime randomiseeritud kontrollitud uuring (n=29) kasutades TMS-EEG-d aju aktiivsuse mõõtmiseks ravi-resistentse depressiooni patsientidel. Korduv ketamiin (n=13) versus platseebo (n=16) millele järgnes paariline assotsiatiivne stimulatsioon. Ketamiin suurendas beeta-ribade võnkumisi (23-28 Hz) stimulatsiooni järel 15 minutiga dorsolaateraalses prefrontaalkorteksis, samas kui platseebo neid vähendas. Märkimisväärseid korrelatsioone sümptomite paranemisega ei tuvastatud.",
+        "lv": "Dubultslēpts randomizēts kontrolēts pētījums (n=29), izmantojot TMS-EEG smadzeņu aktivitātes mērīšanai pacientiem ar ārstēšanai resistentu depresiju. Atkārtota ketamīna (n=13) salīdzinājums ar placebō (n=16), kam sekoja pāru asociatīvā stimulācija. Ketamīns palielināja beta-joslas svārstības (23-28 Hz) 15 minūtes pēc stimulācijas dorsolaterālajā prefrontālajā garozā, savukārt placebō tās samazināja. Nozīmīgas korelācijas ar simptomiem uzlabošanos netika konstatētas.",
+        "lt": "Dvigubai aklas randomizuota kontroliuojama studija (n=29), naudojant TMS-EEG smegenų aktyvumui matuoti ligonių, kurie atspario gydymui depresija. Pakartota ketaminas (n=13) vs placebo (n=16) po to sekė porinė asociacinė stimuliacija. Ketaminas padidino beta juostos svyravimus (23-28 Hz) 15 minučių po stimuliavimo dorsolateraliame priekinės žievės regione, tuo tarpu placebo juos sumažino. Reikšmingos koreliacijos su simptomų pagejimu nenustatyta."
+      },
+      "notable": false,
+      "notable_reasons": null,
+      "relevance_score": 4,
+      "study_type": "rct",
+      "substances": [
+        "ketamine"
+      ],
+      "added_at": "2026-12-04T15:11:26.924658+00:00"
     },
     {
       "title": "Ultrasonic potentiation of ketamine neuromodulation.",
@@ -1804,129 +1929,6 @@
         "psilocybin"
       ],
       "added_at": "2026-11-06T14:28:41.212579+00:00"
-    },
-    {
-      "title": "Ketamine, an interoceptive associative agent? Evidence from ketamine-assisted Mindfulness-Oriented Recovery Enhancement for opioid use disorder.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42989695/",
-      "source": "PubMed",
-      "date": "2026-11-05",
-      "authors": [
-        "Lewis Benjamin R",
-        "Garland Eric L"
-      ],
-      "doi": "10.1177/02698811261495546",
-      "summaries": {
-        "en": "A randomized controlled trial examined ketamine-assisted psychotherapy (KAP) combined with Mindfulness-Oriented Recovery Enhancement (MORE) in 68 adults with opioid use disorder on buprenorphine. Participants receiving MORE + KAP showed greater increases in body awareness salience during the first 35 treatment days compared to MORE alone, measured via ecological momentary assessment. Improved interoceptive regulatory capacity mediated reduced opioid craving, suggesting ketamine may facilitate interoceptive learning and support addiction recovery.",
-        "sv": "En randomiserad kontrollerad studie undersökte ketaminassisterad psykoterapi (KAP) kombinerad med Mindfulness-Oriented Recovery Enhancement (MORE) hos 68 vuxna med opioidanvändarsyndrom på buprenorfin. Deltagare som fick MORE + KAP visade större ökningar i medvetenhet om kroppsliga signaler under de första 35 behandlingsdagarna jämfört med endast MORE, mätt via ekologisk momentan bedömning. Förbättrad interoceptiv reglering medierade minskad opioidbegjäring, vilket tyder på att psykedelika kan underlätta interoceptiv inlärning.",
-        "no": "En randomisert kontrollert studie undersøkte ketaminassistert psykoterapi (KAP) kombinert med Mindfulness-Oriented Recovery Enhancement (MORE) hos 68 voksne med opioidbruksstorniss på buprenorfin. Deltakere som fikk MORE + KAP viste større økning i bevissthet om kroppslige signaler de første 35 behandlingsdagene sammenlignet med kun MORE, målt via økologisk momentan vurdering. Forbedret interoceptiv regulering formidlet redusert opioidcraving, noe som tyder på at psykedelika kan fremme interoceptiv læring.",
-        "da": "Et randomiseret kontrolleret forsøg undersøgte ketaminassisteret psykoterapi (KAP) kombineret med Mindfulness-Oriented Recovery Enhancement (MORE) hos 68 voksne med opioidbrugsstorniss på buprenorfin. Deltagere som fik MORE + KAP viste større stigning i bevidsthed om kropslige signaler de første 35 behandlingsdage sammenlignet med kun MORE, målt via økologisk momentan vurdering. Forbedret interoceptiv regulering formidlede reduceret opioidtrang, hvilket tyder på at psykedelika kan fremme interoceptiv læring.",
-        "fi": "Satunnaistettu kontrolloitu tutkimus tutki ketamiiniavosteista psykoterapiaa (KAP) yhdistettynä Mindfulness-Oriented Recovery Enhancement -ohjelmaan (MORE) 68:ssa aikuisella opioidiuse-häiriön kanssa buprenorfiinilla. MORE + KAP -ryhmä osoitti suurempaa nousua kehontietoisuudessa ensimmäisten 35 hoitopäivän aikana verrattuna vain MORE-ryhmään, mitattuna ekologisella hetkellisellä arvioinnilla. Parantunut interoceptiivinen sääntely vähensi opioidihalua, mikä viittaa psykedeleiksi kutsuttujen aineiden edistävän interoceptiivista oppimista.",
-        "is": "Slembið stýrt rannsókn skoðaði ketamínstudda sálkræna meðferð (KAP) sameinuð Mindfulness-Oriented Recovery Enhancement (MORE) hjá 68 fullorðnum með misnotkun á ópióíðum á buprenorphin. Þátttakendur sem fengu MORE + KAP sýndu meiri aukningn í meðvitund um líkamssignala fyrstu 35 meðferðardaga samanborið við eingöngu MORE, mælt með vistfræðilegri stundlegri mati. Bætt inturceptíf stjórnun minnkaði löngun eftir ópióíðum, sem bendir til þess að víðlæk víðlæk efni geti auðveldað inturceptífa nám.",
-        "et": "Randomiseeritud kontrollitud uuring uuris ketamiini-asistentteeritud psühhoteraapiast (KAP) kombineerituna Mindfulness-Oriented Recovery Enhancement'iga (MORE) 68 täiskasvanul opioidikasutuse häirega buprenorfiini kasutamisel. MORE + KAP rühma osalejad näitasid suuremaid suurusi kehakaitse teadlikkuses esimese 35 ravi päeva jooksul võrreldes ainult MORE-rühmaga, mõõdetuna ökoloogilise hetkelise hinnanguga. Paranenud interoceptiivne regulatsioon vahendas opioidisisalduse iha, mis viitab psühhedeelikumide võimalusele edendada interoceptiivset õppimist.",
-        "lv": "Randomizēts kontrolēts pētījums pārbaudīja ketamīna asistētu psihoterapiju (KAP) kombinētu ar Mindfulness-Oriented Recovery Enhancement (MORE) 68 pieaugušajiem ar opiātu lietošanas traucējumiem, kuri saņēma buprenorfīnu. MORE + KAP grupas dalībnieki parādīja lielāku ķermeņa signālu apzināšanās pieaugumu pirmajās 35 ārstēšanas dienās salīdzinājumā ar tikai MORE grupu, mērot ar ekoloģisku momentāno novērtējumu. Uzlabota interoceptīvā regulācija starpniecībā samazināja opiātu ilgas, norādot, ka psihedēliki var vērtīgi interoceptīvai mācībai.",
-        "lt": "Randomizuotas kontroliuojamas tyrimas tyrė ketamino paremtą psichoteraziją (KAP), sujungtą su Mindfulness-Oriented Recovery Enhancement (MORE), 68 suaugusiems, turintiems opioido vartojimo sutrikimą, vartojusiems buprenorfiną. MORE + KAP grupės dalyviai rodė didesnį kūno signalų sąmoningumo padidėjimą per pirmas 35 gydymo dienas, palyginti su tik MORE grupe, matuojant ekologiniu momentaliu vertinimu. Pagerėjusi interoceptyvi reguliacija sumažino opioidų troškimą, rrodydama, kad psichedelikai gali skatinti interoceptyvų mokymąsi."
-      },
-      "notable": false,
-      "notable_reasons": null,
-      "relevance_score": 4,
-      "study_type": "rct",
-      "substances": [
-        "ketamine"
-      ],
-      "added_at": "2026-11-06T14:28:41.212579+00:00"
-    },
-    {
-      "title": "Intermittent theta burst stimulation to extend early ketamine response in treatment-resistant depression: A preliminary enriched randomized, double-blind, sham-controlled trial.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42983941/",
-      "source": "PubMed",
-      "date": "2026-11-04",
-      "authors": [
-        "Su Tung-Ping",
-        "Huang Mao-Hsuan",
-        "Chang Wan-Chen"
-      ],
-      "doi": "10.1111/pcn.70165",
-      "summaries": {
-        "en": "Intermittent theta burst stimulation to extend early ketamine response in treatment-resistant depression: A preliminary enriched randomized, double-blind, sham-controlled trial.",
-        "sv": "Intermittent theta burst stimulation to extend early ketamine response in treatment-resistant depression: A preliminary enriched randomized, double-blind, sham-controlled trial.",
-        "no": "Intermittent theta burst stimulation to extend early ketamine response in treatment-resistant depression: A preliminary enriched randomized, double-blind, sham-controlled trial.",
-        "da": "Intermittent theta burst stimulation to extend early ketamine response in treatment-resistant depression: A preliminary enriched randomized, double-blind, sham-controlled trial.",
-        "fi": "Intermittent theta burst stimulation to extend early ketamine response in treatment-resistant depression: A preliminary enriched randomized, double-blind, sham-controlled trial.",
-        "is": "Intermittent theta burst stimulation to extend early ketamine response in treatment-resistant depression: A preliminary enriched randomized, double-blind, sham-controlled trial.",
-        "et": "Intermittent theta burst stimulation to extend early ketamine response in treatment-resistant depression: A preliminary enriched randomized, double-blind, sham-controlled trial.",
-        "lv": "Intermittent theta burst stimulation to extend early ketamine response in treatment-resistant depression: A preliminary enriched randomized, double-blind, sham-controlled trial.",
-        "lt": "Intermittent theta burst stimulation to extend early ketamine response in treatment-resistant depression: A preliminary enriched randomized, double-blind, sham-controlled trial."
-      },
-      "notable": false,
-      "notable_reasons": null,
-      "relevance_score": 4,
-      "study_type": "rct",
-      "substances": [
-        "ketamine"
-      ],
-      "added_at": "2026-11-06T14:28:41.212579+00:00"
-    },
-    {
-      "title": "From Toad Venom to Drug Development: The Clinical Pharmacology of Mebufotenin (5-MeO-DMT) in Treatment-Resistant Depression.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42983054/",
-      "source": "PubMed",
-      "date": "2026-11-04",
-      "authors": [
-        "Likić Robert",
-        "Radanović Igor",
-        "Rkman Deni"
-      ],
-      "doi": "10.1007/s40263-026-01346-0",
-      "summaries": {
-        "en": "A narrative review examines mebufotenin (5-MeO-DMT), a serotonergic psychedelic in clinical development for treatment-resistant depression, which affects one-third of major depressive disorder patients. The review analyzes its clinical pharmacology through structured PubMed/MEDLINE, EMBASE, and Scopus searches through August 2026, supplemented by regulatory disclosures. Mebufotenin acts as a non-selective serotonin agonist with high affinity for 5-HT1A receptors.",
-        "sv": "En narrativ översikt undersöker mebufotenin (5-MeO-DMT), en serotoninerg psykedelikum under klinisk utveckling för behandlingsresistent depression, som drabbar en tredjedel av patienter med svår depression. Översikten analyserar dess kliniska farmakologi genom strukturerad sökning i PubMed/MEDLINE, EMBASE och Scopus fram till augusti 2026, tillsammans med myndighetsinformation. Mebufotenin fungerar som en icke-selektiv serotoninagonist med hög affinitet för 5-HT1A-receptorer.",
-        "no": "En narrativ oversikt undersøker mebufotenin (5-MeO-DMT), et serotoninerg psykedelikum under klinisk utvikling for behandlingsresistent depresjon, som rammer en tredjedel av pasienter med alvorlig depresjon. Oversikten analyserer dets kliniske farmakologi gjennom strukturert søk i PubMed/MEDLINE, EMBASE og Scopus til august 2026, sammen med regulatorisk informasjon. Mebufotenin fungerer som en ikke-selektiv serotoninagonist med høy affinitet for 5-HT1A-reseptorer.",
-        "da": "En narrativ oversigt undersøger mebufotenin (5-MeO-DMT), et serotoninerg psykedelikum under klinisk udvikling til behandlingsresistent depression, som rammer en tredjedel af patienter med alvorlig depression. Oversigten analyserer dets kliniske farmakologi gennem struktureret søgning i PubMed/MEDLINE, EMBASE og Scopus til august 2026, suppleret med regulatoriske oplysninger. Mebufotenin virker som en ikke-selektiv serotoninagonist med høj affinitet for 5-HT1A-receptorer.",
-        "fi": "Narratiivinen katsaus tutkii mebufoteniiania (5-MeO-DMT), serotonergiääristen psykedeelejä, joita kehitetään kliinisesti hoitoresistenttiin masennukseen, joka vaikuttaa kolmannekseen vakavaa masennusta sairastavista potilaista. Katsaus analysoi sen kliinistä farmakologiaa rakenteisella PubMed/MEDLINE-, EMBASE- ja Scopus-hauilla elokuuhun 2026 asti sääntelyä täydentävillä tiedoilla. Mebufotenini toimii ei-selektiivisenä serotoniniagonistina, jolla on korkea affiniteetti 5-HT1A-reseptoreille.",
-        "is": "Yfirlitið fer yfir mebufotenín (5-MeO-DMT), serótónínergt sálarflug sem er í klínískri þróun fyrir meðferðarþolna þunglyndi, sem hefur áhrif á þriðjung sjúklinga með alvarlegt þunglyndi. Yfirlitið greinir klíníska lyfjafræði þess með skipulögðu leitum í PubMed/MEDLINE, EMBASE og Scopus til ágúst 2026, ásamt eftirlitsgögnum. Mebufotenín virkar sem ósértæk serótónínagonisti með háa tengingu við 5-HT1A-viðtaka.",
-        "et": "Narratiivne ülevaade uurib mebufoteniin (5-MeO-DMT), serotonergilist psühhedeelikumi, mida arendatakse kliiniliselt raske depressiooni vastupidavaks. Ülevaade analüüsib selle kliinilist farmakoloogiat struktureeritud otsingutega PubMed/MEDLINE, EMBASE ja Scopus'es kuni augustini 2026, regulatiivsete andmetega täiendatuna. Mebufoteniin toimib mittevalikulise serotoniin-agonistina kõrge afiinsusega 5-HT1A-retseptorite suhtes.",
-        "lv": "Naratīvais pārskats pēta mebufotenīnu (5-MeO-DMT), serotoninērgu psihedeliku, kas tiek klīniski izstrādāts ārstējošai rezistentnei depresijai, kas skar trešdaļu smagi depresīvu pacientu. Pārskats analizē tā klīnisko farmakoloģiju, veicot strukturētas meklēšanas PubMed/MEDLINE, EMBASE un Scopus datu bāzēs līdz 2026. gada augustam ar normatīvo informāciju. Mebufotenīns darbojas kā neselektīvs serotonīna agonists ar augstu afinitāti 5-HT1A receptoriem.",
-        "lt": "Naratyvus apžvalga tiria mebufotenīną (5-MeO-DMT), serotoninį psichedeliką, kurį klinikinėse stadijose kuriama gydymui atsparioms depresijai, kuri paveikia trečdalį žmonių su sunkia depresija. Apžvalga analizuoja jo klinikinius farmakologinius aspektus atlikus struktūrizuotą paiešką PubMed/MEDLINE, EMBASE ir Scopus iki 2026 m. rugpjūčio mėnesio su reguliacinės informacijos papildymu. Mebufotenīnas veikia kaip neselektyvus serotonino agonistas su aukšta afinitetu 5-HT1A receptoriams."
-      },
-      "notable": false,
-      "notable_reasons": null,
-      "relevance_score": 4,
-      "study_type": "review",
-      "substances": [
-        "other"
-      ],
-      "added_at": "2026-11-06T14:28:41.212579+00:00"
-    },
-    {
-      "title": "Next-Generation Psychedelic Drug Development.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42980080/",
-      "source": "PubMed",
-      "date": "2026-Nov-04",
-      "authors": [
-        "Cameron Lindsay P",
-        "Johnson Matthew W",
-        "Murnane Kevin S"
-      ],
-      "doi": "10.1021/acschemneuro.6c00492",
-      "summaries": {
-        "en": "Review of emerging psychedelic therapies for neuropsychiatric disorders including depression, anxiety, and PTSD. The article examines novel psychedelic analogues and treatment protocols, evaluating current assay and model strengths and limitations. Provides guidance for developing next-generation psychedelic medicines.",
-        "sv": "Översikt av nya psykedeliska terapier för neuropsykiatriska störningar som depression, ångest och PTSD. Artikeln granskar nya psykedeliska analoger och behandlingsprotokoll, samt utvärderar nuvarande assayers och modellers styrkor och begränsningar. Ger vägledning för utveckling av nästa generations psykedeliska läkemedel.",
-        "no": "Oversikt over nye psykedeliske terapier for neuropsykiatriske lidelser inkludert depresjon, angst og PTSD. Artikkelen gjennomgår nye psykedeliske analoger og behandlingsprotokoller, og evaluerer styrker og begrensninger ved nåværende assayer og modeller. Gir veiledning for utvikling av neste generasjons psykedeliske legemidler.",
-        "da": "Oversigt over nye psykedeliske terapier til behandling af neuropsykiatriske lidelser som depression, angst og PTSD. Artiklen gennemgår nye psykedeliske analoger og behandlingsprotokoller samt evaluerer styrkerne og begrænsningerne ved nuværende assays og modeller. Giver vejledning for udvikling af næste generations psykedeliske lægemidler.",
-        "fi": "Katsaus uusiin psykedeliikkapohjaisiin terapioihin neuropsykiatrisiin häiriöihin, kuten masennukseen, ahdistukseen ja PTSD:hen. Artikkelissa tarkastellaan uusia psykedeliikka-analogeja ja hoitoprotokollia sekä arvioidaan nykyisten assayjen ja mallien vahvuuksia ja rajoituksia. Tarjoaa ohjeita seuraavan sukupolven psykedeliikkalääkkeiden kehittämiselle.",
-        "is": "Yfirlit yfir ný sálfræðileg meðferðarform fyrir taugasálfræðileg kvilla, þar á meðal þunglyndi, kvíða og áfallastreituraskanir. Greinin fjallar um ný sálfræðileg hliðstæður og meðferðarsamskipti, auk þess að meta styrkleika og takmarkanir núverandi prófunaraðferða. Veitir leiðbeiningar fyrir þróun sálfræðilegra lyfja næstu kynslóðar.",
-        "et": "Ülevaade uutest psühhedeelikateraapitest neuropsühhiaatriliste häirete, sealhulgas depressiooni, ärevuse ja PTSD raviks. Artikkel käsitleb uusi psühhedeliikanaloogide ja ravitava protokollide lähenemisi ning hindab praeguste testide ja mudelite tugevusi ja piiranguid. Pakub juhiseid järgmise põlvkonna psühhedeelikute arendamiseks.",
-        "lv": "Pārskats par jaunām psihedelisko terapiju pieejām neiropsiholoģiskiem traucējumiem, ieskaitant depresiju, trauksmi un PTSD. Raksts pārbauda jaunus psihedeliskos analógus un ārstēšanas protokolus, kā arī novērtē pašreizējo testu un modeļu priekšrocības un ierobežojumus. Sniedz norādījumus nākamās paaudzes psihedelisko zāļu attīstībai.",
-        "lt": "Apžvalga apie naujus psichedelinius terapijos būdus neuropsichiatriniams sutrikimams, įskaitant depresiją, nerimą ir PTSD. Straipsnis nagrinėja naujus psichedelinius analogus ir gydymo protokolus, bei vertina esamų testų ir modelių stiprybes ir apribojimus. Pateikia gaires tolimesnės kartos psichedelinių vaistų plėtrai."
-      },
-      "notable": false,
-      "notable_reasons": null,
-      "relevance_score": 4,
-      "study_type": "review",
-      "substances": [
-        "other"
-      ],
-      "added_at": "2026-11-05T14:51:05.264252+00:00"
     }
   ]
 }

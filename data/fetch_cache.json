@@ -1,7 +1,84 @@
 {
-  "date": "2026-12-03",
-  "cached_at": "2026-12-03T06:11:23.679840+00:00",
+  "date": "2026-12-04",
+  "cached_at": "2026-12-04T14:17:48.030692+00:00",
   "articles": [
+    {
+      "title": "5-HT2A receptor and psychedelics: a trip through the mechanisms of action and therapeutic potential in mental disorders.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43132790/",
+      "source": "PubMed",
+      "abstract": "Serotonin (5-hydroxytryptamine; 5-HT) modulates a vast array of brain functions via its diverse receptor subtypes. Among these, the serotonin 5-HT2A receptor (5-HT2AR) has garnered intense recent interest for its pivotal role in mediating the effects of psychedelic compounds. Substantial evidence indicates that psychedelics act as agonists at the 5-HT2AR, triggering profound alterations in cognition, perception, and mood. These effects are hypothesized to stem from the receptor's circuit-specific modulation of neurotransmission and its capacity to promote neuroplasticity. This review synthesizes current knowledge on the neuroanatomical distribution of 5-HT2ARs, their associated signaling pathways, and their implicated role in psychiatric pathophysiology. We further evaluate the receptor's promise as a novel therapeutic target. While several mechanistic models are discussed, a critical outstanding challenge is the precise mapping of neural circuits that translate 5-HT2AR activation into specific behavioral outcomes. This synthesis underscores the imperative for further research to elucidate the 5-HT2AR's role in neuropsychiatric disorders and to advance the development of targeted psychedelic-based therapies.",
+      "date": "2026-09-14",
+      "authors": [
+        "Asim Muhammad",
+        "Soares Julia A Galiza",
+        "Tucciarone Jason M"
+      ],
+      "doi": "10.1038/s41398-026-04455-y"
+    },
+    {
+      "title": "Parameter-dependent behavioral effects of electroconvulsive stimulation in rats: a systematic review and meta-analysis.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43132782/",
+      "source": "PubMed",
+      "abstract": "Electroconvulsive therapy (ECT) is highly effective for treatment-resistant depression, yet the underlying mechanisms remain unclear. Electroconvulsive stimulation (ECS) in rodents provides a translational model, yet studies vary widely in methodology and behavioral outcomes, limiting clinical relevance. Following PRISMA guidelines, we conducted a systematic search for studies assessing behavioral outcomes in rats after ECS. We performed random-effects meta-analyses on depression-like behaviors (Forced Swimming Test, FST; Sucrose Preference Test, SPT), general activity (Open Field Test, OFT), and cognitive function (Morris Water Maze, MWM). Subgroup analyses, meta-regression, and a network meta-analysis were used to investigate the influence of total charge, depression modeling, anesthetic use, rat strain, and other variables. ECS significantly reduced immobility in the FST and increased sucrose preference in the SPT, indicating antidepressant-like effects. In the OFT, ECS enhanced rearing and locomotion, suggesting anxiolytic or locomotor-activating effects. ECS impaired spatial memory acquisition and retrieval in the MWM, with high-charge stimulation producing more severe deficits. Subgroup analyses revealed stronger antidepressant effects in Sprague-Dawley versus Wistar rats, and in depression-model versus naïve animals. Anesthetic agents, particularly propofol, ciprofol and ketamine, mitigated ECS-induced cognitive deficits. Considerable heterogeneity and moderate-to-high risk of bias were observed across studies. ECS produces significant antidepressant-like effects in rats but carries a charge-dependent risk of cognitive impairment and locomotor confounding. Based on current evidence, we recommend low-charge stimulation with routine anesthesia and multidimensional behavioral assessment as the default for preclinical ECS studies. Standardization of stimulation parameters and reporting practices is urgently needed to improve reproducibility and translational validity.",
+      "date": "2026-11-25",
+      "authors": [
+        "Ning Yubo",
+        "Li Wenjun",
+        "Chang Zifu"
+      ],
+      "doi": "10.1038/s41398-026-04450-3"
+    },
+    {
+      "title": "Esketamine ameliorates depression-associated cognitive impairment accompanied by restoration of prefrontal GABAergic-related molecular expression and neuroplasticity.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43132169/",
+      "source": "PubMed",
+      "abstract": "Cognitive impairment is a major clinical feature of depression, and abnormalities in γ-aminobutyric acid (GABA)ergic neurotransmission may contribute to its pathogenesis. We investigated the effects of esketamine on depression-associated cognitive impairment, prefrontal cortical neuroplasticity, and GABAergic-related molecular expression. Rats underwent 28 days of chronic unpredictable mild stress (CUMS) combined with social isolation to establish a model of depression-associated cognitive impairment, followed by pharmacological intervention. Behavioral tests assessed depressive-like behaviors and cognition. Histopathological, ultrastructural, and molecular analyses evaluated prefrontal neuronal injury, ultrastructure, neuroplasticity, and GABAergic-related molecular expression. Molecular docking predicted potential interactions between esketamine and GABAergic-related targets. Lipopolysaccharide (LPS)-stimulated BV2 microglia were used to assess microglial activation and GABAergic-related molecular expression. CUMS combined with social isolation induced depressive-like behaviors, impaired spatial learning and memory and social cognition, prefrontal neuronal and synaptic damage, reduced dendritic complexity and spine density, and decreased GABAergic-related molecular expression. Esketamine ameliorated these behavioral abnormalities and neural injuries to varying degrees and increased related protein expression. Molecular docking suggested potential interactions with multiple GABAergic-related targets. In vitro, esketamine attenuated LPS-induced BV2 microglial activation and morphological abnormalities and partially restored GABAergic-related molecular expression. Esketamine ameliorated depressive-like behaviors, cognitive and social dysfunction, and neuronal injury and improved neuroplasticity in depression-model rats, accompanied by restoration of GABAergic-related molecular expression. These findings suggest that changes in GABAergic-related molecular expression and neuroplasticity may be associated with the beneficial effects of esketamine on depression-associated cognitive impairment, although the underlying functional and causal mechanisms remain to be established.",
+      "date": "2026-12-03",
+      "authors": [
+        "Liu Longfei",
+        "Hu Yongxue",
+        "Li Peifan"
+      ],
+      "doi": "10.1016/j.pnpbp.2026.112033"
+    },
+    {
+      "title": "Corrigendum to \"Microdosing psychedelics: What, why, when, and how often? Insights from an international survey of people who use psychedelics\" [International Journal of Drug Policy, Volume 156, 105459].",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43131880/",
+      "source": "PubMed",
+      "abstract": "",
+      "date": "2026-12-03",
+      "authors": [
+        "Petranker Rotem",
+        "Syed Omer A",
+        "Sobolenko Valentyn"
+      ],
+      "doi": "10.1016/j.drugpo.2026.105626"
+    },
+    {
+      "title": "Repeated intravenous ketamine treatment and paired associative stimulation-related changes in TMS-evoked activity of the dorsolateral prefrontal cortex in treatment-resistant depression: A TMS-EEG study.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43131784/",
+      "source": "PubMed",
+      "abstract": "This study investigated whether repeated ketamine treatment alters paired associative stimulation (PAS)-related changes in transcranial magnetic stimulation (TMS)-evoked oscillatory activity in the left dorsolateral prefrontal cortex (DLPFC) of patients with treatment-resistant depression (TRD). We conducted a secondary analysis of a double-blind, randomized, placebo-controlled trial (ketamine, n = 13; placebo, n = 16). Single-pulse TMS combined with electroencephalography (TMS-EEG) was recorded over the left DLPFC before and at 0, 15, and 30 min after PAS, before and after treatment. The primary outcome was the PAS-related change in event-related spectral perturbation (ERSP), calculated as post-PAS minus pre-PAS log power. Treatment-group × treatment-session interactions were assessed using pixel-wise permutation tests with false discovery rate correction across all time-frequency pixels and post-PAS time points. TMS-evoked potential (TEP) components were analyzed as complementary measures. Exploratory analyses examined clinical correlates. Significant interactions were found only at 15 min after PAS; 84 of the 88 significant pixels formed a beta-band cluster (23-28 Hz, 49-118 ms after TMS), in which the PAS-related change increased after ketamine and decreased after placebo. No TEP component showed a significant interaction after correction. No statistically significant correlations with changes in depressive symptoms were detected. Repeated ketamine treatment was associated with a PAS-related change in beta-band ERSP in the left DLPFC in TRD, which may reflect one aspect of plasticity-related neural responses; no TEP component showed a significant interaction after correction. The correspondence between this measure and synaptic plasticity remains to be examined in larger studies. Japan Registry of Clinical Trials (jRCT), jRCTs031210124.",
+      "date": "2026-11-30",
+      "authors": [
+        "Taniguchi Keita",
+        "Kaneko Naotsugu",
+        "Wada Masataka"
+      ],
+      "doi": "10.1016/j.psychres.2026.117663"
+    },
+    {
+      "title": "Preclinical pharmacology of psilocybin: review of pharmacokinetics, behavioral effects, and transcriptomic insights in healthy rodents.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43126858/",
+      "source": "PubMed",
+      "abstract": "Psilocybin, a serotonergic psychedelic under active investigation for psychiatric disorders, has well-documented subjective effects in humans but remains incompletely characterized in preclinical models. Here, we review evidence focusing on behavioral assays, transcriptomic analyses, and pharmacological mechanisms in healthy rodents. In the open field test, psilocybin and its active metabolite psilocin most consistently induce hypolocomotion and anxiety-like behavior, although anxiolytic- and antidepressant-like outcomes are reported under certain conditions, suggesting dose- and time-dependent, as well as context-dependent, effects. Delayed behavioral changes persisting up to one week have also been observed. Transcriptomic studies, largely restricted to the prefrontal cortex, reveal rapid and transient regulation of genes related to synaptic plasticity, metabolism, and cytokine signaling, with single-cell analyses pointing to distinct excitatory- and inhibitory-neuron responses. However, relatively little is known about psilocybin's molecular impact outside cortical regions, where behavioral phenotypes suggest important contributions from hippocampal, hypothalamic, and other subcortical circuits. Mechanistically, effects are not fully accounted for by 5HT2A receptor signaling, implicating 5HT1A/5HT2C receptors, glucocorticoids and peripheral physiology. Taken together, preclinical studies highlight the complexity of psilocybin's behavioral and molecular effects, while pointing to the need for more systematic, circuit-level, and translationally informed investigations.",
+      "date": "2026-12-02",
+      "authors": [
+        "Mlost Jakub",
+        "Pollak Dorocic Iskra"
+      ],
+      "doi": "10.1038/s41398-026-04563-9"
+    },
     {
       "title": "When conviction borrows the authority of evidence: psychedelics deserve better.",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43126009/",
@@ -179,84 +256,6 @@
         "Manza Peter"
       ],
       "doi": "10.1016/j.nicl.2026.104092"
-    },
-    {
-      "title": "Past psychedelic use predicts divergent thinking.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43110499/",
-      "source": "PubMed",
-      "abstract": "Psychedelics have shown potential in treating a range of mental health conditions, yet far less is known about their impact on creativity. This study examined three components of creativity-divergent thinking, cognitive reflection, and insight-in a large sample (N = 5905) from the Great British Intelligence Test. We compared performance between individuals with past psychedelic use and those without such use. Psychedelic users scored significantly higher on divergent thinking than both non-drug users and drug users who had not used psychedelics. However, they did not score higher on measures of cognitive reflection, number of insights, or insight accuracy. These findings suggest that naturalistic psychedelic use may be associated with enhanced divergent thinking, but not enhanced insight-related performance. Future research should aim to establish causality through prospective designs and controlled studies incorporating long-term follow-up, biological data, and personality structure assessment.",
-      "date": "2026-11-30",
-      "authors": [
-        "Pope Gregory J",
-        "Timmermann Christopher",
-        "Trender William"
-      ],
-      "doi": "10.1016/j.concog.2026.104163"
-    },
-    {
-      "title": "Ultrasonic potentiation of ketamine neuromodulation.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43110117/",
-      "source": "PubMed",
-      "abstract": "The psychiatric utility of the anesthetic ketamine is limited by its dissociative and systemic side effects. We have introduced ketamine-loaded acoustically activatable liposomes, 'SonoKet,' that enable focused ultrasound (FUS)-targeted ketamine delivery to millimeter-sized brain regions. We previously observed that SonoKet uncaging induced greater electrophysiological and behavioral functional effects than dose-matched unencapsulated ketamine. We used solid-phase microextraction (SPME) coupled to LC-MS/MS to investigate the effect of ketamine and SonoKet uncaging on key neurotransmitters and neuromodulators. SPME probes sampled ketamine, norketamine, hydroxynorketamine, glutamate, GABA, serotonin (5-HT), and dopamine in the medial prefrontal cortex (mPFC), nucleus accumbens (NAc), and retrosplenial cortex (RsC) of awake rats. Sampling occurred before and after intravenous administration of either SonoKet, free ketamine, or saline, with FUS targeted to either a frontolimbic or caudal brain region. FUS alone did not affect ketamine or neurotransmitter levels. In contrast, FUS increased the neurotransmitter response to free ketamine (0.75 mg/kg), suggesting ultrasonic potentiation of ketamine neuromodulation. SonoKet (0.75 mg/kg) uncaging elicited regionally-selective increases in glutamate, GABA, 5-HT, and dopamine, with synergistic interactions for glutamate and GABA across all regions and for NAc dopamine. These increases were similar to or higher than those induced by 10 mg/kg free ketamine alone or 0.75 mg/kg free ketamine combined with FUS, especially with frontolimbic SonoKet uncaging. FUS potentiates ketamine-induced neurotransmitter release, with spatially specific and synergistically greater effects with ultrasonic ketamine uncaging. This could augment ketamine pharmacotherapy for psychiatry, while limiting the off-target actions that contribute to its dissociative and abuse-related liabilities.",
-      "date": "2026-11-30",
-      "authors": [
-        "Roy Kanchan Sinha",
-        "Martinez Payton",
-        "Ewbank Sedona N"
-      ],
-      "doi": "10.1016/j.brs.2026.103272"
-    },
-    {
-      "title": "Beyond the substance: A systematic review of psychological treatment frameworks in psychedelic-assisted therapy.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43107230/",
-      "source": "PubMed",
-      "abstract": "Classic psychedelics show potential for treating psychiatric disorders, yet the psychological framework of psychedelic-assisted therapy (PAT) remains underspecified. As regulatory approval approaches, defining the contribution of psychological interventions to clinical outcomes is critical for both mechanism inference and implementation. To systematically review the structure, content, and duration of psychological interventions in contemporary clinical trials of serotonergic psychedelics for psychiatric symptoms, and to map the state of current approaches to inform future trial designs. A systematic review following PRISMA guidelines. A systematic literature search was performed across PubMed, PsycINFO, and SCOPUS. Inclusion criteria targeted clinical trials administering serotonergic psychedelics (lysergic acid diethylamide (LSD), psilocybin, or dimethyltryptamine (DMT)) for psychiatric symptoms. Two reviewers independently screened studies and extracted data on dosing frameworks and psychological interventions. We identified 44 trials (1,537 participants), covering depressive symptoms (n=20), substance use disorders (n=8), life-threatening illness-related distress (n=8), anxiety disorders (n=2), and other indications (n=6). Nearly all trials followed a three-phase preparation-dosing-integration structure, and dosing regimens showed increasing standardization. Psychological support, however, varied substantially: non-dosing sessions ranged from zero to 17, and frameworks spanned minimal/non-directive support to manualized established approaches (e.g., ACT, CBT). These interventions were frequently tailored by clinical indication, such as utilizing motivational enhancement for substance use disorders and addressing existential themes for life-threatening illnesses. Despite convergence on a shared procedural structure, PAT protocols remain highly heterogeneous in psychological embedding and orientation, reflecting tension between clinical depth and scalability. Because psychedelics are typically administered within a psychological context, this heterogeneity complicates efforts to isolate pharmacological from contextual effects, and existing evidence suggests the therapeutic context may itself moderate safety and efficacy. Advancing the field requires dismantling trials isolating psychological components and applying the same empirical rigor to psychotherapeutic as to pharmacological parameters. Psychedelic assisted therapy combines the use of drugs such as psilocybin or LSD with psychotherapy to help treat mental health conditions. While researchers have made great progress in figuring out the right dose of these medicines much less is known about the psychotherapy part of the treatment. We conducted a review of 44 clinical research studies to see how therapists support patients during these sessions. We found that while almost all studies follow a simple three step structure including preparing the patient, guiding them through the drug session, and then helping them process the experience afterward, the actual psychotherapy looks very different from one study to the next. Some studies provide intense, ongoing support and structured therapy while others offer very little guidance. This difference is important because the psychotherapy part might be just as crucial as the drug itself for patient safety and successful outcomes. Right now there is no gold standard for how this psychotherapy should be done. Our review highlights a significant gap in the current research because we know a lot about the drugs but not enough about the psychotherapy that accompanies them. We recommend that future studies spend as much time researching the best way to provide psychotherapy as they do researching the drug dose. By creating a clearer standard for this support we can ensure that these treatments are safe, effective, and ready to be used as standard medicine in the future.",
-      "date": "2026-10-08",
-      "authors": [
-        "Florineth Gianluca A",
-        "Boeker Anna L",
-        "Müller Felix"
-      ],
-      "doi": "10.1177/20451253261492600"
-    },
-    {
-      "title": "Impact of hormonal changes on functional neurological disorder: an international online survey.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43105247/",
-      "source": "PubMed",
-      "abstract": "Functional neurological disorder (FND) affects women approximately three times more often than men. This disparity has largely been attributed to higher trauma prevalence and diagnostic bias while the potential contribution of hormonal influences has received little attention. An online questionnaire was distributed through FND clinics in 13 countries, assessing self-reported symptom change across five hormonal events: hormonal contraception, pregnancy, the menstrual cycle, menopause and gender-affirming hormone therapy. Eligible participants were cisgender women with a diagnosis of FND or gender minority individuals (transgender or non-binary). Perceived symptom change was rated on a 5-point scale ranging from large improvement to large worsening. Among 262 respondents (96% female; mean age 39 years), several hormonal contexts were associated with self-reported symptom changes. Overall, hormonal contraception and pregnancy were frequently associated with worsening of motor and cognitive symptoms and menopause with worsening across all symptom domains. Menstrual cycle analysis revealed a phase-dependent pattern: worsening was most frequently reported during menstruation and the luteal phase whereas improvement was most frequent during the follicular phase. Reported changes were not uniform, with a substantial proportion of participants describing no change or improvement. Self-reported FND symptom severity appears to vary with hormonal context, with motor and cognitive symptoms most consistently affected. Given the retrospective, self-report design, these findings are hypothesis-generating and support prospective research into the role of hormonal transitions in FND.",
-      "date": "2026-11-26",
-      "authors": [
-        "Von Der Weid Laure",
-        "Concetti Cristina",
-        "Antonella Di Vico Ilaria"
-      ],
-      "doi": "10.1136/bmjno-2026-001876"
-    },
-    {
-      "title": "Hallucinating Together: AI Chatbots in Psychedelic Therapy.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43104923/",
-      "source": "PubMed",
-      "abstract": "",
-      "date": "2026-11-26",
-      "authors": [
-        "Poppe Christopher",
-        "Repantis Dimitris",
-        "Gülegen Bengican"
-      ],
-      "doi": "10.1177/28314425261512548"
-    },
-    {
-      "title": "The metacognitive paradox of OCD: confidence is globally reduced but shows increased sensitivity to local evidence.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43104010/",
-      "source": "PubMed",
-      "abstract": "Confidence is a critical metacognitive signal that guides behavior. Biases in confidence, such as excessive doubt, are hallmark features of mental health disorders, especially obsessive-compulsive disorder (OCD). Yet the underlying neurocognitive mechanisms and how they link to learning and decision-making remain elusive. We asked patients with OCD and matched healthy controls to perform a novel rule-shifting task that incorporated trial-by-trial confidence ratings. Using a Bayesian observer model as a benchmark, we identified two distinct confidence characteristics: while patients with OCD indicated lower overall confidence, their trial-by-trial confidence ratings more accurately tracked task-relevant information, rendering their confidence reports more closely aligned with the Bayesian benchmark than those of controls. These findings challenge the idea of a simple, unified metacognitive impairment in OCD. Instead, they suggest that OCD is linked to an enhanced responsiveness to environmental evidence and feedback during decision-making.",
-      "date": "2026-09-03",
-      "authors": [
-        "Loosen Alisa M",
-        "Zaboski Brian A",
-        "Moore Avalon S"
-      ],
-      "doi": "10.1038/s41398-026-04399-3"
     },
     {
       "title": "AbbVie Doubles Down: Bretisilocin Advances to Phase 3 as a Single IM Dose Despite Muddied Phase 2 Data",
@@ -439,11 +438,140 @@
       "doi": ""
     },
     {
+      "title": "A chemically addressable polyurethane graft coordinates compartment-specific defense and regeneration for tracheal reconstruction.",
+      "url": "https://doi.org/10.1016/j.bioactmat.2026.11.006",
+      "source": "Europe PMC",
+      "abstract": "Reconstruction of segmental tracheal defects requires simultaneous restoration of luminal defense and load-bearing wall integrity, yet conventional grafts treat these requirements as spatially uniform. Here, we developed NG-PUNT, a compartmentalized bilayer electrospun graft that matches distinct bioactivities to the luminal and abluminal pathological environments. Pendant alkenes were introduced into polyurethane to create a chemically addressable platform, followed by photoinitiated thiol-ene functionalization with N-acetylcysteine (NAC) or glutathione (GSH). Sequential electrospinning generated an NAC-derived functionalized luminal layer and a GSH-derived cysteinyl-thioether-functionalized abluminal layer while preserving graft architecture and mechanics. Incubation with NAC-derived functionalized scaffolds altered mucus rheological properties. In separate assays, scaffold-conditioned preparations generated from NAC-derived functionalized scaffolds inhibited bacterial growth and biofilm accumulation and attenuated bronchial epithelial oxidative injury and apoptosis. Preparations generated from GSH-derived functionalized scaffolds attenuated macrophage oxidative and inflammatory responses and were associated with preservation of redox-responsive signaling and chondrogenic marker expression under oxidative stress. In a rabbit segmental tracheal-defect model, NG-PUNT improved survival and airway patency, reduced luminal bacterial burden and inflammation, supported repopulation of basal, ciliated and secretory epithelial phenotypes, and promoted COL II- and aggrecan-rich cartilage-matrix reconstruction. Transcriptomic profiling revealed coordinated antimicrobial, redox-responsive and chondrogenic signatures with suppression of inflammatory and chemokine-related programs. These findings support compartment-matched biofunctionalization as a strategy for coupling luminal defense with functional structural regeneration in tracheal grafts and hollow-organ regenerative implants.",
+      "date": "2026-11-13",
+      "authors": [
+        "Xu Y",
+        "Chondropoulos N",
+        "Wang Z"
+      ],
+      "doi": "10.1016/j.bioactmat.2026.11.006"
+    },
+    {
+      "title": "A let-7a-5p-engineered extracellular vesicle-laden bioactive scaffold promotes immunomodulation and regeneration of segmental tracheal defects.",
+      "url": "https://doi.org/10.1016/j.bioactmat.2026.10.008",
+      "source": "Europe PMC",
+      "abstract": "Segmental tracheal defects resulting from trauma, tumor resection, or congenital malformations pose significant challenges for reconstruction. Persistent post-injury inflammation, inadequate neovascularization, and delayed epithelial restoration contribute to the formation of granulation tissue and subsequent graft failure. In this study, we developed a bioactive tracheal scaffold for sustained local delivery of let-7a-5p-engineered extracellular vesicles (let-7a-5p-EVs) to modulate the regenerative microenvironment during tracheal repair. The scaffold was constructed by integrating a mechanically optimized polycaprolactone (PCL) framework with a 20% Pluronic F127 hydrogel, which served as a local reservoir for EV retention and sustained release. Let-7a-5p-EVs were generated from lentivirally engineered human gingiva-derived mesenchymal stem cells and showed typical EV morphology, representative EV marker expression, and efficient uptake by airway epithelial cells. In vitro, let-7a-5p-EVs enhanced airway epithelial cell migration and shifted lipopolysaccharide (LPS)-induced macrophages from a pro-inflammatory M1-like phenotype toward a reparative M2-like phenotype, accompanied by reduced inflammatory cytokine expression. In a rabbit segmental tracheal defect model, the let-7a-5p-EV-laden scaffold enhanced neovascularization, mitigated local inflammatory responses, promoted mucociliary epithelial reconstruction, and maintained airway patency. The let-7a-5p-EV scaffold improved biomechanical recovery, and increased survival rates. Transcriptomic profiling and molecular validation indicated that these effects were associated with the attenuation of nuclear factor kappa B (NF-κB)-associated inflammatory activation, as evidenced by reduced p65 phosphorylation and nuclear localization. These findings demonstrate that sustained local delivery of engineered EVs from a mechanically competent bioactive scaffold provides an effective immunomodulatory strategy for the regenerative repair of segmental tracheal defects and offers translational potential for functional airway reconstruction.",
+      "date": "2026-10-30",
+      "authors": [
+        "Liu B",
+        "Wei N",
+        "Liang L"
+      ],
+      "doi": "10.1016/j.bioactmat.2026.10.008"
+    },
+    {
+      "title": "Update on Sedation for Upper Gastrointestinal Endoscopy in Japan: Current Evidence on Remimazolam.",
+      "url": "https://doi.org/10.1002/deo2.70402",
+      "source": "Europe PMC",
+      "abstract": "Sedation is an essential component of upper gastrointestinal endoscopy because it reduces patient discomfort and anxiety while improving patient acceptance and procedural quality. In Japan, benzodiazepines such as midazolam and opioid analgesics have long been widely used in routine clinical practice; however, many of these agents historically lacked formal insurance approval for sedation during gastrointestinal endoscopy. Propofol is also a useful sedative because of its rapid onset and recovery, but its use in Japan has been limited because of concerns regarding respiratory and cardiovascular depression and the need for management by anesthesia-trained personnel. Against this background, the approval of remimazolam for sedation during gastrointestinal endoscopy in June 2025 represented a major turning point in Japanese endoscopic sedation practice. Remimazolam is an ultra-short-acting benzodiazepine rapidly metabolized by carboxylesterases and reversible with flumazenil. Japanese phase III trials demonstrated high sedation success rates and rapid recovery during upper gastrointestinal endoscopy, including in elderly patients. Compared with midazolam, remimazolam shortened awakening and ambulation times, whereas compared with propofol, it may cause fewer respiratory and cardiovascular adverse events. This review summarizes the current status of upper gastrointestinal endoscopic sedation in Japan, focusing on the clinical evidence and positioning of the newly approved ultra-short-acting benzodiazepine, remimazolam.",
+      "date": "2026-08-12",
+      "authors": [
+        "Ichijima R",
+        "Toyama M",
+        "Shishido T"
+      ],
+      "doi": "10.1002/deo2.70402"
+    },
+    {
+      "title": "3D printed Bouncy Bioglass enhances articular cartilage regeneration.",
+      "url": "https://doi.org/10.1016/j.bioactmat.2026.09.023",
+      "source": "Europe PMC",
+      "abstract": "Articular cartilage is an avascular tissue with limited intrinsic repair capacity, and untreated defects will deteriorate progressively over time. Lining the ends of bones, it plays a critical role in joint lubrication and shock absorption. Current surgical interventions, such as microfracture, typically result in the formation of mechanically inferior fibrocartilage. There remains a significant unmet clinical need for biomaterials that can support the regeneration of functional articular cartilage. We present a non-cytotoxic sol-gel hybrid scaffold, of composition silica/poly(tetrahydrofuran)/polycaprolactone (SiO<sub>2</sub>/PTHF/PCL-diCOOH), termed 'Bouncy Bioglass' to address that need. Our ovine model revealed that Bouncy Bioglass scaffolds with 250 μm channels stimulated hyaline cartilage regeneration. They outperformed scaffolds with 500 μm channel and microfracture alone, by improved integration and filling of the defect site with articular-like cartilage tissue. This tissue showed a significant increase in collagen type II and other primary components of healthy articular cartilage, compared to the tissue formed from the other two conditions. Our hybrid biomaterial, Bouncy Bioglass, enhances the regeneration of articular cartilage and may offer an 'off-the-shelf' synthetic implant option to treat localised articular defects and prevent their continued degeneration.",
+      "date": "2026-09-22",
+      "authors": [
+        "Heyraud A",
+        "Tallia F",
+        "Al-Jabri T"
+      ],
+      "doi": "10.1016/j.bioactmat.2026.09.023"
+    },
+    {
+      "title": "Versican Deficits Lead to Abnormal Auditory Nerve Myelination and Auditory Dysfunction Following Noise Exposure.",
+      "url": "https://doi.org/10.1002/glia.70285",
+      "source": "Europe PMC",
+      "abstract": "Glial cells ensheath a majority of auditory nerve (AN) fibers with myelin, allowing for fast conduction of electrical impulses. Previous studies showed that noise exposure results in near-immediate AN myelin abnormalities with unknown causes. Here, RNAseq analysis of AN glial cells isolated from noise-exposed mice identified altered expression of > 400 genes, including the extracellular matrix (ECM) molecule versican (Vcan), a direct target of the quaking gene (Qki, a regulator of myelination). Evaluation of Vcan expression during postnatal development found that the isoforms V0 and V2 had unique expression features associated with AN myelination. Examination of mice with a knockout of the Vcan isoforms V0/V2 (V0/V2 KO) demonstrated delayed myelination during development and a mild loss of hearing sensitivity at young adulthood. Although V0/V2 KO mice had higher baseline thresholds than WT mice prior to noise exposure, WT mice had greater temporary threshold shifts (TTS) than V0/V2 KO mice, while V0/V2 KO mice had greater permanent threshold shifts (PTS). Greater and sustained declines in suprathreshold AN function following noise injury were observed at some frequency regions in young adult V0/V2 KO mice compared to WTs. Together, these observations provide new insight into the role of ECM integrity in myelin formation and demonstrate that V0/V2 deficiency contributes to AN dysfunction after noise injury. Given the lack of approved therapies targeting AN degeneration, these results highlight the importance of glial related ECM in supporting AN function.",
+      "date": "2027-02-01",
+      "authors": [
+        "Xing Y",
+        "Barth JL",
+        "Fabrizio-Stover EE"
+      ],
+      "doi": "10.1002/glia.70285"
+    },
+    {
+      "title": "Pain Management in the Trauma Patient.",
+      "url": "https://doi.org/10.1016/j.emc.2026.07.006",
+      "source": "Europe PMC",
+      "abstract": "Effective pain management in adult trauma patients is essential to improve recovery, reduce complications, and prevent long-term consequences such as chronic pain, depression, and PTSD. Multimodal analgesia combines medications and nonpharmacologic strategies to achieve better pain control while minimizing opioid use and associated risks. Key agents include acetaminophen, nonsteroidal anti-inflammatory agents, ketamine, topical and systemic lidocaine, gabapentinoids, muscle relaxants, and carefully selected opioids when necessary. Pain management should be individualized based on patient factors, including age, comorbidities, traumatic brain injury, and substance use disorders. Early assessment, regular reassessment, and coordinated multidisciplinary care optimize outcomes across trauma settings.",
+      "date": "2026-08-25",
+      "authors": [
+        "Coughlin RF",
+        "Couturier K."
+      ],
+      "doi": "10.1016/j.emc.2026.07.006"
+    },
+    {
+      "title": "MDMA-assisted therapy for social anxiety disorder: A randomized, open-label, wait-list controlled trial.",
+      "url": "https://doi.org/10.1016/j.jad.2026.122710",
+      "source": "Europe PMC",
+      "abstract": "<h4>Background</h4>±3, 4-methylenedioxymethamphetamine (MDMA) has positive effects on socio-emotional processing and MDMA-Assisted Therapy (MDMA-AT) showed promise for treating Social Anxiety Disorder (SAD) in a previous placebo-controlled trial.<h4>Aims</h4>Develop a preliminary estimate of clinical response and safety for MDMA-AT versus waitlist in adults with SAD. Secondary aims included refinement of a standardized psychotherapy manual and assessment of candidate therapeutic processes.<h4>Method</h4>This randomized, open-label, wait-list controlled clinical trial recruited and enrolled 20 participants diagnosed with SAD from April 2022 to March 2024. They were randomly assigned to either immediate treatment with MDMA-AT or a 16-week waitlist condition followed by MDMA-AT equivalent to the immediate treatment arm. MDMA-AT consisted of three 90-min preparation sessions, two MDMA sessions, and six 90-min integration sessions. The preregistered primary outcome was the Liebowitz Social Anxiety Scale; secondary outcomes were functioning, shame, acceptance, belongingness, self-concealment, and self-compassion.<h4>Results</h4>Across 20 participants (45% women, 40% men, 15% transgender; 85% White; mean age 38) we observed a mean difference on the Liebowitz Social Anxiety Scale at 16-week primary outcome of -43.3 (SD = 14.7; 95% CI, -29.5 to -57.1; p < .0001; Hedges' g = 2.8) indicating greater improvement in the MDMA-AT condition. No serious adverse events occurred; adverse events were mild to moderate and transient.<h4>Conclusions</h4>MDMA-AT resulted in a significant reduction in social anxiety symptoms and improvement in functioning compared to waitlist. There were no serious adverse events. Findings provide preliminary data for clinical response, safety, and feasibility of MDMA-AT for SAD, supporting the need for further investigation. Trial Registration https://clinicaltrials.gov/study/NCT05138068.",
+      "date": "2026-11-06",
+      "authors": [
+        "Luoma JB",
+        "Lear MK",
+        "Pilecki B"
+      ],
+      "doi": "10.1016/j.jad.2026.122710"
+    },
+    {
+      "title": "TrkB and NMDA receptor mRNA expression in phrenic motor neurons following cervical spinal hemisection.",
+      "url": "https://doi.org/10.1016/j.expneurol.2026.116098",
+      "source": "Europe PMC",
+      "abstract": "Cervical spinal cord injury (SCI) can interrupt descending bulbospinal pathways that support breathing, increasing the risk of serious respiratory complications and death. The C2 spinal hemisection (C2SH) model reduces neural drive to the phrenic motor pool, impairing ventilatory-related diaphragm activity with incomplete spontaneous recovery. Signaling via the tropomyosin receptor kinase B (TrkB) and glutamatergic transmission through N-methyl-d-aspartate receptors (NMDA-R) have been implicated in this recovery, but whether injury-related changes in TrkB and NMDA-R mRNA expression are uniform across phrenic motor neurons (PhMNs) remains unknown. We hypothesized that TrkB and NMDA-R mRNA transcript number or density would show size- and side-dependent regulation after C2SH. RNAscope was used to quantify the number and density of TrkB and NMDA-R mRNA transcripts in PhMNs ipsilateral and contralateral to C2SH in adult male rats. In mixed linear models with animal as a random effect, there was no effect of PhMN surface area, spinal cord side relative to C2SH or experimental group on TrkB or NMDA-R mRNA transcript number per PhMN. Interaction effects showed TrkB mRNA transcript number increased after C2SH, predominantly ipsilaterally and at larger PhMNs by 21 days post-C2SH (21DSH). Within individual PhMNs, concurrent increases in TrkB and NMDA-R mRNA transcript number were evident by 21DSH. Results were concordant for TrkB and NMDA-R mRNA density within motor neurons. These findings suggest size- and side-dependent changes in TrkB and NMDA-R mRNA regulation within the phrenic motor pool after C2SH, consistent with motor unit-specific plasticity that may contribute to spontaneous respiratory recovery after cervical SCI.",
+      "date": "2026-11-03",
+      "authors": [
+        "Martinez RC",
+        "Rana S",
+        "Gransee HM"
+      ],
+      "doi": "10.1016/j.expneurol.2026.116098"
+    },
+    {
+      "title": "A psychedelic-rich alkaloid fraction obtained from Mimosa tenuiflora (Willd.) Poir attenuates somatic and affective symptoms of naloxone-precipitated morphine withdrawal in C57BL/6 mice.",
+      "url": "https://doi.org/10.1016/j.jep.2026.122602",
+      "source": "Europe PMC",
+      "abstract": "<h4>Ethnopharmacological relevance</h4>Mimosa tenuiflora (Willd.) Poir. root bark is traditionally used in northeastern Brazil to prepare \"Jurema wine\", a beverage employed to relieve emotional distress and restore psychological well-being. However, validating its traditional preparations in central substance withdrawal states remains underexplored.<h4>Aim of the study</h4>To evaluate the ethnopharmacological potential of M. tenuiflora, we investigated the effects of an alkaloid fraction (AF II) from its root bark on somatic and affective morphine withdrawal symptoms in mice, without compromising analgesia.<h4>Materials and methods</h4>Male C57BL/6 mice were used for the tests. Possible interference with morphine-induced analgesia was assessed using the acetic acid-induced writhing test. The animals were made morphine-dependent using a dose-escalation regimen, and withdrawal syndrome was precipitated with naloxone. AF II (3, 6, or 9 mg/kg, s.c.) was administered before withdrawal induction.<h4>Results</h4>AF II did not interfere with morphine analgesia. AF II significantly reduced key somatic signs of morphine withdrawal, decreasing jumping and paw tremor without affecting Walk in reverse. During withdrawal, AF II increased exploratory behavior in the open field and modulated anxiety-related parameters.<h4>Conclusions</h4>The AF II from Mimosa tenuiflora, rich in serotonergic compounds, selectively attenuates somatic and affective components of opioid withdrawal in mice without compromising opioid analgesia, supporting its potential as a preliminary candidate for acute opioid withdrawal modulation. These findings provide scientific support for the traditional knowledge surrounding the central psychoactive and restorative properties of M. tenuiflora preparations.",
+      "date": "2026-11-03",
+      "authors": [
+        "da Silva TR",
+        "Machado KLB",
+        "Carvalho IMM"
+      ],
+      "doi": "10.1016/j.jep.2026.122602"
+    },
+    {
+      "title": "Tissue engineering polymeric formulations enable lymphangiogenesis for myocardial repair.",
+      "url": "https://doi.org/10.1016/j.bioactmat.2026.08.048",
+      "source": "Europe PMC",
+      "abstract": "<h4>Purpose</h4>Emerging evidence emphasizes the pivotal contribution of cardiac lymphatic activation following ischemic heart injury, with induced lymphangiogenesis driving edema resolution and inflammatory cell clearance. The aim of this study was to identify a bioactive small molecule with pro-lymphangiogenic activity and to develop a tissue engineering polymeric formulation for sustained local delivery in myocardial repair.<h4>Methods</h4>Through a high-throughput screen, we identified the bioactive molecule β-(3,4-dihydroxyphenyl) lactic acid (3,4-DHPLA) as a potent stimulator of lymphatic endothelial cells (LECs). To leverage this finding, we engineered a tissue engineering polymeric formulation (TEPF) to promote lymphangiogenesis during myocardial repair. The TEPF was fabricated via an integrated strategy combining 3D printing and near-field electrospinning to incorporate 3,4-DHPLA into a biodegradable polyurethane scaffold. The resulting structure mimics the microstructure of the cardiac extracellular matrix while supporting the microenvironment-responsive release of 3,4-DHPLA.<h4>Results</h4>We evaluated the therapeutic efficacy of TEPF in rat and porcine ischemia/reperfusion injury models, which markedly improved cardiac function and significantly attenuated adverse ventricular remodeling. Single-cell RNA sequencing and <i>in vitro</i> data further revealed the dual mechanisms of TEPF, not only promoting lymphangiogenesis but also orchestrating a pro-regenerative niche via expansion of Tregs, M2 macrophages, and pro-regenerative fibroblasts (COL12A1<sup>+</sup>, COL11A1<sup>+</sup>, NRG1<sup>+</sup>).<h4>Conclusions</h4>Thus, the tissue engineering polymeric formulations may enable sustained drug release during myocardial tissue repair, thereby alleviating the pain of injection administration for patients with cardiovascular diseases and potentially facilitating patient-friendly use of other functional molecules-based therapeutic tissue engineering formulations through durable delivery.",
+      "date": "2026-10-12",
+      "authors": [
+        "Liu Z",
+        "Li R",
+        "Huang W"
+      ],
+      "doi": "10.1016/j.bioactmat.2026.08.048"
+    },
+    {
       "title": "CZ",
       "url": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2018-004480-31/CZ",
       "source": "EU Clinical Trials Register",
       "abstract": "",
-      "date": "2026-12-03",
+      "date": "2026-12-04",
       "authors": [],
       "doi": ""
     },
@@ -452,7 +580,7 @@
       "url": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2020-005037-32/CZ",
       "source": "EU Clinical Trials Register",
       "abstract": "",
-      "date": "2026-12-03",
+      "date": "2026-12-04",
       "authors": [],
       "doi": ""
     },
@@ -461,7 +589,7 @@
       "url": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2021-002909-10/NL",
       "source": "EU Clinical Trials Register",
       "abstract": "",
-      "date": "2026-12-03",
+      "date": "2026-12-04",
       "authors": [],
       "doi": ""
     },
@@ -470,7 +598,7 @@
       "url": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2015-000550-37/NL",
       "source": "EU Clinical Trials Register",
       "abstract": "",
-      "date": "2026-12-03",
+      "date": "2026-12-04",
       "authors": [],
       "doi": ""
     },
@@ -479,7 +607,7 @@
       "url": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2021-000041-40/NL",
       "source": "EU Clinical Trials Register",
       "abstract": "",
-      "date": "2026-12-03",
+      "date": "2026-12-04",
       "authors": [],
       "doi": ""
     },
@@ -488,7 +616,7 @@
       "url": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2020-000829-55/DK",
       "source": "EU Clinical Trials Register",
       "abstract": "",
-      "date": "2026-12-03",
+      "date": "2026-12-04",
       "authors": [],
       "doi": ""
     },
@@ -497,7 +625,7 @@
       "url": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2020-002790-94/SE",
       "source": "EU Clinical Trials Register",
       "abstract": "",
-      "date": "2026-12-03",
+      "date": "2026-12-04",
       "authors": [],
       "doi": ""
     },
@@ -506,7 +634,7 @@
       "url": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2021-006200-33/FI",
       "source": "EU Clinical Trials Register",
       "abstract": "",
-      "date": "2026-12-03",
+      "date": "2026-12-04",
       "authors": [],
       "doi": ""
     },
@@ -515,7 +643,7 @@
       "url": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2019-004812-73/NL",
       "source": "EU Clinical Trials Register",
       "abstract": "",
-      "date": "2026-12-03",
+      "date": "2026-12-04",
       "authors": [],
       "doi": ""
     },
@@ -524,7 +652,7 @@
       "url": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2022-002369-14/BE",
       "source": "EU Clinical Trials Register",
       "abstract": "",
-      "date": "2026-12-03",
+      "date": "2026-12-04",
       "authors": [],
       "doi": ""
     },

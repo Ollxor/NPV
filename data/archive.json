@@ -1,6 +1,88 @@
 {
   "items": [
     {
+      "title": "Attitudes of Dutch Addiction Care Professionals Towards Psychedelic-Assisted Therapy for Substance Use Disorders: A Mixed-Methods Study.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43140322/",
+      "source": "PubMed",
+      "date": "2027-Jan",
+      "authors": [
+        "Tap Stephan C",
+        "de Leeuw Kenan",
+        "Venema Simon D"
+      ],
+      "doi": "10.1111/dar.70311",
+      "summary_en": "Attitudes of Dutch Addiction Care Professionals Towards Psychedelic-Assisted Therapy for Substance Use Disorders: A Mixed-Methods Study.",
+      "notable": false,
+      "notable_reason": null,
+      "study_type": "qualitative",
+      "substances": [
+        "psilocybin",
+        "mdma",
+        "other"
+      ],
+      "added_at": "2026-12-05T15:50:45.515396+00:00"
+    },
+    {
+      "title": "Learning through experience: A mixed-methods investigation of psilocybin experiential therapist training.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43140217/",
+      "source": "PubMed",
+      "date": "2026-12-04",
+      "authors": [
+        "Ioakimidis-MacDougall Georgia",
+        "Gardner John",
+        "Liknaitzky Paul"
+      ],
+      "doi": "10.1111/papt.70123",
+      "summary_en": "Mixed-methods study of 14 mental-health professionals undergoing psilocybin experiential therapist training. Participants received 25 mg psilocybin in clinical research settings with psychological support. Qualitative analysis revealed participants developed embodied understanding of therapeutic principles and reported increased empathy, attunement, and emotion regulation. No harms reported, though potential risks identified include destabilizing experiences and therapist projection onto clients.",
+      "notable": false,
+      "notable_reason": null,
+      "study_type": "qualitative",
+      "substances": [
+        "psilocybin"
+      ],
+      "added_at": "2026-12-05T15:50:45.515396+00:00"
+    },
+    {
+      "title": "Psilocybin Transiently Recalibrates Medial Prefrontal Cortex Mitochondrial Biology and Induces Plasma GDF15 in Mice.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43135984/",
+      "source": "PubMed",
+      "date": "2026-12-04",
+      "authors": [
+        "Kapri Darshana",
+        "Schuler Heike",
+        "Junker Alex"
+      ],
+      "doi": "10.1177/02698811261506056",
+      "summary_en": "Single-dose psilocybin study in mice showed transient increases in medial prefrontal cortex mitochondrial enzyme activity (respiratory complexes I, II, IV: +30-37%) at 24 hours post-injection, with elevated plasma GDF15 stress marker. Single-cell RNA sequencing revealed associated transcriptional changes. Findings suggest psilocybin triggers temporary bioenergetic adaptations; future research should examine how cellular energy metabolism relates to therapeutic effects.",
+      "notable": false,
+      "notable_reason": null,
+      "study_type": "preclinical",
+      "substances": [
+        "psilocybin"
+      ],
+      "added_at": "2026-12-05T15:50:45.515396+00:00"
+    },
+    {
+      "title": "A case report of venlafaxine misuse in an individual with an MDMA use disorder.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43136246/",
+      "source": "PubMed",
+      "date": "2026-12-04",
+      "authors": [
+        "Toker Uğurlu Tuğçe",
+        "Arıbakır Doğruyol Ceren",
+        "Gündüz Muhammet"
+      ],
+      "doi": "10.1080/10550887.2026.2767264",
+      "summary_en": "Case report of a 39-year-old with MDMA use disorder who misused high-dose venlafaxine (up to 900 mg/day) as a substitute, experiencing MDMA-like effects including euphoria and tachycardia. Despite initial abstinence on standard treatment, he relapsed into supratherapeutic venlafaxine misuse and subsequently misused paroxetine and bupropion. This case suggests venlafaxine's dopaminergic activity at high doses may carry misuse potential in stimulant use disorder patients.",
+      "notable": false,
+      "notable_reason": null,
+      "study_type": "case_report",
+      "substances": [
+        "mdma"
+      ],
+      "added_at": "2026-12-05T15:50:45.515396+00:00"
+    },
+    {
       "title": "5-HT2A receptor and psychedelics: a trip through the mechanisms of action and therapeutic potential in mental disorders.",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43132790/",
       "source": "PubMed",

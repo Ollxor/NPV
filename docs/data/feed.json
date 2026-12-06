@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T15:52:11.939776+00:00",
+  "generated_at": "2026-12-06T15:53:00.378578+00:00",
   "items": [
     {
       "title": "Attitudes of Dutch Addiction Care Professionals Towards Psychedelic-Assisted Therapy for Substance Use Disorders: A Mixed-Methods Study.",
@@ -96,6 +96,99 @@
         "other"
       ],
       "added_at": "2026-11-02T16:23:16.533919+00:00"
+    },
+    {
+      "title": "Negativity Bias, Sleep, and Psychedelic Action: A Unified Model Through Sleep-Dependent Emotional Recalibration.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43143166/",
+      "source": "PubMed",
+      "date": "2026-12-05",
+      "authors": [
+        "Kox Janine",
+        "Hartwig Nele",
+        "Quaedflieg Conny Wem"
+      ],
+      "doi": "10.1016/j.biopsych.2026.11.012",
+      "summaries": {
+        "en": "New model proposes that serotonergic psychedelics may reduce depression symptoms by targeting negativity bias through sleep-dependent emotional recalibration. Study synthesizes self-report, behavioral, physiological, neuroimaging, and molecular evidence, suggesting psychedelics modulate the bidirectional relationship between sleep disruption and heightened negative information processing, with interactions involving neuroplasticity and stress regulation.",
+        "sv": "Ny modell föreslår att serotonerg psykedelika kan minska depressionssymtom genom att målrikta negativitetsbias via sömnberoende emotionell omkalibrering. Studien syntetiserar självrappporterings-, beteende-, fysiologiska, neuroavbildnings- och molekylär evidens, vilket tyder på att psykedelika modulerar det tvåriktade förhållandet mellan sömnstörning och ökad negativ informationsbearbetning.",
+        "no": "Ny modell foreslår at serotonerge psykedelika kan redusere depresjonssymptomer ved å målrette negativitetsbias gjennom søvnavhengig emosjonell rekalibrering. Studien syntetiserer selvrapporterings-, atferds-, fysiologiske, nevroavbildnings- og molekylære bevis, som tyder på at psykedelika modulerer det toveist forholdet mellom søvnforstyrrelser og økt negativ informasjonsbehandling.",
+        "da": "Ny model foreslår, at serotonerg psykedelika kan reducere depressionsymptomer ved at målrette negativitetsbias gennem søvnafhængig emotionel rekalibrering. Studien syntetiserer selvrapporterings-, adfærds-, fysiologiske, neuroavbildnings- og molekylære beviser, hvilket tyder på at psykedelika modulerer det tovejsforhold mellem søvnforstyrrelser og øget negativ informationsbehandling.",
+        "fi": "Uusi malli ehdottaa, että serotonergiset psykedeliikka voivat vähentää masennusoireita kohdistamalla negatiivisuuden harhaanjohtavuuteen unesta riippuvan emotionaalisen kalibroinnin kautta. Tutkimus syntetisoi itseraportointi-, käyttäytymis-, fysiologisia, neuroavalointi- ja molekyylitodistusta, mikä viittaa siihen, että psykedeliikka moduloivat kaksisuuntaista suhdetta uniöiden ja lisääntyneen negatiivisen tiedonkäsittelyn välillä.",
+        "is": "Ný líkan bendir til þess að serotonerg geisladróg geti minnkað þunglyndieinkenni með því að miða á neikvæða hlutdrægni í gegnum svefnfíklna tilfinningabreytingu. Rannsóknin heilsamengir eigin frásagnir, hegðun, lífeðlisfræði, taugamyndir og sameindamerkingar, sem benda til þess að geisladróg stýri tvíhliða sambandi milli svefntruflunar og aukinnar neikvæðrar upplýsingavinnslu.",
+        "et": "Uus mudel pakub välja, et serotonergilised psühhedeelikumid võivad vähendada depressiooni sümptomeid negatiivse kallakuse sihtimise kaudu une-sõltuvate emotsionaalsete kalibreerimisel. Uuringus sünteetisitakse enesedeklaratsiooni-, käitumis-, füsioloogilisi, neuroteabebildi ja molekulaarseid andmeid, mis viitavad sellele, et psühhedeelikumid moduleerivad kahepoolset suhet une häirete ja suurenenud negatiivse infotöötluse vahel.",
+        "lv": "Jauns modelis ierosina, ka serotonerģiski psihedeliki var samazināt depresijas simptomus, mērkējot negatīvuma novirzi caur miega atkarīgu emocionālo rekalibrēšanu. Pētījums sintezē patstāvīgos ziņojumus, uzvedības, fizioloģiskos, neiropārskates un molekulāros pierādījumus, kas norāda, ka psihedeliki modulē divvirzienu sakarību starp miega traucējumiem un pastiprinātu negatīvās informācijas apstrādi.",
+        "lt": "Naujas modelis siūlo, kad serotonergiai psichedelikai gali sumažinti depresijos simptomus, nukreipiant neigiamą šališkumą per miego priklausomą emocijų rekalibraciją. Tyrimas sintetina savireporto, elgesio, fiziologinius, neurovaizdo ir molekulinius įrodymus, rodančius, kad psichedelikai moduliuoja dvikryptę ryšį tarp miego sutrikdymų ir padidinto neigiamo informacijos apdorojimo."
+      },
+      "notable": false,
+      "notable_reasons": null,
+      "relevance_score": 4,
+      "study_type": "other",
+      "substances": [
+        "psilocybin"
+      ],
+      "added_at": "2026-12-06T15:51:36.464854+00:00"
+    },
+    {
+      "title": "Structural Plasticity and Enhanced Fear Extinction Following Psilocybin in Chronically Stressed Mice.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43142747/",
+      "source": "PubMed",
+      "date": "2026-12-05",
+      "authors": [
+        "Knox Cory A",
+        "Woodburn Samuel C",
+        "Gilbert Amelia D"
+      ],
+      "doi": "10.1021/acschemneuro.6c00497",
+      "summaries": {
+        "en": "Longitudinal imaging study in chronically stressed mice demonstrates that psilocybin increases dendritic spine density in frontal cortical neurons and enhances fear extinction. This research extends previous findings from stress-naive animals to a translationally relevant model, suggesting classical psychedelics may produce lasting neural plasticity with behavioral benefits.",
+        "sv": "Longitudinell bildtagning hos kroniskt stressade möss visar att psilocybin ökar dendritisk spindeltäthet i frontala kortexneuroner och förbättrar rädslutsläckning. Studien utökar tidigare fynd från stressnaiva djur till en translationellt relevant modell och tyder på att klassiska psykedelika framkallar varaktig neuronal plasticitet.",
+        "no": "Longitudinell bildbehandling hos kronisk stressede mus viser at psilocybin øker dendrittisk spindeltetthet i frontale kortikalnevroner og forbedrer fryktslukking. Studien utvider tidligere funn fra stressnaive dyr til en translasjonelt relevant modell, noe som tyder på at klassiske psykedelika fremkaller varig neural plastisitet.",
+        "da": "Longitudinal billedbehandling hos kronisk stressede mus viser, at psilocybin øger dendrittisk spinedensitet i frontale kortikalnevroner og forbedrer frygtslukning. Studien udvider tidligere fund fra stressfrie dyr til en translationelt relevant model og tyder på, at klassiske psykedelika fremkalder varig neural plasticitet.",
+        "fi": "Pitkittäistutkimus kroonisesti stressatuilla hiirillä osoittaa, että psilosybiini lisää dendriittisten selkänokan tiheyttä etuotsalohkon neuroneissa ja parantaa pelon sammutusta. Tutkimus laajentaa aiempia löydöksiä stressittömistä eläimistä kliinisesti relevantiksi malliksi, mikä viittaa klassisten psykedeelikumien aiheuttamaan pysyvään hermoplastisuuteen.",
+        "is": "Langtímarannsókn á langvarandi stressaðum músum sýnir að psilosíbín eykur þéttleika dendríta í heilabarki og bætir skelfingaslokkun. Rannsóknin nær út fyrir fyrri rannsóknir á dýrum án streitu til líklega klíníska líkans, sem bendir til þess að klassísk sálarhrífefni valdi varanlegri taugabreytingu.",
+        "et": "Pikiuuringus krooniliselt stressitud hiirtega näidati, et psilotsiibiin suurendab dendriitide seljakude tihedust esiajukirjakooruses ja parandab hirmugeneetikat. Uuring laiendab varasemaid leide stressivabadelt loomadelt kliiniliselt asjakohasele mudelile, mis viitab klassikaliste psühhedelikumide põhjustatud püsivale neuroplaststilisusele.",
+        "lv": "Gareniskais pētījums ar hroniskā stresa ietekmētiem pelēm parāda, ka psilocibiīns palielina dendītu mugurkaula blīvumu frontālajā garozā un uzlabo baiļu dzēšanu. Pētījums paplašina iepriekšējus atklājumus no bezbaiļu dzīvniekiem uz klīniski nozīmīgu modeli, norādot, ka klasiskie psihedelīki veicina noturīgu neiroplasticitāti.",
+        "lt": "Tęstinis tyrimas su chroniškai stresuotais pelėmis rodo, kad psilocibinas padidina dendritinio nugarkaulo tankį frontalinėje žievėje ir pagerina baimės gesimą. Tyrimas plečia ankstesnius duomenis iš be streso gyvūnų į klinikinį modelį, sugeriantį, kad klasiniai psichedelikai sukelia tvarias neuroplastines pokyčius."
+      },
+      "notable": false,
+      "notable_reasons": null,
+      "relevance_score": 4,
+      "study_type": "preclinical",
+      "substances": [
+        "psilocybin"
+      ],
+      "added_at": "2026-12-06T15:51:36.464854+00:00"
+    },
+    {
+      "title": "Behavioral effects of intraperitoneal psilocybin following four weeks of unpredictable chronic mild stress in male and female mice.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43143319/",
+      "source": "PubMed",
+      "date": "2026-12-05",
+      "authors": [
+        "Flynn L Taylor",
+        "Ghatti Suhas",
+        "Gao Wen-Jun"
+      ],
+      "doi": "10.1016/j.pnpbp.2026.112041",
+      "summaries": {
+        "en": "Behavioral effects of intraperitoneal psilocybin following four weeks of unpredictable chronic mild stress in male and female mice.",
+        "sv": "Behavioral effects of intraperitoneal psilocybin following four weeks of unpredictable chronic mild stress in male and female mice.",
+        "no": "Behavioral effects of intraperitoneal psilocybin following four weeks of unpredictable chronic mild stress in male and female mice.",
+        "da": "Behavioral effects of intraperitoneal psilocybin following four weeks of unpredictable chronic mild stress in male and female mice.",
+        "fi": "Behavioral effects of intraperitoneal psilocybin following four weeks of unpredictable chronic mild stress in male and female mice.",
+        "is": "Behavioral effects of intraperitoneal psilocybin following four weeks of unpredictable chronic mild stress in male and female mice.",
+        "et": "Behavioral effects of intraperitoneal psilocybin following four weeks of unpredictable chronic mild stress in male and female mice.",
+        "lv": "Behavioral effects of intraperitoneal psilocybin following four weeks of unpredictable chronic mild stress in male and female mice.",
+        "lt": "Behavioral effects of intraperitoneal psilocybin following four weeks of unpredictable chronic mild stress in male and female mice."
+      },
+      "notable": false,
+      "notable_reasons": null,
+      "relevance_score": 3,
+      "study_type": "preclinical",
+      "substances": [
+        "psilocybin"
+      ],
+      "added_at": "2026-12-06T15:51:36.464854+00:00"
     },
     {
       "title": "Learning through experience: A mixed-methods investigation of psilocybin experiential therapist training.",
@@ -1024,6 +1117,36 @@
       "added_at": "2026-11-22T14:46:01.993229+00:00"
     },
     {
+      "title": "Mechanism-aligned ketamine therapy for treatment-resistant depression: a 2026 update-toward an integrative mechanistic framework for clinical translation.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43141296/",
+      "source": "PubMed",
+      "date": "2026-11-20",
+      "authors": [
+        "Muscat Sherry-Anne",
+        "Hartelius Glenn"
+      ],
+      "doi": "10.3389/fpsyt.2026.1966279",
+      "summaries": {
+        "en": "A 2026 review synthesizes ketamine's therapeutic mechanisms in treatment-resistant depression, proposing that rapid effects emerge through five coordinated processes: NMDAR modulation, neuroplasticity, anti-inflammatory signaling, entropic brain state changes, and psychedelic phenomenology. The framework integrates biological and experiential effects with psychotherapy and structured integration, while considering how chronic stress and developmental trauma influence treatment resistance.",
+        "sv": "En översynsartikel från 2026 syntetiserar ketamins terapeutiska mekanismer vid behandlingsresistent depression. Snabba effekter föreslås uppstå genom fem koordinerade processer: NMDAR-modulering, neuroplasticitet, anti-inflammatorisk signalering, förändringar i hjärnans entropiska tillstånd och psykedelisk fenomenologi. Ramverket integrerar biologiska och experientiella effekter med psykoterapi och strukturerad integration.",
+        "no": "En 2026-oversikt syntetiserer ketamins terapeutiske mekanismer ved behandlingsresistent depresjon. Raske effekter foreslås å oppstå gjennom fem koordinerte prosesser: NMDAR-modulering, neuropastisitet, anti-inflammatorisk signalering, endringer i hjernens entropiske tilstand og psykedelisk fenomenologi. Rammeverket integrerer biologiske og erfaringsbetingede effekter med psykoterapi og strukturert integrasjon.",
+        "da": "En 2026-oversigt syntetiserer ketamins terapeutiske mekanismer ved behandlingsresistent depression. Hurtige effekter foreslås at opstå gennem fem koordinerede processer: NMDAR-modulering, neuroplasticitet, anti-inflammatorisk signalering, ændringer i hjernens entropiske tilstand og psykedelisk fænomenologi. Rammeverket integrerer biologiske og erfaringsmæssige effekter med psykoterapi og struktureret integration.",
+        "fi": "Vuoden 2026 katsaus syntetisoi ketamiinin terapeuttisia mekanismeja hoitoresistentissa depressiossa. Nopeat vaikutukset syntyvät viiden koordinoidun prosessin kautta: NMDAR-modulaatio, neuroplastisuus, anti-inflammatorinen signalointi, aivojen entropisen tilan muutokset ja psykedeelinen fenomenologia. Viitekehys yhdistää biologiset ja kokemukselliset vaikutukset psykoterapiaan ja strukturoituun integraatioon.",
+        "is": "Yfirlit frá 2026 sameiningar heilavirkni ketamíns við meðferðarþola þunglyndi. Hraðar áhrif myndast í gegnum fimm samhæfða ferla: NMDAR-breytingu, taugabreytni, bólgueyðandi merkingarflæði og sálfræðilega fyrirbæraseðju. Ramminn sameiningar líffræðileg og reynsluleg áhrif með sálfræðilegri meðferð og skipulagðri samþættingu.",
+        "et": "2026. aasta ülevaade käsitleb ketamiini teraapiamehhanisme ravi-resistentse depressiooni puhul. Kiired efektid tekivad viie koordineeritud protsessi kaudu: NMDAR-modulatsioon, närviplastsus, põletikuvastane signaliseerimine ja psühhedeelikud nähtused. Raamistik integreerib bioloogilised ja kogemused psühhoteraapiaga ja struktureeritud integratsiooniga.",
+        "lv": "2026. gada pārskats sintetizē ketamīna terapeitiskos mehānismus ar ārstēšanu rezistentai depresījai. Ātrās iedarbības rodas caur pieciem koordinētiem procesiem: NMDAR modulāciju, neuropasticitāti, pretiekaisuma signalizāciju un psihodeličos parādības. Ietvars integrē bioloģiskos un pieredzējumus ar psihoterapiju un strukturētu integrāciju.",
+        "lt": "2026 m. apžvalga sintezuoja ketamino terapinius mechanizmus gydymui atsparioje depresijoje. Greitieji efektai atsiranda per penkis suderintus procesus: NMDAR moduliaciją, neuroplastingumą, priešuždegiminį signalizavimą ir psichedelinius reiškinius. Sistema integruoja biologinius ir patyrimo efektus su psichoterapija ir struktūrizuota integracija."
+      },
+      "notable": false,
+      "notable_reasons": null,
+      "relevance_score": 4,
+      "study_type": "review",
+      "substances": [
+        "ketamine"
+      ],
+      "added_at": "2026-12-06T15:51:36.464854+00:00"
+    },
+    {
       "title": "Development and internal evaluation of baseline and pre-dose prognostic models for early response and remission during extended-release oral ketamine treatment in treatment-resistant depression: a secondary analysis of BEDROC.",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43097803/",
       "source": "PubMed",
@@ -1803,138 +1926,6 @@
         "other"
       ],
       "added_at": "2026-11-11T14:37:09.507954+00:00"
-    },
-    {
-      "title": "Changes in self-related cognitive processes and depressive symptom severity following a single, moderate dose of psilocybin in depressed patients.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43007824/",
-      "source": "PubMed",
-      "date": "2026-Nov-10",
-      "authors": [
-        "Belinger Lydia",
-        "Moujaes Flora",
-        "von Rotz Robin"
-      ],
-      "doi": "10.1098/rstb.2025.0168",
-      "summaries": {
-        "en": "Randomized controlled trial (N=37) examining psilocybin-assisted therapy for major depression. A single moderate dose (0.215 mg/kg) produced significant symptom reduction and improved self-concept compared to placebo two weeks post-administration. fMRI revealed altered caudate activation during attention tasks. Changes in self-perception correlated with symptom improvement, supporting the hypothesis that psychedelics' antidepressant effects involve modifications to self-related cognitive processes.",
-        "sv": "Randomiserad kontrollerad studie (N=37) av psiklocybin-assisterad terapi för depression. En enda måttlig dos (0,215 mg/kg) reducerade depressiva symtom signifikant och förbättrade självuppfattningen jämfört med placebo två veckor efter behandling. fMRI visade förändrad aktivering i caudatus under uppmärksamhetsuppgifter. Förändringar i självbild korrelerade med symtomförbättring, vilket stödjer teorin att psykedelika verkar genom att förändra självreferentiella kognitiva processer.",
-        "no": "Randomisert kontrollert studie (N=37) av psylocybin-assistert terapi for depresjon. En enkelt moderat dose (0,215 mg/kg) reduserte depressive symptomer signifikant og forbedret selvoppfatning sammenlignet med placebo to uker etter behandling. fMRI viste endret aktivering i caudatus under oppmerksomhetsoppgaver. Endringer i selvbilde korrelerte med symptomforbedring, noe som støtter hypotesen om at psykedelika virker gjennom endringer i selvrelaterte kognitive prosesser.",
-        "da": "Randomiseret kontrolleret studie (N=37) af psylocybin-assisteret terapi for depression. En enkelt moderat dosis (0,215 mg/kg) reducerede depressive symptomer betydeligt og forbedrede selvopfattelse sammenlignet med placebo to uger efter behandling. fMRI viste ændret aktivering i caudatus under opmærksomhedsopgaver. Ændringer i selvbillede korrelerede med symptomforbedring, hvilket understøtter hypotesen om, at psykedelika virker gennem ændringer i selv-refererede kognitive processer.",
-        "fi": "Satunnaistettu kontrolloitu tutkimus (N=37) psylosibiini-avusteisesta masennuksen hoidosta. Yksi maltillinen annos (0,215 mg/kg) vähensi masennusoireita merkitsevästi ja paransi itsearvostusta verrattuna placeboon kahden viikon kuluttua. fMRI osoitti muuttunutta aktivaatiota caudatuksessa huomiotehtävissä. Itsetunnon muutokset korreloivat oirehoidon paranemisen kanssa, mikä tukee teoriaa siitä, että psykedeliikka vaikuttaa muuttamalla itseeseen liittyviä kognitiivisia prosesseja.",
-        "is": "Slembikönnuð, eftirlituð rannsókn (N=37) á psýlósýbín-aðstoðaðri meðferð við þunglyndi. Ein í meðallagi sterk skammtur (0,215 mg/kg) minnkaði þunglyndiseinkenni marktækt og bætti sjálfsmynd miðað við lyfleysu tveimur vikum eftir meðferð. fMRI sýndi breytta virkni í caudate við athyglisverkefni. Breytingar á sjálfsmynd tengdust bættum einkennum, sem styður kenninguna um að hlutverk sýkódelíka snúist um breytingar á sjálfsvitneskju og hugsun.",
-        "et": "Randomiseeritud kontrollitud uuring (N=37) psülotsibiini-abil rakendatavast depressiooni ravist. Üks keskmine annus (0,215 mg/kg) vähendasid oluliselt depressiooni sümptomeid ja paranesid enesekontseptsiooni võrreldes platseboga kahe nädala pärast. fMRI näitas muutunud aktivatsiooni caudatis tähelepanu ülesannete ajal. Enesekontseptsiooni muutused korreleerusid sümptomite paranemisega, mis toetab teooriat, et psühhedeelikumid mõjuvad enesega seotud kognitiivsete protsesside muutmise kaudu.",
-        "lv": "Randomizēts kontrolēts pētījums (N=37) par psīlocībīna-palīdzinātu terapiju depresijas ārstēšanai. Viena vidēja doza (0,215 mg/kg) ievērojami samazināja depresijas simptomus un uzlaboja paškoncepciju salīdzinājumā ar placebо pēc divām nedēļām. fMRI parādīja mainītu aktivitāti caudatē uzmanības uzdevumu laikā. Paškoncepcijas izmaiņas korelēja ar simptomu uzlabošanos, kas atbalsta hipotēzi, ka psihodeļi iedarbojas, mainot pašreferenciālus kognitīvus procesus.",
-        "lt": "Randomizuotas kontroliuojamas tyrimas (N=37) psilocibino terapijos, padedamos gydant depresiją. Viena vidutinio dydžio dozė (0,215 mg/kg) statistiškai reikšmingai sumažino depresijos simptomus ir pagerino savęs sampratą, palyginti su placebų per dvi savaites. fMRI parodė pasikeitus caudate aktyvumą atliekant dėmesio užduotis. Savęs sampratos pokyčiai koreliavo su simptomų pagerintu, o tai parempia hipotezę, kad psichodelinės medžiagos veikia keisdamos savęs susijusiais žinojimo procesais."
-      },
-      "notable": false,
-      "notable_reasons": null,
-      "relevance_score": 4,
-      "study_type": "rct",
-      "substances": [
-        "psilocybin"
-      ],
-      "added_at": "2026-11-11T14:37:09.507954+00:00"
-    },
-    {
-      "title": "Ketamine for Co-occurring Chronic Pain and Depression: A Scoping Review fing the Dual-Outcome Evidence Gap and Its Treatment and Research Implications.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43003322/",
-      "source": "PubMed",
-      "date": "2026-11-09",
-      "authors": [
-        "Asnes Simon",
-        "Nunes Julio C",
-        "Suh Rebecca"
-      ],
-      "doi": "10.1016/j.jpain.2026.106491",
-      "summaries": {
-        "en": "Scoping review of 12 studies (2007-2025) examining ketamine's effects on co-occurring chronic pain and depression. Most studies reported concurrent symptom improvement, but heterogeneity in study design, patient populations, and ketamine regimens limited conclusions about dual-outcome efficacy. Evidence gap highlights need for rigorous trials with standardized diagnostic criteria and longitudinal assessment of both conditions.",
-        "sv": "Omfattande granskning av 12 studier (2007-2025) om ketamins effekt på samförekommande kronisk smärta och depression. De flesta studier rapporterade samtidig förbättring av symtom, men variationen i studiedesign, patientgrupper och ketaminregimer begränsade slutsatserna om dual-outcome-effektivitet. Bevisgapet visar behov av rigorösa prövningar.",
-        "no": "Scoping review av 12 studier (2007-2025) som undersøkte ketamins effekt på samtidig kronisk smerte og depresjon. De fleste studier rapporterte samtidiig forbedring av symptomer, men heterogenitet i studiedesign, pasientpopulasjoner og ketamin-regimer begrenset konklusjoner om dual-outcome-effektivitet. Bevisgjapet indikerer behov for rigide studier.",
-        "da": "Scoping review af 12 studier (2007-2025) om ketamins virkning på sameksisterende kronisk smerte og depression. De fleste studier rapporterede samtidig forbedring af symptomer, men heterogenitet i studiedesign, patientpopulationer og ketamin-regimer begrænsede konklusioner om dual-outcome-effektivitet. Bevisgabet peger på behov for stringente forsøg.",
-        "fi": "12 tutkimuksen laajuus arvio (2007-2025) ketamiinin vaikutuksesta samanaikaisesti esiintyviin kroonisiin kipuihin ja masennukseen. Useimmat tutkimukset raportoivat oireiden samanaikaista paranemista, mutta heterogeenisuus tutkimussuunnitteluissa, potilasryhmissä ja ketamiinin annosteluregiimeissa rajoitti johtopäätöksiä. Näyttöjen puute osoittaa tarvetta tiukille tutkimuksille.",
-        "is": "Yfirlitskannun á 12 rannsóknum (2007-2025) um áhrif ketamíns á samtímis langvarandi verkina og þunglyndi. Flestar rannsóknir greindi frá samtímis bætingu einkenna, en ósamræmi í rannsóknarhönnun, sjúklingahópum og ketamín-skammtum takmarkaði niðurstöður um tvöfalda áhrif. Þörf á ströngum klínískum tilraunum.",
-        "et": "12 uuringu ülevaade (2007-2025) ketamiini mõjust samaaegselt esineval kroonilistel valu ja depressioonil. Enamik uuringuid teatavad oirte samaaegset paranemist, kuid heterogeneelsus uuringu kujunduses, patsientide populatsioonides ja ketamiini manustamisrežiimides piiras järeldusi. Tõendite lüng näitab vajadust rangemate uuringute järele.",
-        "lv": "12 pētījumu apskats (2007-2025) par ketamīna ietekmi uz vienlaicīgu hroniskiem sāpēm un depresiju. Lielākā daļa pētījumu ziņoja par vienlaicīgu simptomu uzlabošanos, bet heterogenitāte pētījuma dizainā, pacientu populācijās un ketamīna režīmos ierobežoja secinājumus. Pierādījumu plaisa norāda uz nepieciešamību pēc stingriem pētījumiem.",
-        "lt": "12 tyrimų apžvalga (2007-2025) apie ketamino poveikį bendrai egzistuojantiems nuo skausmo ir depresijos sutrikimams. Dauguma tyrimų pranešė apie lygiagrečius simptomu pagerinimus, tačiau tyrimų projektavimo, pacientų populiacijų ir ketamino režimų nevienalytiškumas apribojo išvadas. Pakaitalų trūkumas rodo poreikį griežtiems tyrimams."
-      },
-      "notable": false,
-      "notable_reasons": null,
-      "relevance_score": 4,
-      "study_type": "review",
-      "substances": [
-        "ketamine"
-      ],
-      "added_at": "2026-11-10T15:05:39.256610+00:00"
-    },
-    {
-      "title": "Current perspectives in the pharmacological treatment of gambling disorder: psychedelics and beyond.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43002438/",
-      "source": "PubMed",
-      "date": "2026-11-09",
-      "authors": [
-        "Chiappini Stefania",
-        "Maremmani Angelo Giovanni Icro",
-        "Cavallotto Clara"
-      ],
-      "doi": "10.1080/14656566.2026.2761183",
-      "summaries": {
-        "en": "Current perspectives in the pharmacological treatment of gambling disorder: psychedelics and beyond.",
-        "sv": "Current perspectives in the pharmacological treatment of gambling disorder: psychedelics and beyond.",
-        "no": "Current perspectives in the pharmacological treatment of gambling disorder: psychedelics and beyond.",
-        "da": "Current perspectives in the pharmacological treatment of gambling disorder: psychedelics and beyond.",
-        "fi": "Current perspectives in the pharmacological treatment of gambling disorder: psychedelics and beyond.",
-        "is": "Current perspectives in the pharmacological treatment of gambling disorder: psychedelics and beyond.",
-        "et": "Current perspectives in the pharmacological treatment of gambling disorder: psychedelics and beyond.",
-        "lv": "Current perspectives in the pharmacological treatment of gambling disorder: psychedelics and beyond.",
-        "lt": "Current perspectives in the pharmacological treatment of gambling disorder: psychedelics and beyond."
-      },
-      "notable": false,
-      "notable_reasons": null,
-      "relevance_score": 4,
-      "study_type": "review",
-      "substances": [
-        "psilocybin",
-        "ketamine",
-        "mdma"
-      ],
-      "added_at": "2026-11-10T15:05:39.256610+00:00"
-    },
-    {
-      "title": "Breaking: Compass Files Psilocybin for TRD New Drug Application with FDA",
-      "url": "https://psychedelicalpha.com/news/breaking-compass-files-psilocybin-for-trd-new-drug-application-with-fda/",
-      "source": "Psychedelic Alpha",
-      "date": "2026-11-09",
-      "authors": [],
-      "doi": "",
-      "summaries": {
-        "en": "Compass Pathways has submitted a New Drug Application to the FDA for psilocybin as a treatment for treatment-resistant depression (TRD). This regulatory milestone represents a significant step toward potential clinical approval of psilocybin-assisted therapy in the United States.",
-        "sv": "Compass Pathways har lämnat en New Drug Application till FDA för pslocybin som behandling av behandlingsresistent depression (TRD). Denna regulatoriska milstolpe representerar ett viktigt steg mot potentiell klinisk godkännande av pslocybin-assisterad terapi i USA.",
-        "no": "Compass Pathways har levert inn en New Drug Application til FDA for psilocybin som behandling av behandlingsresistent depresjon (TRD). Denne regulatoriske milepælen representerer et betydelig skritt mot potensiell klinisk godkjenning av psilocybin-assistert terapi i USA.",
-        "da": "Compass Pathways har indgivet en New Drug Application til FDA for psilocybin som behandling af behandlingsresistent depression (TRD). Dette regulatoriske milepæl repræsenterer et væsentligt skridt mod potentiel klinisk godkendelse af psilocybin-assisteret terapi i USA.",
-        "fi": "Compass Pathways on jättänyt uuden lääkkeen hakemuksen FDA:lle psilosybiinin käyttöä varten hoitoresistentin masennuksen (TRD) hoitoon. Tämä sääntelyyn liittyvä merkkipaalu edustaa merkittävää askelta psilosybiini-avusteisen terapian mahdollista kliinistä hyväksyntää kohti Yhdysvalloissa.",
-        "is": "Compass Pathways hefur lagt fram umsókn um nýtt lyf til FDA fyrir psýlósýbín sem meðferð við meðferðarþolnu þunglyndi (TRD). Þessi eftirlitsáfangi táknar mikilvægt skref í átt að hugsanlegri klínískri samþykkt psýlósýbín-aðstoðaðrar meðferðar í Bandaríkjunum.",
-        "et": "Compass Pathways esitas FDA-le uue ravimi taotluse psülosübiini kasutamiseks ravi-resistentse depressiooni (TRD) raviks. See regulatiivne verstapost on oluline samm psülosübiini-abilise terapia võimaliku kliinilise heakskiidu poole Ameerika Ühendriikides.",
-        "lv": "Compass Pathways ir iesniegusi jauna zāļu pieteikumu FDA psilotsibīnam kā psihoaktīvajam savienojumam ārstēšanai rezistentai depresijai (TRD). Šis normatīvais posms ir nozīmīgs solis virzienā uz iespējamo psilotsibīna-palīdzības terapijas klīnisko apstiprināšanu Amerikas Savienotajās Valstīs.",
-        "lt": "Compass Pathways pateikė naujų vaistų paraišką FDA psilotsibinui kaip psichaktyviam jungiui naudoti atviral depresijos (TRD) gydymui. Šis reguliacinis etapas yra svarbus žingsnis link galimo psilotsibino terapijos klininio patvirtinimo Jungtinėse Valstijose."
-      },
-      "notable": true,
-      "notable_reasons": {
-        "en": "FDA New Drug Application (NDA) filing represents a pivotal regulatory milestone following successful Phase 2b/3 trials and is a major policy/legal development.",
-        "sv": "FDA:s New Drug Application (NDA)-inlämning representerar en central regulatorisk milstolpe efter lyckade Phase 2b/3-studier och är en betydande policy-/rättslig utveckling.",
-        "no": "FDA New Drug Application (NDA)-innlevering representerer en viktig regulatorisk milepæl etter vellykkede Phase 2b/3-studier og er en stor policy-/juridisk utvikling.",
-        "da": "FDA New Drug Application (NDA)-ansøgning repræsenterer en central regulatorisk milepæl efter vellykkede Phase 2b/3-forsøg og er en vigtig policy-/juridisk udvikling.",
-        "fi": "FDA New Drug Application (NDA) -hakemuksen toimittaminen edustaa keskeistä sääntelytavoitetta onnistuneiden Phase 2b/3-tutkimusten jälkeen ja on merkittävä politiikka-/oikeudellinen kehitysaskel.",
-        "is": "FDA New Drug Application (NDA) skráning táknar mikilvæga reglugerðarsteinn eftir farsæl Phase 2b/3 rannsóknir og er mikil stefnu-/lögfræðileg þróun.",
-        "et": "FDA New Drug Application (NDA) taotluse esitamine tähistab olulist regulatiivset verstapostit edukate Phase 2b/3 uuringute järel ja on oluline poliitika-/õigusuudised areng.",
-        "lv": "FDA New Drug Application (NDA) iesniegšana ir svarīgs normatīvais posms pēc veiksmīgiem Phase 2b/3 pētījumiem un ir nozīmīgs politikas/juridisks attīstības solis.",
-        "lt": "FDA New Drug Application (NDA) pateikimas yra svarbus reguliacinis žingsnis po sėkmingų Phase 2b/3 bandymų ir yra svarbus politikos/teisinės politikos vystymasis."
-      },
-      "relevance_score": 4,
-      "study_type": "other",
-      "substances": [
-        "psilocybin"
-      ],
-      "added_at": "2026-11-09T16:42:33.336933+00:00"
     }
   ]
 }

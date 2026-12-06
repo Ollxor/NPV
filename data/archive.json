@@ -1,6 +1,105 @@
 {
   "items": [
     {
+      "title": "Negativity Bias, Sleep, and Psychedelic Action: A Unified Model Through Sleep-Dependent Emotional Recalibration.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43143166/",
+      "source": "PubMed",
+      "date": "2026-12-05",
+      "authors": [
+        "Kox Janine",
+        "Hartwig Nele",
+        "Quaedflieg Conny Wem"
+      ],
+      "doi": "10.1016/j.biopsych.2026.11.012",
+      "summary_en": "New model proposes that serotonergic psychedelics may reduce depression symptoms by targeting negativity bias through sleep-dependent emotional recalibration. Study synthesizes self-report, behavioral, physiological, neuroimaging, and molecular evidence, suggesting psychedelics modulate the bidirectional relationship between sleep disruption and heightened negative information processing, with interactions involving neuroplasticity and stress regulation.",
+      "notable": false,
+      "notable_reason": null,
+      "study_type": "other",
+      "substances": [
+        "psilocybin"
+      ],
+      "added_at": "2026-12-06T15:51:36.464854+00:00"
+    },
+    {
+      "title": "Structural Plasticity and Enhanced Fear Extinction Following Psilocybin in Chronically Stressed Mice.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43142747/",
+      "source": "PubMed",
+      "date": "2026-12-05",
+      "authors": [
+        "Knox Cory A",
+        "Woodburn Samuel C",
+        "Gilbert Amelia D"
+      ],
+      "doi": "10.1021/acschemneuro.6c00497",
+      "summary_en": "Longitudinal imaging study in chronically stressed mice demonstrates that psilocybin increases dendritic spine density in frontal cortical neurons and enhances fear extinction. This research extends previous findings from stress-naive animals to a translationally relevant model, suggesting classical psychedelics may produce lasting neural plasticity with behavioral benefits.",
+      "notable": false,
+      "notable_reason": null,
+      "study_type": "preclinical",
+      "substances": [
+        "psilocybin"
+      ],
+      "added_at": "2026-12-06T15:51:36.464854+00:00"
+    },
+    {
+      "title": "Mechanism-aligned ketamine therapy for treatment-resistant depression: a 2026 update-toward an integrative mechanistic framework for clinical translation.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43141296/",
+      "source": "PubMed",
+      "date": "2026-11-20",
+      "authors": [
+        "Muscat Sherry-Anne",
+        "Hartelius Glenn"
+      ],
+      "doi": "10.3389/fpsyt.2026.1966279",
+      "summary_en": "A 2026 review synthesizes ketamine's therapeutic mechanisms in treatment-resistant depression, proposing that rapid effects emerge through five coordinated processes: NMDAR modulation, neuroplasticity, anti-inflammatory signaling, entropic brain state changes, and psychedelic phenomenology. The framework integrates biological and experiential effects with psychotherapy and structured integration, while considering how chronic stress and developmental trauma influence treatment resistance.",
+      "notable": false,
+      "notable_reason": null,
+      "study_type": "review",
+      "substances": [
+        "ketamine"
+      ],
+      "added_at": "2026-12-06T15:51:36.464854+00:00"
+    },
+    {
+      "title": "Stress History Determines Psilocybin's Effects on Fear Extinction in Male Adolescent Rats.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43140435/",
+      "source": "PubMed",
+      "date": "2026-09-25",
+      "authors": [
+        "Virakorn Elizabeth A",
+        "Baker Kathryn D",
+        "Everett Nicholas A"
+      ],
+      "doi": "10.1016/j.bpsgos.2026.100833",
+      "summary_en": "Rat study shows psilocybin's effects on fear extinction depend on stress history. In nonstressed adolescent males, moderate dose (1.5 mg/kg) impaired extinction learning/retention; lower/higher doses had no effect. In stress-exposed adolescents, lower/higher doses enhanced retention without affecting learning. Results suggest psilocybin may help adolescents with stress-related disorders but requires different dosing than adults.",
+      "notable": false,
+      "notable_reason": null,
+      "study_type": "preclinical",
+      "substances": [
+        "psilocybin"
+      ],
+      "added_at": "2026-12-06T15:51:36.464854+00:00"
+    },
+    {
+      "title": "Behavioral effects of intraperitoneal psilocybin following four weeks of unpredictable chronic mild stress in male and female mice.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43143319/",
+      "source": "PubMed",
+      "date": "2026-12-05",
+      "authors": [
+        "Flynn L Taylor",
+        "Ghatti Suhas",
+        "Gao Wen-Jun"
+      ],
+      "doi": "10.1016/j.pnpbp.2026.112041",
+      "summary_en": "Behavioral effects of intraperitoneal psilocybin following four weeks of unpredictable chronic mild stress in male and female mice.",
+      "notable": false,
+      "notable_reason": null,
+      "study_type": "preclinical",
+      "substances": [
+        "psilocybin"
+      ],
+      "added_at": "2026-12-06T15:51:36.464854+00:00"
+    },
+    {
       "title": "Attitudes of Dutch Addiction Care Professionals Towards Psychedelic-Assisted Therapy for Substance Use Disorders: A Mixed-Methods Study.",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43140322/",
       "source": "PubMed",

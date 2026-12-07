@@ -1,7 +1,20 @@
 {
-  "date": "2026-12-06",
-  "cached_at": "2026-12-06T15:13:00.625935+00:00",
+  "date": "2026-12-07",
+  "cached_at": "2026-12-07T18:24:48.521437+00:00",
   "articles": [
+    {
+      "title": "Public funding for ketamine treatment: Why Australia should follow Norway's precedent.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43146739/",
+      "source": "PubMed",
+      "abstract": "ObjectivesWe examine racemic ketamine and intranasal esketamine as potential alternatives to electroconvulsive therapy (ECT) for treatment-resistant depression (TRD). Additionally, we explore financial and regulatory barriers limiting clinical translation of ketamine and solutions for expanded use in Australia.ConclusionsDespite ketamine efficacy approaching that of ECT and with a differing side effect profile (including reduced cognitive adverse effects), treatment costs preclude equitable access in Australia. The government should facilitate racemic ketamine being recognised as indicated for TRD. Additionally, a formulation-agnostic Medicare Benefits Scheme (MBS) item number for ketamine therapy in TRD should be established to allow greater access for Australians.",
+      "date": "2026-12-07",
+      "authors": [
+        "Skidmore Samuel",
+        "Loo Colleen K",
+        "Rodgers Anthony"
+      ],
+      "doi": "10.1177/10398562261514718"
+    },
     {
       "title": "Behavioral effects of intraperitoneal psilocybin following four weeks of unpredictable chronic mild stress in male and female mice.",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43143319/",
@@ -104,6 +117,19 @@
         "Gündüz Muhammet"
       ],
       "doi": "10.1080/10550887.2026.2767264"
+    },
+    {
+      "title": "A Phase 1, Double-Blind, Randomized, Placebo-Controlled, Single- and Multiple-Ascending Dose Study to Evaluate the Safety, Tolerability, and Pharmacokinetics of AJA001 Oral Solution in Fasting and Fed Healthy Participants.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43136089/",
+      "source": "PubMed",
+      "abstract": "The safety and pharmacokinetics of single- and multiple-ascending doses of AJA001 Oral Solution (AJA001), a full-spectrum hemp-derived botanical drug product containing cannabidiol (CBD), delta-9-tetrahydrocannabinol (THC), other cannabinoids, and terpenes, were evaluated under fasted and fed conditions in a two-part Phase 1 study of healthy volunteers. Five cohorts received single fasted doses of 113-906 mg (68-543 mg CBD; 3-20 mg THC), with the lowest dose repeated under fed conditions; the highest-dose cohort was stopped after six of the eight planned participants. Three cohorts completed 6 days of twice-daily dosing at 113-330 mg (227-659 mg/day). All cohorts were randomized 6:2 to AJA001 or placebo. AJA001 was generally well tolerated, with somnolence, anxiety, dizziness, and headache the most common adverse events (AEs). Most AEs were mild-moderate; the highest single dose produced two \"severe\" events; a serious adverse event of anxiety and a nonserious Grade 3 syncope, both resolving within 2 days. After single doses, CBD peak concentration (C",
+      "date": "2026-Dec-4",
+      "authors": [
+        "Elder Harrison J",
+        "Lanier Ryan K",
+        "Devinsky Orrin"
+      ],
+      "doi": "10.1002/jcph.70328"
     },
     {
       "title": "Psilocybin Transiently Recalibrates Medial Prefrontal Cortex Mitochondrial Biology and Induces Plasma GDF15 in Mice.",
@@ -231,32 +257,6 @@
         "Kozlenkov Alexey"
       ],
       "doi": "10.1021/acschemneuro.6c00716"
-    },
-    {
-      "title": "Precision imaging drug trials to assess target engagement of CNS therapeutics.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43124247/",
-      "source": "PubMed",
-      "abstract": "Reliable biomarkers of human brain circuit target engagement are critical for advancing drug development. Conventional fMRI has limited sensitivity and high interindividual variability. Here, we describe precision imaging drug trials (PIDTs), a pharmaco-fMRI paradigm that combines (i) precision functional mapping of brain networks at the individual level to control for individual differences, with (ii) repeated fMRI scans pre- and posttreatment to control for day-to-day differences. In controlling for these key sources of variability, PIDTs make it possible to detect changes in brain activity and connectivity in small cohorts. We compare PIDTs with established translational imaging modalities and review emerging examples.",
-      "date": "2026-12-02",
-      "authors": [
-        "Siegel Joshua S",
-        "Kay Benjamin P",
-        "Shinohara Russell T"
-      ],
-      "doi": "10.1126/scitranslmed.aee9231"
-    },
-    {
-      "title": "A scoping review of the therapeutic efficacy and safety of combined repetitive Transcranial Magnetic Stimulation (rTMS) and ketamine for treatment-resistant depression.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43123840/",
-      "source": "PubMed",
-      "abstract": "Treatment-resistant depression (TRD) is associated with greater functional impairment, increased suicide risk, higher healthcare utilization, and lower overall quality of life, with limited success from standard antidepressant treatments. The main aim of this scoping review is to explore the existing literature on the effectiveness and safety of combining repetitive transcranial magnetic stimulation with ketamine for managing treatment-resistant depression. Relevant peer-reviewed articles were identified through a comprehensive search of five electronic databases. Full-text records were then independently evaluated by two reviewers, followed by a structured screening process to determine eligibility for inclusion in the scoping review. The PRISMA framework was used, and 7 articles were identified as eligible for review using Covidence. Data extraction, collation, and summary were performed, and the findings were reported. Seven articles were analyzed. The review indicates that this combined intervention may provide significant clinical benefits, especially in symptom remission or reduction, improvements in standardized clinical scale scores, and decreases in suicidal ideation, along with better psychosocial functioning. No significant adverse effects were specifically reported. Combining repetitive transcranial magnetic stimulation (rTMS) with ketamine therapy offers an innovative and promising approach for treatment-resistant depression. This method was associated with improvements in depressive symptoms, suicidal thoughts, clinical scale scores, and psychosocial functioning, with no adverse effects reported. These findings suggest it may provide both rapid relief and long-lasting therapeutic benefits.",
-      "date": "2026-12-02",
-      "authors": [
-        "Owusu Ernest",
-        "Nkire Nnamdi",
-        "Orimalade Funto"
-      ],
-      "doi": "10.1371/journal.pmen.0000763"
     },
     {
       "title": "AbbVie Doubles Down: Bretisilocin Advances to Phase 3 as a Single IM Dose Despite Muddied Phase 2 Data",
@@ -443,7 +443,7 @@
       "url": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2018-004480-31/CZ",
       "source": "EU Clinical Trials Register",
       "abstract": "",
-      "date": "2026-12-06",
+      "date": "2026-12-07",
       "authors": [],
       "doi": ""
     },
@@ -452,7 +452,7 @@
       "url": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2020-005037-32/CZ",
       "source": "EU Clinical Trials Register",
       "abstract": "",
-      "date": "2026-12-06",
+      "date": "2026-12-07",
       "authors": [],
       "doi": ""
     },
@@ -461,7 +461,7 @@
       "url": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2021-002909-10/NL",
       "source": "EU Clinical Trials Register",
       "abstract": "",
-      "date": "2026-12-06",
+      "date": "2026-12-07",
       "authors": [],
       "doi": ""
     },
@@ -470,7 +470,7 @@
       "url": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2015-000550-37/NL",
       "source": "EU Clinical Trials Register",
       "abstract": "",
-      "date": "2026-12-06",
+      "date": "2026-12-07",
       "authors": [],
       "doi": ""
     },
@@ -479,7 +479,7 @@
       "url": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2021-000041-40/NL",
       "source": "EU Clinical Trials Register",
       "abstract": "",
-      "date": "2026-12-06",
+      "date": "2026-12-07",
       "authors": [],
       "doi": ""
     },
@@ -488,7 +488,7 @@
       "url": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2020-000829-55/DK",
       "source": "EU Clinical Trials Register",
       "abstract": "",
-      "date": "2026-12-06",
+      "date": "2026-12-07",
       "authors": [],
       "doi": ""
     },
@@ -497,7 +497,7 @@
       "url": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2020-002790-94/SE",
       "source": "EU Clinical Trials Register",
       "abstract": "",
-      "date": "2026-12-06",
+      "date": "2026-12-07",
       "authors": [],
       "doi": ""
     },
@@ -506,7 +506,7 @@
       "url": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2021-006200-33/FI",
       "source": "EU Clinical Trials Register",
       "abstract": "",
-      "date": "2026-12-06",
+      "date": "2026-12-07",
       "authors": [],
       "doi": ""
     },
@@ -515,7 +515,7 @@
       "url": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2019-004812-73/NL",
       "source": "EU Clinical Trials Register",
       "abstract": "",
-      "date": "2026-12-06",
+      "date": "2026-12-07",
       "authors": [],
       "doi": ""
     },
@@ -524,7 +524,7 @@
       "url": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2022-002369-14/BE",
       "source": "EU Clinical Trials Register",
       "abstract": "",
-      "date": "2026-12-06",
+      "date": "2026-12-07",
       "authors": [],
       "doi": ""
     },

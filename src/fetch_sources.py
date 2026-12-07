@@ -510,7 +510,7 @@ def fetch_diva() -> list[Article]:
 def fetch_europe_pmc() -> list[Article]:
     articles: list[Article] = []
     try:
-        r = requests.get(EUROPE_PMC_API, headers=HEADERS, timeout=20)
+        r = requests.get(EUROPE_PMC_API, headers=HEADERS, timeout=60)
         r.raise_for_status()
         results = r.json().get("resultList", {}).get("result", [])
         for item in results:

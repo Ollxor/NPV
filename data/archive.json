@@ -1,6 +1,62 @@
 {
   "items": [
     {
+      "title": "DMT Delivers: Lilly’s VLS-01 Prints Positive Readout in Phase 2 TRD Trial, Heads to Phase 3 in MDD",
+      "url": "https://psychedelicalpha.com/news/dmt-delivers-lillys-vls-01-prints-positive-readout-in-phase-2-trd-trial-heads-to-phase-3-in-mdd/",
+      "source": "Psychedelic Alpha",
+      "date": "2026-12-07",
+      "authors": [],
+      "doi": "",
+      "summary_en": "Eli Lilly reported positive Phase 2 results for VLS-01, a buccal DMT formulation acquired via AtaiBeckley. The double-blind Elumina trial (NCT06524830) in treatment-resistant depression showed efficacy with two administrations at 120 mg. The company plans to advance to Phase 3 trials in major depressive disorder, marking progress in clinical psychedelic research.",
+      "notable": true,
+      "notable_reason": "Phase 2b clinical trial with positive readout advancing to Phase 3 for a novel psychedelic formulation (buccal DMT film) in treatment-resistant depression.",
+      "study_type": "rct",
+      "substances": [
+        "other"
+      ],
+      "added_at": "2026-12-08T18:53:39.338071+00:00"
+    },
+    {
+      "title": "Safety of Low-Dose Intravenous Ketamine Infusion for Pain During the First 24 Hours: A Retrospective Cohort Study.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43152181/",
+      "source": "PubMed",
+      "date": "2026-12-08",
+      "authors": [
+        "Ibrahim Steven",
+        "Marshall Cameron",
+        "Cooney Maureen"
+      ],
+      "doi": "10.1093/pm/pnag141",
+      "summary_en": "Retrospective cohort study (n=33) examining safety of low-dose IV ketamine (<0.5 mg/kg/hr) for analgesia in first 24 hours. No major adverse events requiring escalation occurred. Transient hypoxia was documented but uncommon. Findings support feasibility of initiating low-dose ketamine outside high-acuity settings.",
+      "notable": false,
+      "notable_reason": null,
+      "study_type": "observational",
+      "substances": [
+        "ketamine"
+      ],
+      "added_at": "2026-12-08T18:53:39.338071+00:00"
+    },
+    {
+      "title": "Aurantii Fructus produces rapid antidepressant effects by suppressing the hippocampal non-canonical Caspase-4/NLRP3 inflammasome.",
+      "url": "https://doi.org/10.1016/j.jep.2026.122689",
+      "source": "Europe PMC",
+      "date": "2026-11-23",
+      "authors": [
+        "Lu C",
+        "Wang Y",
+        "Zhu Y"
+      ],
+      "doi": "10.1016/j.jep.2026.122689",
+      "summary_en": "Aurantii Fructus produces rapid antidepressant effects by suppressing the hippocampal non-canonical Caspase-4/NLRP3 inflammasome.",
+      "notable": false,
+      "notable_reason": null,
+      "study_type": "preclinical",
+      "substances": [
+        "ketamine"
+      ],
+      "added_at": "2026-12-08T18:53:39.338071+00:00"
+    },
+    {
       "title": "Public funding for ketamine treatment: Why Australia should follow Norway's precedent.",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43146739/",
       "source": "PubMed",

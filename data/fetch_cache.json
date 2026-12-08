@@ -1,7 +1,20 @@
 {
-  "date": "2026-12-07",
-  "cached_at": "2026-12-07T18:24:48.521437+00:00",
+  "date": "2026-12-08",
+  "cached_at": "2026-12-08T17:39:00.604246+00:00",
   "articles": [
+    {
+      "title": "Safety of Low-Dose Intravenous Ketamine Infusion for Pain During the First 24 Hours: A Retrospective Cohort Study.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43152181/",
+      "source": "PubMed",
+      "abstract": "Low-dose ketamine has gained interest for its opioid-sparing, analgesic, and anti-hyperalgesia properties. Regulatory statements and institutional policies mandating initiation in high-acuity units during the first 24 hours of therapy-due to safety concerns-may pose barriers to patient access. However, data supporting this practice remain limited, particularly for low-dose infusions (defined here as < 0.5 mg/kg/hr). This study evaluates the safety of low-dose intravenous ketamine infusions for analgesia during the first 24 hours of therapy. This was a single-center retrospective cohort study using electronic medical record data to identify patient demographics, indications for low-dose ketamine therapy, and the type and incidence of adverse events during the first 24 hours. Patients aged 18-89 were included; pediatric patients were excluded post hoc due to insufficient sample size. Electronic medical records of 33 adult patients at an Academic Medical Center in New York who received low-dose ketamine infusions for analgesia between January 1, 2020 and August 15, 2023 were reviewed for dosing, indication, documented adverse effects, concomitant sedating medications, and premature discontinuation during the first 24 hours. Sedation scores were standardized using the Pasero Opioid-Induced Sedation Scale (POSS). No patients experienced major adverse events requiring escalation of care (e.g., apnea, laryngospasm, arrhythmia, cardiac arrest). Transient hypoxia (SpO₂ <90%) occurred in 6.1% of patients, and respiratory depression (RR < 12) occurred in 18.2%; neither required escalation or discontinuation. Most respiratory events occurred in patients on concomitant opioids, particularly via PCA. Five patients had early discontinuation, primarily due to psychotomimetic reactions, which were identified and managed without escalation beyond discontinuation. Continuous low-dose ketamine infusions (mean maximum dose of 0.22 mg/kg/hr, maximum dose of 0.42 mg/kg/hr), were well tolerated during the first 24 hours, with no major adverse events. Minor events, including transient hypoxia (6.1%) and transient respiratory depression (18.2%), occurred primarily in the setting of polypharmacy with concomitant sedating medications (particularly opioids via PCA). These findings suggest that mandatory initiation in high-acuity units may be unnecessarily restrictive for carefully selected adult patients when the same level of nursing assessment, monitoring, and risk stratification already required for intravenous opioids is applied.",
+      "date": "2026-12-08",
+      "authors": [
+        "Ibrahim Steven",
+        "Marshall Cameron",
+        "Cooney Maureen"
+      ],
+      "doi": "10.1093/pm/pnag141"
+    },
     {
       "title": "Public funding for ketamine treatment: Why Australia should follow Norway's precedent.",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43146739/",
@@ -246,17 +259,13 @@
       "doi": "10.1021/acs.analchem.6c04639"
     },
     {
-      "title": "Pharmacological Inhibition of MAPK Signaling Attenuates LSD-Induced Hallucinogenic-like Effects and Differentially Modulates Persistent Behavioral and Structural Plasticity in Mice.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43124893/",
-      "source": "PubMed",
-      "abstract": "Lysergic acid diethylamide (LSD) produces profound behavioral effects principally through activation of the serotonin 5-HT2A receptor (5-HT2AR) and subsequent engagement of downstream molecular pathways. Although substantial evidence indicates that other classical psychedelics, including psilocybin and N,N-dimethyltryptamine (DMT), promote structural plasticity and alter cortical dendritic spine density, the effects of LSD remain comparatively understudied. Here, we investigated the contribution of the mitogen-activated protein kinase/extracellular signal-regulated kinase (MAPK/ERK) pathway to the acute and persistent effects of LSD in male mice using the brain-penetrant MEK inhibitor SL327. In mouse frontal cortex, SL327 dose-dependently attenuated LSD-induced expression of the immediate early genes c-Fos, Egr-1, and Egr-2. SL327 also markedly attenuated the acute head-twitch response (HTR), a rodent behavioral proxy for hallucinogenic activity, without altering locomotor behavior. Repeated daily LSD administration produced robust HTR tolerance that was not prevented by MAPK inhibition. LSD did not affect immobility time in the forced-swim test (FST), a measure of passive coping behavior, 24 h after a single administration but reduced immobility 7 days later, an effect that was prevented by SL327. LSD also produced persistent, subtype-specific dendritic spine remodeling in the frontal cortex, reducing thin spine density at both 24 h and 7 days and increasing mushroom spine density at 7 days without altering total spine density. MAPK inhibition prevented the LSD-associated reduction in thin spine density but did not block the increase in mushroom spine density and independently increased total and mushroom spine density. Finally, genetic deletion of β-arrestin-2 modestly enhanced LSD-induced HTR during repeated administration without preventing tolerance. The exclusive use of male mice limits the generalization of these findings to females, particularly given previously reported sex differences in psychedelic responses. Together, these findings identify MAPK/ERK signaling as an important contributor to psychedelic-specific transcription and acute and delayed behavioral responses to LSD while revealing a more complex, spine subtype-dependent contribution to persistent cortical structural plasticity.",
-      "date": "2026-11-23",
-      "authors": [
-        "Maltman Jessica L",
-        "Fiorillo Michael",
-        "Kozlenkov Alexey"
-      ],
-      "doi": "10.1021/acschemneuro.6c00716"
+      "title": "DMT Delivers: Lilly’s VLS-01 Prints Positive Readout in Phase 2 TRD Trial, Heads to Phase 3 in MDD",
+      "url": "https://psychedelicalpha.com/news/dmt-delivers-lillys-vls-01-prints-positive-readout-in-phase-2-trd-trial-heads-to-phase-3-in-mdd/",
+      "source": "Psychedelic Alpha",
+      "abstract": "Today, at its Innovation Day investor event, Eli Lilly shared topline data from a Phase 2 trial of VLS-01, the buccal film formulation of DMT that it acquired through its purchase of AtaiBeckley earlier this year, in treatment-resistant depression (TRD). In the trial, dubbed Elumina (NCT06524830), patients received two blinded administrations of the drug (120 […]",
+      "date": "2026-12-07",
+      "authors": [],
+      "doi": ""
     },
     {
       "title": "AbbVie Doubles Down: Bretisilocin Advances to Phase 3 as a Single IM Dose Despite Muddied Phase 2 Data",
@@ -333,15 +342,6 @@
     {
       "title": "Video: Courting Capital for Psychedelic Medicine",
       "url": "https://psychedelicalpha.com/news/video-courting-capital-for-psychedelic-medicine/",
-      "source": "Psychedelic Alpha",
-      "abstract": "",
-      "date": "2026-11-26",
-      "authors": [],
-      "doi": ""
-    },
-    {
-      "title": "Video: FDA, VA and ARPA-H on Psychedelic Medicine",
-      "url": "https://psychedelicalpha.com/news/video-fda-va-and-arpa-h-on-psychedelic-medicine/",
       "source": "Psychedelic Alpha",
       "abstract": "",
       "date": "2026-11-26",
@@ -439,11 +439,140 @@
       "doi": ""
     },
     {
+      "title": "A chemically addressable polyurethane graft coordinates compartment-specific defense and regeneration for tracheal reconstruction.",
+      "url": "https://doi.org/10.1016/j.bioactmat.2026.11.006",
+      "source": "Europe PMC",
+      "abstract": "Reconstruction of segmental tracheal defects requires simultaneous restoration of luminal defense and load-bearing wall integrity, yet conventional grafts treat these requirements as spatially uniform. Here, we developed NG-PUNT, a compartmentalized bilayer electrospun graft that matches distinct bioactivities to the luminal and abluminal pathological environments. Pendant alkenes were introduced into polyurethane to create a chemically addressable platform, followed by photoinitiated thiol-ene functionalization with N-acetylcysteine (NAC) or glutathione (GSH). Sequential electrospinning generated an NAC-derived functionalized luminal layer and a GSH-derived cysteinyl-thioether-functionalized abluminal layer while preserving graft architecture and mechanics. Incubation with NAC-derived functionalized scaffolds altered mucus rheological properties. In separate assays, scaffold-conditioned preparations generated from NAC-derived functionalized scaffolds inhibited bacterial growth and biofilm accumulation and attenuated bronchial epithelial oxidative injury and apoptosis. Preparations generated from GSH-derived functionalized scaffolds attenuated macrophage oxidative and inflammatory responses and were associated with preservation of redox-responsive signaling and chondrogenic marker expression under oxidative stress. In a rabbit segmental tracheal-defect model, NG-PUNT improved survival and airway patency, reduced luminal bacterial burden and inflammation, supported repopulation of basal, ciliated and secretory epithelial phenotypes, and promoted COL II- and aggrecan-rich cartilage-matrix reconstruction. Transcriptomic profiling revealed coordinated antimicrobial, redox-responsive and chondrogenic signatures with suppression of inflammatory and chemokine-related programs. These findings support compartment-matched biofunctionalization as a strategy for coupling luminal defense with functional structural regeneration in tracheal grafts and hollow-organ regenerative implants.",
+      "date": "2026-11-13",
+      "authors": [
+        "Xu Y",
+        "Chondropoulos N",
+        "Wang Z"
+      ],
+      "doi": "10.1016/j.bioactmat.2026.11.006"
+    },
+    {
+      "title": "A let-7a-5p-engineered extracellular vesicle-laden bioactive scaffold promotes immunomodulation and regeneration of segmental tracheal defects.",
+      "url": "https://doi.org/10.1016/j.bioactmat.2026.10.008",
+      "source": "Europe PMC",
+      "abstract": "Segmental tracheal defects resulting from trauma, tumor resection, or congenital malformations pose significant challenges for reconstruction. Persistent post-injury inflammation, inadequate neovascularization, and delayed epithelial restoration contribute to the formation of granulation tissue and subsequent graft failure. In this study, we developed a bioactive tracheal scaffold for sustained local delivery of let-7a-5p-engineered extracellular vesicles (let-7a-5p-EVs) to modulate the regenerative microenvironment during tracheal repair. The scaffold was constructed by integrating a mechanically optimized polycaprolactone (PCL) framework with a 20% Pluronic F127 hydrogel, which served as a local reservoir for EV retention and sustained release. Let-7a-5p-EVs were generated from lentivirally engineered human gingiva-derived mesenchymal stem cells and showed typical EV morphology, representative EV marker expression, and efficient uptake by airway epithelial cells. In vitro, let-7a-5p-EVs enhanced airway epithelial cell migration and shifted lipopolysaccharide (LPS)-induced macrophages from a pro-inflammatory M1-like phenotype toward a reparative M2-like phenotype, accompanied by reduced inflammatory cytokine expression. In a rabbit segmental tracheal defect model, the let-7a-5p-EV-laden scaffold enhanced neovascularization, mitigated local inflammatory responses, promoted mucociliary epithelial reconstruction, and maintained airway patency. The let-7a-5p-EV scaffold improved biomechanical recovery, and increased survival rates. Transcriptomic profiling and molecular validation indicated that these effects were associated with the attenuation of nuclear factor kappa B (NF-κB)-associated inflammatory activation, as evidenced by reduced p65 phosphorylation and nuclear localization. These findings demonstrate that sustained local delivery of engineered EVs from a mechanically competent bioactive scaffold provides an effective immunomodulatory strategy for the regenerative repair of segmental tracheal defects and offers translational potential for functional airway reconstruction.",
+      "date": "2026-10-30",
+      "authors": [
+        "Liu B",
+        "Wei N",
+        "Liang L"
+      ],
+      "doi": "10.1016/j.bioactmat.2026.10.008"
+    },
+    {
+      "title": "Update on Sedation for Upper Gastrointestinal Endoscopy in Japan: Current Evidence on Remimazolam.",
+      "url": "https://doi.org/10.1002/deo2.70402",
+      "source": "Europe PMC",
+      "abstract": "Sedation is an essential component of upper gastrointestinal endoscopy because it reduces patient discomfort and anxiety while improving patient acceptance and procedural quality. In Japan, benzodiazepines such as midazolam and opioid analgesics have long been widely used in routine clinical practice; however, many of these agents historically lacked formal insurance approval for sedation during gastrointestinal endoscopy. Propofol is also a useful sedative because of its rapid onset and recovery, but its use in Japan has been limited because of concerns regarding respiratory and cardiovascular depression and the need for management by anesthesia-trained personnel. Against this background, the approval of remimazolam for sedation during gastrointestinal endoscopy in June 2025 represented a major turning point in Japanese endoscopic sedation practice. Remimazolam is an ultra-short-acting benzodiazepine rapidly metabolized by carboxylesterases and reversible with flumazenil. Japanese phase III trials demonstrated high sedation success rates and rapid recovery during upper gastrointestinal endoscopy, including in elderly patients. Compared with midazolam, remimazolam shortened awakening and ambulation times, whereas compared with propofol, it may cause fewer respiratory and cardiovascular adverse events. This review summarizes the current status of upper gastrointestinal endoscopic sedation in Japan, focusing on the clinical evidence and positioning of the newly approved ultra-short-acting benzodiazepine, remimazolam.",
+      "date": "2026-08-12",
+      "authors": [
+        "Ichijima R",
+        "Toyama M",
+        "Shishido T"
+      ],
+      "doi": "10.1002/deo2.70402"
+    },
+    {
+      "title": "3D printed Bouncy Bioglass enhances articular cartilage regeneration.",
+      "url": "https://doi.org/10.1016/j.bioactmat.2026.09.023",
+      "source": "Europe PMC",
+      "abstract": "Articular cartilage is an avascular tissue with limited intrinsic repair capacity, and untreated defects will deteriorate progressively over time. Lining the ends of bones, it plays a critical role in joint lubrication and shock absorption. Current surgical interventions, such as microfracture, typically result in the formation of mechanically inferior fibrocartilage. There remains a significant unmet clinical need for biomaterials that can support the regeneration of functional articular cartilage. We present a non-cytotoxic sol-gel hybrid scaffold, of composition silica/poly(tetrahydrofuran)/polycaprolactone (SiO<sub>2</sub>/PTHF/PCL-diCOOH), termed 'Bouncy Bioglass' to address that need. Our ovine model revealed that Bouncy Bioglass scaffolds with 250 μm channels stimulated hyaline cartilage regeneration. They outperformed scaffolds with 500 μm channel and microfracture alone, by improved integration and filling of the defect site with articular-like cartilage tissue. This tissue showed a significant increase in collagen type II and other primary components of healthy articular cartilage, compared to the tissue formed from the other two conditions. Our hybrid biomaterial, Bouncy Bioglass, enhances the regeneration of articular cartilage and may offer an 'off-the-shelf' synthetic implant option to treat localised articular defects and prevent their continued degeneration.",
+      "date": "2026-09-22",
+      "authors": [
+        "Heyraud A",
+        "Tallia F",
+        "Al-Jabri T"
+      ],
+      "doi": "10.1016/j.bioactmat.2026.09.023"
+    },
+    {
+      "title": "Versican Deficits Lead to Abnormal Auditory Nerve Myelination and Auditory Dysfunction Following Noise Exposure.",
+      "url": "https://doi.org/10.1002/glia.70285",
+      "source": "Europe PMC",
+      "abstract": "Glial cells ensheath a majority of auditory nerve (AN) fibers with myelin, allowing for fast conduction of electrical impulses. Previous studies showed that noise exposure results in near-immediate AN myelin abnormalities with unknown causes. Here, RNAseq analysis of AN glial cells isolated from noise-exposed mice identified altered expression of > 400 genes, including the extracellular matrix (ECM) molecule versican (Vcan), a direct target of the quaking gene (Qki, a regulator of myelination). Evaluation of Vcan expression during postnatal development found that the isoforms V0 and V2 had unique expression features associated with AN myelination. Examination of mice with a knockout of the Vcan isoforms V0/V2 (V0/V2 KO) demonstrated delayed myelination during development and a mild loss of hearing sensitivity at young adulthood. Although V0/V2 KO mice had higher baseline thresholds than WT mice prior to noise exposure, WT mice had greater temporary threshold shifts (TTS) than V0/V2 KO mice, while V0/V2 KO mice had greater permanent threshold shifts (PTS). Greater and sustained declines in suprathreshold AN function following noise injury were observed at some frequency regions in young adult V0/V2 KO mice compared to WTs. Together, these observations provide new insight into the role of ECM integrity in myelin formation and demonstrate that V0/V2 deficiency contributes to AN dysfunction after noise injury. Given the lack of approved therapies targeting AN degeneration, these results highlight the importance of glial related ECM in supporting AN function.",
+      "date": "2027-02-01",
+      "authors": [
+        "Xing Y",
+        "Barth JL",
+        "Fabrizio-Stover EE"
+      ],
+      "doi": "10.1002/glia.70285"
+    },
+    {
+      "title": "Aurantii Fructus produces rapid antidepressant effects by suppressing the hippocampal non-canonical Caspase-4/NLRP3 inflammasome.",
+      "url": "https://doi.org/10.1016/j.jep.2026.122689",
+      "source": "Europe PMC",
+      "abstract": "<h4>Ethnopharmacological relevance</h4>Aurantii Fructus (AF), the dried immature fruit of Citrus aurantium L. (Rutaceae), is a classical qi-regulating traditional Chinese medicine and a key constituent of prescriptions traditionally used for liver qi stagnation with depressive mood. This documented traditional use provides the rationale for investigating its antidepressant potential.<h4>Aim of the study</h4>This study evaluated the rapid antidepressant potential of AF and elucidated its hippocampal mechanism.<h4>Materials and methods</h4>HPLC fingerprinting ensured chemical consistency across batches. C57BL/6J mice subjected to chronic unpredictable mild stress (CUMS) received a single dose of AF (2 or 4 g/kg) or ketamine, followed by behavioral testing. Hippocampal transcriptomic profiling was performed in CUMS mice to identify molecular targets, and causal involvement of Caspase-4 (mouse caspase-11, orthologous to human caspase-4) was validated by adeno-associated virus-mediated hippocampal overexpression in naive mice.<h4>Results</h4>HPLC confirmed batch reproducibility (RSD < 5%), with narirutin, hesperidin, neohesperidin, and nobiletin as the principal flavonoids. AF at 4 g/kg ameliorated CUMS-induced despair in the 2-h tail suspension and 12-h forced swimming tests and restored sucrose preference at 24 h without altering locomotor activity. Transcriptomic profiling identified hippocampal Caspase-4/NLRP3 inflammasome signaling as a core stress signature that AF markedly attenuated. Caspase-4 overexpression blocked the despair-relieving effects of AF in naive mice, and blocked AF's effects on decreasing NLRP3, NF-κB p65, GBP1, and IBA-1 expression, and increasing CaMKII, PSD95, and synapsin 1.<h4>Conclusions</h4>AF produces rapid antidepressant-like effects by suppressing the hippocampal non-canonical Caspase-4 (Casp4/caspase-11)/NLRP3 inflammasome axis, supporting its ethnopharmacological application in depression.",
+      "date": "2026-11-23",
+      "authors": [
+        "Lu C",
+        "Wang Y",
+        "Zhu Y"
+      ],
+      "doi": "10.1016/j.jep.2026.122689"
+    },
+    {
+      "title": "Pain Management in the Trauma Patient.",
+      "url": "https://doi.org/10.1016/j.emc.2026.07.006",
+      "source": "Europe PMC",
+      "abstract": "Effective pain management in adult trauma patients is essential to improve recovery, reduce complications, and prevent long-term consequences such as chronic pain, depression, and PTSD. Multimodal analgesia combines medications and nonpharmacologic strategies to achieve better pain control while minimizing opioid use and associated risks. Key agents include acetaminophen, nonsteroidal anti-inflammatory agents, ketamine, topical and systemic lidocaine, gabapentinoids, muscle relaxants, and carefully selected opioids when necessary. Pain management should be individualized based on patient factors, including age, comorbidities, traumatic brain injury, and substance use disorders. Early assessment, regular reassessment, and coordinated multidisciplinary care optimize outcomes across trauma settings.",
+      "date": "2026-08-25",
+      "authors": [
+        "Coughlin RF",
+        "Couturier K."
+      ],
+      "doi": "10.1016/j.emc.2026.07.006"
+    },
+    {
+      "title": "MDMA-assisted therapy for social anxiety disorder: A randomized, open-label, wait-list controlled trial.",
+      "url": "https://doi.org/10.1016/j.jad.2026.122710",
+      "source": "Europe PMC",
+      "abstract": "<h4>Background</h4>±3, 4-methylenedioxymethamphetamine (MDMA) has positive effects on socio-emotional processing and MDMA-Assisted Therapy (MDMA-AT) showed promise for treating Social Anxiety Disorder (SAD) in a previous placebo-controlled trial.<h4>Aims</h4>Develop a preliminary estimate of clinical response and safety for MDMA-AT versus waitlist in adults with SAD. Secondary aims included refinement of a standardized psychotherapy manual and assessment of candidate therapeutic processes.<h4>Method</h4>This randomized, open-label, wait-list controlled clinical trial recruited and enrolled 20 participants diagnosed with SAD from April 2022 to March 2024. They were randomly assigned to either immediate treatment with MDMA-AT or a 16-week waitlist condition followed by MDMA-AT equivalent to the immediate treatment arm. MDMA-AT consisted of three 90-min preparation sessions, two MDMA sessions, and six 90-min integration sessions. The preregistered primary outcome was the Liebowitz Social Anxiety Scale; secondary outcomes were functioning, shame, acceptance, belongingness, self-concealment, and self-compassion.<h4>Results</h4>Across 20 participants (45% women, 40% men, 15% transgender; 85% White; mean age 38) we observed a mean difference on the Liebowitz Social Anxiety Scale at 16-week primary outcome of -43.3 (SD = 14.7; 95% CI, -29.5 to -57.1; p < .0001; Hedges' g = 2.8) indicating greater improvement in the MDMA-AT condition. No serious adverse events occurred; adverse events were mild to moderate and transient.<h4>Conclusions</h4>MDMA-AT resulted in a significant reduction in social anxiety symptoms and improvement in functioning compared to waitlist. There were no serious adverse events. Findings provide preliminary data for clinical response, safety, and feasibility of MDMA-AT for SAD, supporting the need for further investigation. Trial Registration https://clinicaltrials.gov/study/NCT05138068.",
+      "date": "2026-11-06",
+      "authors": [
+        "Luoma JB",
+        "Lear MK",
+        "Pilecki B"
+      ],
+      "doi": "10.1016/j.jad.2026.122710"
+    },
+    {
+      "title": "TrkB and NMDA receptor mRNA expression in phrenic motor neurons following cervical spinal hemisection.",
+      "url": "https://doi.org/10.1016/j.expneurol.2026.116098",
+      "source": "Europe PMC",
+      "abstract": "Cervical spinal cord injury (SCI) can interrupt descending bulbospinal pathways that support breathing, increasing the risk of serious respiratory complications and death. The C2 spinal hemisection (C2SH) model reduces neural drive to the phrenic motor pool, impairing ventilatory-related diaphragm activity with incomplete spontaneous recovery. Signaling via the tropomyosin receptor kinase B (TrkB) and glutamatergic transmission through N-methyl-d-aspartate receptors (NMDA-R) have been implicated in this recovery, but whether injury-related changes in TrkB and NMDA-R mRNA expression are uniform across phrenic motor neurons (PhMNs) remains unknown. We hypothesized that TrkB and NMDA-R mRNA transcript number or density would show size- and side-dependent regulation after C2SH. RNAscope was used to quantify the number and density of TrkB and NMDA-R mRNA transcripts in PhMNs ipsilateral and contralateral to C2SH in adult male rats. In mixed linear models with animal as a random effect, there was no effect of PhMN surface area, spinal cord side relative to C2SH or experimental group on TrkB or NMDA-R mRNA transcript number per PhMN. Interaction effects showed TrkB mRNA transcript number increased after C2SH, predominantly ipsilaterally and at larger PhMNs by 21 days post-C2SH (21DSH). Within individual PhMNs, concurrent increases in TrkB and NMDA-R mRNA transcript number were evident by 21DSH. Results were concordant for TrkB and NMDA-R mRNA density within motor neurons. These findings suggest size- and side-dependent changes in TrkB and NMDA-R mRNA regulation within the phrenic motor pool after C2SH, consistent with motor unit-specific plasticity that may contribute to spontaneous respiratory recovery after cervical SCI.",
+      "date": "2026-11-03",
+      "authors": [
+        "Martinez RC",
+        "Rana S",
+        "Gransee HM"
+      ],
+      "doi": "10.1016/j.expneurol.2026.116098"
+    },
+    {
+      "title": "A psychedelic-rich alkaloid fraction obtained from Mimosa tenuiflora (Willd.) Poir attenuates somatic and affective symptoms of naloxone-precipitated morphine withdrawal in C57BL/6 mice.",
+      "url": "https://doi.org/10.1016/j.jep.2026.122602",
+      "source": "Europe PMC",
+      "abstract": "<h4>Ethnopharmacological relevance</h4>Mimosa tenuiflora (Willd.) Poir. root bark is traditionally used in northeastern Brazil to prepare \"Jurema wine\", a beverage employed to relieve emotional distress and restore psychological well-being. However, validating its traditional preparations in central substance withdrawal states remains underexplored.<h4>Aim of the study</h4>To evaluate the ethnopharmacological potential of M. tenuiflora, we investigated the effects of an alkaloid fraction (AF II) from its root bark on somatic and affective morphine withdrawal symptoms in mice, without compromising analgesia.<h4>Materials and methods</h4>Male C57BL/6 mice were used for the tests. Possible interference with morphine-induced analgesia was assessed using the acetic acid-induced writhing test. The animals were made morphine-dependent using a dose-escalation regimen, and withdrawal syndrome was precipitated with naloxone. AF II (3, 6, or 9 mg/kg, s.c.) was administered before withdrawal induction.<h4>Results</h4>AF II did not interfere with morphine analgesia. AF II significantly reduced key somatic signs of morphine withdrawal, decreasing jumping and paw tremor without affecting Walk in reverse. During withdrawal, AF II increased exploratory behavior in the open field and modulated anxiety-related parameters.<h4>Conclusions</h4>The AF II from Mimosa tenuiflora, rich in serotonergic compounds, selectively attenuates somatic and affective components of opioid withdrawal in mice without compromising opioid analgesia, supporting its potential as a preliminary candidate for acute opioid withdrawal modulation. These findings provide scientific support for the traditional knowledge surrounding the central psychoactive and restorative properties of M. tenuiflora preparations.",
+      "date": "2026-11-03",
+      "authors": [
+        "da Silva TR",
+        "Machado KLB",
+        "Carvalho IMM"
+      ],
+      "doi": "10.1016/j.jep.2026.122602"
+    },
+    {
       "title": "CZ",
       "url": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2018-004480-31/CZ",
       "source": "EU Clinical Trials Register",
       "abstract": "",
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "authors": [],
       "doi": ""
     },
@@ -452,7 +581,7 @@
       "url": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2020-005037-32/CZ",
       "source": "EU Clinical Trials Register",
       "abstract": "",
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "authors": [],
       "doi": ""
     },
@@ -461,7 +590,7 @@
       "url": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2021-002909-10/NL",
       "source": "EU Clinical Trials Register",
       "abstract": "",
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "authors": [],
       "doi": ""
     },
@@ -470,7 +599,7 @@
       "url": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2015-000550-37/NL",
       "source": "EU Clinical Trials Register",
       "abstract": "",
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "authors": [],
       "doi": ""
     },
@@ -479,7 +608,7 @@
       "url": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2021-000041-40/NL",
       "source": "EU Clinical Trials Register",
       "abstract": "",
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "authors": [],
       "doi": ""
     },
@@ -488,7 +617,7 @@
       "url": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2020-000829-55/DK",
       "source": "EU Clinical Trials Register",
       "abstract": "",
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "authors": [],
       "doi": ""
     },
@@ -497,7 +626,7 @@
       "url": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2020-002790-94/SE",
       "source": "EU Clinical Trials Register",
       "abstract": "",
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "authors": [],
       "doi": ""
     },
@@ -506,7 +635,7 @@
       "url": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2021-006200-33/FI",
       "source": "EU Clinical Trials Register",
       "abstract": "",
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "authors": [],
       "doi": ""
     },
@@ -515,7 +644,7 @@
       "url": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2019-004812-73/NL",
       "source": "EU Clinical Trials Register",
       "abstract": "",
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "authors": [],
       "doi": ""
     },
@@ -524,7 +653,7 @@
       "url": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2022-002369-14/BE",
       "source": "EU Clinical Trials Register",
       "abstract": "",
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "authors": [],
       "doi": ""
     },

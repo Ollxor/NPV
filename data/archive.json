@@ -1,6 +1,87 @@
 {
   "items": [
     {
+      "title": "Overview on Psychedelics: Efficacy and Underlying Mechanisms.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43155467/",
+      "source": "PubMed",
+      "date": "2026-12-09",
+      "authors": [
+        "Jefferson Sarah J",
+        "Sanacora Gerard"
+      ],
+      "doi": "10.1176/appi.ajp.20260961",
+      "summary_en": "Review of psychedelics' efficacy and mechanisms in psychiatric treatment. Research halted in 1970 resumed in the 1990s, with accelerating progress including phase 3 trials, FDA guidance, and increased NIH funding. This overview covers mechanisms of action, completed clinical trials, data interpretation challenges, and implementation considerations for psychedelic-assisted treatments in psychiatry.",
+      "notable": true,
+      "notable_reason": "Comprehensive review synthesizing recent pivotal Phase 3 trials, FDA guidance, NIH funding announcements, and policy developments (executive order) across the psychedelic field.",
+      "study_type": "review",
+      "substances": [
+        "psilocybin",
+        "lsd",
+        "ibogaine",
+        "other"
+      ],
+      "added_at": "2026-12-09T21:29:02.178148+00:00"
+    },
+    {
+      "title": "Should psychedelic clinical trials seek to minimise expectancy effects?",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43157940/",
+      "source": "PubMed",
+      "date": "2026-12-09",
+      "authors": [
+        "Bender David A",
+        "Carhart-Harris Robin L",
+        "Hartogsohn Ido"
+      ],
+      "doi": "10.1192/bjp.2026.10899",
+      "summary_en": "New analysis challenges the view that expectancy effects should be minimized in psychedelic clinical trials. Researchers argue this assumption is flawed due to the unique neuropsychological mechanisms of serotonergic psychedelics, suggesting expectancy may operate differently than in conventional drug trials and warrant reconsideration in trial design.",
+      "notable": false,
+      "notable_reason": null,
+      "study_type": "other",
+      "substances": [
+        "other"
+      ],
+      "added_at": "2026-12-09T21:29:02.178148+00:00"
+    },
+    {
+      "title": "Concerns Over Psychedelic Trials: Suppressed Placebo Response and Lack of Patient Improvement.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43155468/",
+      "source": "PubMed",
+      "date": "2026-12-09",
+      "authors": [
+        "Szigeti Balázs",
+        "Woolley Josh"
+      ],
+      "doi": "10.1176/appi.ajp.20260482",
+      "summary_en": "A PubMed-indexed study raises concerns about psychedelic clinical trials, highlighting two critical issues: suppressed placebo responses and lack of measurable patient improvement. The research suggests these factors may limit the validity and therapeutic efficacy of current trial designs in psychedelic research.",
+      "notable": false,
+      "notable_reason": null,
+      "study_type": "other",
+      "substances": [
+        "other"
+      ],
+      "added_at": "2026-12-09T21:29:02.178148+00:00"
+    },
+    {
+      "title": "Navigating the Complexities of Treatment-Resistant Depression in Late Life.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43156396/",
+      "source": "PubMed",
+      "date": "2026-10-08",
+      "authors": [
+        "Cross Carolina B",
+        "Hristidis Vasilis C",
+        "Lenze Eric J"
+      ],
+      "doi": "10.1176/appi.focus.20260010",
+      "summary_en": "Navigating the Complexities of Treatment-Resistant Depression in Late Life.",
+      "notable": false,
+      "notable_reason": null,
+      "study_type": "review",
+      "substances": [
+        "ketamine"
+      ],
+      "added_at": "2026-12-09T21:29:02.178148+00:00"
+    },
+    {
       "title": "DMT Delivers: Lilly’s VLS-01 Prints Positive Readout in Phase 2 TRD Trial, Heads to Phase 3 in MDD",
       "url": "https://psychedelicalpha.com/news/dmt-delivers-lillys-vls-01-prints-positive-readout-in-phase-2-trd-trial-heads-to-phase-3-in-mdd/",
       "source": "Psychedelic Alpha",

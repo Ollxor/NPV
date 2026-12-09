@@ -1,7 +1,70 @@
 {
-  "date": "2026-12-08",
-  "cached_at": "2026-12-08T17:39:00.604246+00:00",
+  "date": "2026-12-09",
+  "cached_at": "2026-12-09T19:56:16.689923+00:00",
   "articles": [
+    {
+      "title": "Should psychedelic clinical trials seek to minimise expectancy effects?",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43157940/",
+      "source": "PubMed",
+      "abstract": "Pre-treatment expectancy and other contextual factors have sometimes been viewed as sources of bias in psychedelic clinical trials. We contend that this assumption is mistaken because of the unique neuropsychological effects of 5-HT",
+      "date": "2026-12-09",
+      "authors": [
+        "Bender David A",
+        "Carhart-Harris Robin L",
+        "Hartogsohn Ido"
+      ],
+      "doi": "10.1192/bjp.2026.10899"
+    },
+    {
+      "title": "Navigating the Complexities of Treatment-Resistant Depression in Late Life.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43156396/",
+      "source": "PubMed",
+      "abstract": "Late-life depression is a common, disabling condition associated with functional decline, cognitive impairment, and increased mortality in older adults. A substantial subset of patients do not respond to standard antidepressant treatments, resulting in treatment-resistant late-life depression (TRLLD), typically defined as insufficient response to at least two adequate antidepressant trials. Comorbid medical conditions, polypharmacy, and age-related physiological changes that influence treatment tolerability and response make the management of TRLLD particularly challenging. However, in the past several years there has been a significant evolution of evidence regarding interventions in TRLLD. The authors summarize the epidemiology, clinical characteristics, and risk factors associated with TRLLD and outline evidence-based management strategies. Approaches include optimization of antidepressant therapy, pharmacologic augmentation, and interventional treatments such as electroconvulsive therapy, transcranial magnetic stimulation, and ketamine-based therapies. Psychosocial interventions and collaborative care models also are considered. Finally, emerging research into biological heterogeneity-including pharmacogenetics, neuroimaging, and aging-related mechanisms-may support the development of more personalized treatment strategies for TRLLD.",
+      "date": "2026-10-08",
+      "authors": [
+        "Cross Carolina B",
+        "Hristidis Vasilis C",
+        "Lenze Eric J"
+      ],
+      "doi": "10.1176/appi.focus.20260010"
+    },
+    {
+      "title": "Concerns Over Psychedelic Trials: Suppressed Placebo Response and Lack of Patient Improvement.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43155468/",
+      "source": "PubMed",
+      "abstract": "",
+      "date": "2026-12-09",
+      "authors": [
+        "Szigeti Balázs",
+        "Woolley Josh"
+      ],
+      "doi": "10.1176/appi.ajp.20260482"
+    },
+    {
+      "title": "Overview on Psychedelics: Efficacy and Underlying Mechanisms.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43155467/",
+      "source": "PubMed",
+      "abstract": "There is a resurgence of interest surrounding the potential use of psychedelics and psychedelic-like medications for the treatment of psychiatric disorders. Early observations dating back to the 1940s suggested that drugs such as ibogaine, psilocybin, and LSD may have utility in mental health care. However, this line of investigation was halted in 1970 with the passage of the Controlled Substances Act. For over 20 years, there was a near complete moratorium on human psychedelic research, until restrictions were slowly withdrawn through the 1990s and increasing funding opportunities became available. Since then, the interest and enthusiasm surrounding the use of psychiatric drugs in psychiatry has been accelerating at rapid pace. Over the past few months alone, pivotal phase 3 trials have been reporting on a regular basis, psychedelic-related National Institutes of Health funding opportunities have been announced, the U.S. Food and Drug Administration has issued guidance on the conduct of clinical trials in the field, and an executive order has been issued related to the development of psychedelic-like treatments. This review provides a broad overview of the psychedelic and psychedelic-like treatments currently under development for psychiatric indications. The topics discussed include purported mechanisms of action, clinical trials completed to date, the complexity surrounding interpretation of the psychedelic trial data, and challenges to potential future implementation in clinical practice. This up-to-date overview exploring the potential utility of psychedelic-like drugs in the treatment of psychiatric disorders presents current perspectives on the drugs’ mechanisms of action alongside a high-level review of the rapidly accumulating clinical trial data. The complexities associated with the interpretation of these studies’ results and the challenges that will need to be addressed before the treatments could be widely implemented into clinical practice are further highlighted.",
+      "date": "2026-12-09",
+      "authors": [
+        "Jefferson Sarah J",
+        "Sanacora Gerard"
+      ],
+      "doi": "10.1176/appi.ajp.20260961"
+    },
+    {
+      "title": "Progress in understanding disease mechanisms in pediatric acute-onset neuropsychiatric syndrome: A systematic review.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43154434/",
+      "source": "PubMed",
+      "abstract": "Recent research has advanced the understanding of Pediatric Acute-onset Neuropsychiatric Syndrome (PANS) and Pediatric Autoimmune Neuropsychiatric Disorder Associated with Streptococcal infection (PANDAS). New data is beginning to clarify disease incidence and clinical course while shedding light on disease predisposition and pathophysiology. Converging lines of evidence, including animal studies, show how multifaceted immune activation and dysregulation may follow infection. Data from humans, including studies on brain imaging, polysomnography, and neurologic exam changes provide support for neuroinflammation and dysfunction. Additionally, low-grade systemic immune activation is often present, with a complex, heterogeneous interplay of lymphocytes, T cells, monocytes, and cytokines and genomic, epigenomic, and metabolomic processes. Followed longitudinally, a substantial subset of children with PANS develop additional rheumatological findings and immune-mediated conditions, further supporting a role for immune dysregulation. Studies of responses to immune modulation help provide mechanistic clues. Growing understanding of clinical and pathogenic overlap of PANS with other psychiatric and neurodevelopmental syndromes offers an opportunity for insight into a broad range of neurobehavioral conditions. However, existing reviews do not systematically cover the full breadth of burgeoning research in recent years. For researchers and clinicians, prior reviews do not identify areas with the greatest need for investigation and potential implications for patient care. This paper provides a comprehensive, systematic overview of recent advances, with an emphasis on pathogenesis, aiming to provide a working framework for future investigation and current clinical care.",
+      "date": "2026-12-08",
+      "authors": [
+        "Tang Angela W",
+        "He Jiaxin J",
+        "Gauch Abigail"
+      ],
+      "doi": "10.1016/j.nbd.2026.107713"
+    },
     {
       "title": "Safety of Low-Dose Intravenous Ketamine Infusion for Pain During the First 24 Hours: A Retrospective Cohort Study.",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43152181/",
@@ -195,68 +258,6 @@
         "Li Peifan"
       ],
       "doi": "10.1016/j.pnpbp.2026.112033"
-    },
-    {
-      "title": "Corrigendum to \"Microdosing psychedelics: What, why, when, and how often? Insights from an international survey of people who use psychedelics\" [International Journal of Drug Policy, Volume 156, 105459].",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43131880/",
-      "source": "PubMed",
-      "abstract": "",
-      "date": "2026-12-03",
-      "authors": [
-        "Petranker Rotem",
-        "Syed Omer A",
-        "Sobolenko Valentyn"
-      ],
-      "doi": "10.1016/j.drugpo.2026.105626"
-    },
-    {
-      "title": "Repeated intravenous ketamine treatment and paired associative stimulation-related changes in TMS-evoked activity of the dorsolateral prefrontal cortex in treatment-resistant depression: A TMS-EEG study.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43131784/",
-      "source": "PubMed",
-      "abstract": "This study investigated whether repeated ketamine treatment alters paired associative stimulation (PAS)-related changes in transcranial magnetic stimulation (TMS)-evoked oscillatory activity in the left dorsolateral prefrontal cortex (DLPFC) of patients with treatment-resistant depression (TRD). We conducted a secondary analysis of a double-blind, randomized, placebo-controlled trial (ketamine, n = 13; placebo, n = 16). Single-pulse TMS combined with electroencephalography (TMS-EEG) was recorded over the left DLPFC before and at 0, 15, and 30 min after PAS, before and after treatment. The primary outcome was the PAS-related change in event-related spectral perturbation (ERSP), calculated as post-PAS minus pre-PAS log power. Treatment-group × treatment-session interactions were assessed using pixel-wise permutation tests with false discovery rate correction across all time-frequency pixels and post-PAS time points. TMS-evoked potential (TEP) components were analyzed as complementary measures. Exploratory analyses examined clinical correlates. Significant interactions were found only at 15 min after PAS; 84 of the 88 significant pixels formed a beta-band cluster (23-28 Hz, 49-118 ms after TMS), in which the PAS-related change increased after ketamine and decreased after placebo. No TEP component showed a significant interaction after correction. No statistically significant correlations with changes in depressive symptoms were detected. Repeated ketamine treatment was associated with a PAS-related change in beta-band ERSP in the left DLPFC in TRD, which may reflect one aspect of plasticity-related neural responses; no TEP component showed a significant interaction after correction. The correspondence between this measure and synaptic plasticity remains to be examined in larger studies. Japan Registry of Clinical Trials (jRCT), jRCTs031210124.",
-      "date": "2026-11-30",
-      "authors": [
-        "Taniguchi Keita",
-        "Kaneko Naotsugu",
-        "Wada Masataka"
-      ],
-      "doi": "10.1016/j.psychres.2026.117663"
-    },
-    {
-      "title": "Preclinical pharmacology of psilocybin: review of pharmacokinetics, behavioral effects, and transcriptomic insights in healthy rodents.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43126858/",
-      "source": "PubMed",
-      "abstract": "Psilocybin, a serotonergic psychedelic under active investigation for psychiatric disorders, has well-documented subjective effects in humans but remains incompletely characterized in preclinical models. Here, we review evidence focusing on behavioral assays, transcriptomic analyses, and pharmacological mechanisms in healthy rodents. In the open field test, psilocybin and its active metabolite psilocin most consistently induce hypolocomotion and anxiety-like behavior, although anxiolytic- and antidepressant-like outcomes are reported under certain conditions, suggesting dose- and time-dependent, as well as context-dependent, effects. Delayed behavioral changes persisting up to one week have also been observed. Transcriptomic studies, largely restricted to the prefrontal cortex, reveal rapid and transient regulation of genes related to synaptic plasticity, metabolism, and cytokine signaling, with single-cell analyses pointing to distinct excitatory- and inhibitory-neuron responses. However, relatively little is known about psilocybin's molecular impact outside cortical regions, where behavioral phenotypes suggest important contributions from hippocampal, hypothalamic, and other subcortical circuits. Mechanistically, effects are not fully accounted for by 5HT2A receptor signaling, implicating 5HT1A/5HT2C receptors, glucocorticoids and peripheral physiology. Taken together, preclinical studies highlight the complexity of psilocybin's behavioral and molecular effects, while pointing to the need for more systematic, circuit-level, and translationally informed investigations.",
-      "date": "2026-12-02",
-      "authors": [
-        "Mlost Jakub",
-        "Pollak Dorocic Iskra"
-      ],
-      "doi": "10.1038/s41398-026-04563-9"
-    },
-    {
-      "title": "When conviction borrows the authority of evidence: psychedelics deserve better.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43126009/",
-      "source": "PubMed",
-      "abstract": "",
-      "date": "2026-12-02",
-      "authors": [
-        "Bayle Franck J"
-      ],
-      "doi": "10.1016/j.drugpo.2026.105637"
-    },
-    {
-      "title": "Endogenous Metabolite-Mediated Alterations of Drug Ion Intensity in Electrospray Ionization across LC-ESI-MS and DESI-MSI.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43124981/",
-      "source": "PubMed",
-      "abstract": "Matrix effects represent a major challenge in electrospray ionization-based mass spectrometry, as they can alter analyte response and compromise data quality. Here, we investigated signal modulation of four psychoactive drugs (N,N-dimethyltryptamine, 5-methoxy-N,N-dimethyltryptamine, cocaine, and ketamine) in mouse tissues and biofluids using LC-ESI-MS and two DESI-MSI platforms coupled to quadrupole time-of-flight and triple quadrupole analyzers. Across biological matrices, alterations of drug signal intensities were highly analyte and matrix-dependent. In LC-ESI-MS, analyte signal reduction predominated, with urine producing the strongest effect, whereas, cortical tissue induced substantial enhancement for N,N-dimethyltryptamine and 5-methoxy-N,N-dimethyltryptamine. In DESI-MSI, brain tissues exerted the most pronounced signal attenuation, whereas liver and heart predominantly enhanced drug ion responses. We found that, in LC-ESI-MS, combining untargeted metabolomic profiling of co-eluting compounds with anti-correlation analysis between drug and metabolite signal intensities forms the basis of a suppressor-discovery strategy for identifying endogenous modulators of analyte ionization. Using this approach, trimethylglycine and stachydrine were identified and validated as suppressors of the N,N-dimethyltryptamine signal under chromatographic and direct injection conditions. Follow-up validation study showed that suppression could not be explained by either the extent of chromatographic overlap or metabolite ionization efficiency alone. Rather, the results obtained through this strategy indicate that ion suppression in LC-ESI-MS is a pairwise phenomenon, in which suppression magnitude is jointly determined by the specific identities of both the analyte and the co-ionized compound. The attenuation of the DMT signal by trimethylglycine both on a glass and tissue surface suggests the potential applicability of the suppressor-discovery strategy under DESI-MSI conditions as well.",
-      "date": "2026-11-24",
-      "authors": [
-        "Morshina Anna",
-        "Eliassaf Alexandra",
-        "Lotan Amit"
-      ],
-      "doi": "10.1021/acs.analchem.6c04639"
     },
     {
       "title": "DMT Delivers: Lilly’s VLS-01 Prints Positive Readout in Phase 2 TRD Trial, Heads to Phase 3 in MDD",
@@ -491,6 +492,19 @@
       "doi": "10.1016/j.bioactmat.2026.09.023"
     },
     {
+      "title": "Early Disturbances of Hypothalamic Tanycytes and Endothelial Cells in Presymptomatic 3xTg Alzheimer's Disease Mice.",
+      "url": "https://doi.org/10.1002/glia.70284",
+      "source": "Europe PMC",
+      "abstract": "Alzheimer's disease (AD) is a multifactorial neurodegenerative disease that leads to irreversible decline of cognitive functions. Beyond memory impairments, AD is also associated with prodromal alterations in systemic and homeostatic functions that potentially implicate the hypothalamus, the brain's center of metabolic regulation. However, despite its potential involvement in AD pathogenesis, the hypothalamus remains largely unexplored in this context. Here, we combined physiological measurements and single-cell RNA sequencing (scRNA-seq) to characterize alterations in hypothalamic functions and identify cell type-specific mechanisms at a presymptomatic stage in the 3xTg model of AD. Three-month-old 3xTg-AD mice exhibited neuroendocrine alterations involving the hypothalamic-pituitary-adrenal, -thyroid, and -gonadal axes, and sex-specific changes in body weight. At the cellular level, scRNA-seq revealed transcriptomic changes in hypothalamic endothelial cells, tanycytes, and microglia of female 3xTg-AD mice. Bioinformatics and in situ analyses more specifically showed (1) activation of proteostasis pathways and downregulation of immune-related pathways across capillary and arteriolar hypothalamic endothelial cells, (2) a strong Type I interferon response that was specific to median eminence β-tanycytes, and (3) associated with disrupted Dlk1-Notch signaling between β-tanycytes and capillary endothelial cells. Interestingly, bioinformatic interrogations of publicly available human AD hypothalamus scRNAseq data identified tanycytes as the most relevant hypothalamic cell type for AD genetic risk. Thus, hypothalamic dysfunction is present in 3xTg-AD mice at both physiological and cellular levels prior to onset of cognitive decline and AD pathological hallmarks, with hypothalamic endothelial cells and β-tanycytes being novel players at early stages of disease and interferon signaling as a potential early therapeutic target.",
+      "date": "2027-02-01",
+      "authors": [
+        "Valderrama-Carmona P",
+        "Pratesi F",
+        "Avila-Lopez J"
+      ],
+      "doi": "10.1002/glia.70284"
+    },
+    {
       "title": "Versican Deficits Lead to Abnormal Auditory Nerve Myelination and Auditory Dysfunction Following Noise Exposure.",
       "url": "https://doi.org/10.1002/glia.70285",
       "source": "Europe PMC",
@@ -555,24 +569,11 @@
       "doi": "10.1016/j.expneurol.2026.116098"
     },
     {
-      "title": "A psychedelic-rich alkaloid fraction obtained from Mimosa tenuiflora (Willd.) Poir attenuates somatic and affective symptoms of naloxone-precipitated morphine withdrawal in C57BL/6 mice.",
-      "url": "https://doi.org/10.1016/j.jep.2026.122602",
-      "source": "Europe PMC",
-      "abstract": "<h4>Ethnopharmacological relevance</h4>Mimosa tenuiflora (Willd.) Poir. root bark is traditionally used in northeastern Brazil to prepare \"Jurema wine\", a beverage employed to relieve emotional distress and restore psychological well-being. However, validating its traditional preparations in central substance withdrawal states remains underexplored.<h4>Aim of the study</h4>To evaluate the ethnopharmacological potential of M. tenuiflora, we investigated the effects of an alkaloid fraction (AF II) from its root bark on somatic and affective morphine withdrawal symptoms in mice, without compromising analgesia.<h4>Materials and methods</h4>Male C57BL/6 mice were used for the tests. Possible interference with morphine-induced analgesia was assessed using the acetic acid-induced writhing test. The animals were made morphine-dependent using a dose-escalation regimen, and withdrawal syndrome was precipitated with naloxone. AF II (3, 6, or 9 mg/kg, s.c.) was administered before withdrawal induction.<h4>Results</h4>AF II did not interfere with morphine analgesia. AF II significantly reduced key somatic signs of morphine withdrawal, decreasing jumping and paw tremor without affecting Walk in reverse. During withdrawal, AF II increased exploratory behavior in the open field and modulated anxiety-related parameters.<h4>Conclusions</h4>The AF II from Mimosa tenuiflora, rich in serotonergic compounds, selectively attenuates somatic and affective components of opioid withdrawal in mice without compromising opioid analgesia, supporting its potential as a preliminary candidate for acute opioid withdrawal modulation. These findings provide scientific support for the traditional knowledge surrounding the central psychoactive and restorative properties of M. tenuiflora preparations.",
-      "date": "2026-11-03",
-      "authors": [
-        "da Silva TR",
-        "Machado KLB",
-        "Carvalho IMM"
-      ],
-      "doi": "10.1016/j.jep.2026.122602"
-    },
-    {
       "title": "CZ",
       "url": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2018-004480-31/CZ",
       "source": "EU Clinical Trials Register",
       "abstract": "",
-      "date": "2026-12-08",
+      "date": "2026-12-09",
       "authors": [],
       "doi": ""
     },
@@ -581,7 +582,7 @@
       "url": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2020-005037-32/CZ",
       "source": "EU Clinical Trials Register",
       "abstract": "",
-      "date": "2026-12-08",
+      "date": "2026-12-09",
       "authors": [],
       "doi": ""
     },
@@ -590,7 +591,7 @@
       "url": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2021-002909-10/NL",
       "source": "EU Clinical Trials Register",
       "abstract": "",
-      "date": "2026-12-08",
+      "date": "2026-12-09",
       "authors": [],
       "doi": ""
     },
@@ -599,7 +600,7 @@
       "url": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2015-000550-37/NL",
       "source": "EU Clinical Trials Register",
       "abstract": "",
-      "date": "2026-12-08",
+      "date": "2026-12-09",
       "authors": [],
       "doi": ""
     },
@@ -608,7 +609,7 @@
       "url": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2021-000041-40/NL",
       "source": "EU Clinical Trials Register",
       "abstract": "",
-      "date": "2026-12-08",
+      "date": "2026-12-09",
       "authors": [],
       "doi": ""
     },
@@ -617,7 +618,7 @@
       "url": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2020-000829-55/DK",
       "source": "EU Clinical Trials Register",
       "abstract": "",
-      "date": "2026-12-08",
+      "date": "2026-12-09",
       "authors": [],
       "doi": ""
     },
@@ -626,7 +627,7 @@
       "url": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2020-002790-94/SE",
       "source": "EU Clinical Trials Register",
       "abstract": "",
-      "date": "2026-12-08",
+      "date": "2026-12-09",
       "authors": [],
       "doi": ""
     },
@@ -635,7 +636,7 @@
       "url": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2021-006200-33/FI",
       "source": "EU Clinical Trials Register",
       "abstract": "",
-      "date": "2026-12-08",
+      "date": "2026-12-09",
       "authors": [],
       "doi": ""
     },
@@ -644,7 +645,7 @@
       "url": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2019-004812-73/NL",
       "source": "EU Clinical Trials Register",
       "abstract": "",
-      "date": "2026-12-08",
+      "date": "2026-12-09",
       "authors": [],
       "doi": ""
     },
@@ -653,7 +654,7 @@
       "url": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2022-002369-14/BE",
       "source": "EU Clinical Trials Register",
       "abstract": "",
-      "date": "2026-12-08",
+      "date": "2026-12-09",
       "authors": [],
       "doi": ""
     },

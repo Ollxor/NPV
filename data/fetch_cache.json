@@ -1,7 +1,58 @@
 {
-  "date": "2026-12-09",
-  "cached_at": "2026-12-09T19:56:16.689923+00:00",
+  "date": "2026-12-10",
+  "cached_at": "2026-12-10T21:56:54.338120+00:00",
   "articles": [
+    {
+      "title": "Electroconvulsive therapy vs ketamine for acute suicidality: a scoping review and meta-analysis of rapid-acting interventions for adults.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43164013/",
+      "source": "PubMed",
+      "abstract": "Suicide is one of the leading causes of death among adolescents, young adults, and the psychiatric population in general. Conventional treatments (pharmacotherapy and psychotherapy) often take weeks to exert effects, leaving patients in acute crises. This scoping review and meta-analysis compared two rapid-acting interventions: ketamine and electroconvulsive therapy (ECT). A PubMed search yielded 916 records; after exclusions, 52 primary studies and 50 secondary sources were analyzed according to PRISMA-ScR guidelines. Five meta-analyses were performed using RevMan 5.4.1. Ketamine demonstrated robust anti-suicidal potential. Trials with suicidality as a primary outcome showed significant reductions on standardized scales [SMD = -1.24, 95% CI (-1.79, -0.68)], though heterogeneity was high (",
+      "date": "2026-11-19",
+      "authors": [
+        "Sharma Vasudha",
+        "Ather Saad",
+        "Sič Aleksandar"
+      ],
+      "doi": "10.1097/MS9.0000000000005770"
+    },
+    {
+      "title": "Associations between dimensions of the acute psilocybin experience and depressive symptoms in treatment-resistant depression: a secondary analysis of a randomised, placebo-controlled feasibility trial in the UK.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43163711/",
+      "source": "PubMed",
+      "abstract": "Psilocybin-assisted therapy has shown promise for treatment-resistant depression. Using feasibility trial data, we assessed whether distinct experiential dimensions were associated with depressive symptoms and described outcome better than an equal-weight summary. Adults aged 25-80 years with major depressive disorder of at least moderate severity and treatment resistance were recruited at one UK National Health Service site from 21 June 2021 to 3 July 2024. Participants were randomised to single-dose oral psilocybin 25 mg or matching placebo with psychological support; an open-label extension offered the same dose. We analysed first psilocybin exposures with complete experiential and outcome data: 29 randomised-phase and 27 placebo-allocated extension participants. The Five-Dimensional Altered States of Consciousness questionnaire was completed one day after dosing. The primary outcome was week 3 Montgomery-Åsberg Depression Rating Scale (MADRS) score. The primary analysis added oceanic boundlessness (OBN) and dread of ego dissolution (DED) to pre-dose MADRS, age and sex. This strategy was adopted after data access; open-label, pooled and five-dimension/equal-weight analyses were exploratory and post-hoc. Pooled models adjusted for phase. Trial registration: ClinicalTrials.gov, NCT04959253. Adding OBN and DED improved randomised-phase fit versus covariates alone (ΔR Randomised-phase findings provided nominal evidence of a joint OBN-DED association with outcome; individual estimates were imprecise. Evidence for opposing individual associations came from exploratory post-hoc analyses. Replication in larger cohorts with longer follow-up is needed. UK National Institute for Health and Care Research (NIHR) Clinician Scientist Programme and NIHR Biomedical Research Centre: Maudsley.",
+      "date": "2026-12-01",
+      "authors": [
+        "Ko Kwonmok",
+        "Chu Petrina",
+        "Kerr-Gaffney Jess"
+      ],
+      "doi": "10.1016/j.eclinm.2026.104379"
+    },
+    {
+      "title": "Sub-dissociative dose sublingual ketamine for acute suicidal ideation: a case series in the primary care setting.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43162756/",
+      "source": "PubMed",
+      "abstract": "Ketamine can rapidly relieve depression and may particularly benefit patients with suicidal ideation (SI). An off-label oral or sublingual treatment strategy may be more accessible urgently than intravenous or intranasal protocols. This pilot case series examined use of daily sub-dissociative dose sublingual compounded ketamine in patients who presented to primary care with acute or worsening SI. Via chart review, we selected patients prescribed ketamine from 01/01/2015 through 10/23/2025 who may have had SI based on visit diagnosis codes. Of 72 patients, we identified 16 patients prescribed ketamine for acute or worsening SI. Patients were prescribed 16-mg 2-3 times daily with monitoring and dose adjustment by telephone. Extracted data included patient characteristics, patient subjective reports and prescriber observations. We characterized treatment response as resolution of SI, improved functional status, or improved mood and identified time to initial and maximal response, treatment duration and unintended effects. Fourteen patients (88%) were classified as responders. Among responders, initial response was <3 hours in 8 patients and <24 hours in 10 patients; maximal response was within 24 hours in 8 patients and <1 week in the remainder; Most responding patients continued ketamine more than one week but less than one year. Unintended effects were mild and resolved quickly. Chart excerpts of qualitative data are provided. Treatment with sub-dissociative dose ketamine was often followed by prompt symptom relief of SI. Limitations include the small and heterogeneous sample, lack of blinding, and retrospective observational data collection. A randomized controlled trial is warranted.",
+      "date": "2026-11-25",
+      "authors": [
+        "Grande Lucinda A",
+        "Anderson Nikolaus",
+        "Greenwald Mark K"
+      ],
+      "doi": "10.3389/fpsyt.2026.1970537"
+    },
+    {
+      "title": "Spravato (Esketamine): A New US Food and Drug Administration Approval Arrives but Questions Remain.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43160665/",
+      "source": "PubMed",
+      "abstract": "Esketamine, the S-enantiomer of ketamine, was approved by the US Food and Drug Administration (FDA) in 2019 as an adjunctive treatment, co-administered with a conventional antidepressant, for adults with treatment-resistant depression, and marketed under the name Spravato. The US US FDA later added approval for this product for augmentation in major depressive episodes with suicidal ideation. In January 2025, esketamine received an expanded approval as monotherapy in treatment-resistant depression, making it the first US FDA-approved ketamine-based treatment used as monotherapy for a type of depression. This article considers whether this isomer of ketamine is better than the racemic form, or the R enantiomer, in the treatment of treatment-resistant depression and if not, why it was selected for development. Although available evidence supports esketamine's antidepressant efficacy in certain clinical contexts, if racemic ketamine is equivalent in efficacy and side effect profile, then its use would be economically cost-effective, available to far more people, and thus preferable.",
+      "date": "2026-12-09",
+      "authors": [
+        "Ladds Brian J",
+        "Kwok Lauren A"
+      ],
+      "doi": "10.1055/a-3014-3905"
+    },
     {
       "title": "Should psychedelic clinical trials seek to minimise expectancy effects?",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43157940/",
@@ -208,56 +259,13 @@
       "doi": "10.1002/jcph.70328"
     },
     {
-      "title": "Psilocybin Transiently Recalibrates Medial Prefrontal Cortex Mitochondrial Biology and Induces Plasma GDF15 in Mice.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43135984/",
-      "source": "PubMed",
-      "abstract": "Psilocybin induces lasting shifts in brain function that require energy. Yet how psilocybin affects the brain's energy transformation systems, particularly mitochondria, remains largely unknown. This study aimed to examine the effects of psilocybin on mitochondrial biology in the medial prefrontal cortex (mPFC) and on peripheral markers of energetic stress. Female and male C57BL/6J mice received a single injection of psilocybin (1 mg/kg). mPFC mitochondrial enzyme activities, including respiratory chain complexes I, II, and IV and citrate synthase (CS), as well as mitochondrial DNA copy number (mtDNAcn), were assessed 1, 24, and 72 hours post-injection. Plasma levels of the energetic stress metabokine GDF15 were measured, and single-cell RNA sequencing was performed on mPFC tissue. Psilocybin increased mPFC mitochondrial enzyme activities 24 hours after a single injection, including respiratory chain complexes I, II, and IV (+30% to 37%,  These findings identify a temporal window in which psilocybin triggers central and peripheral bioenergetic adaptations in mice. Future work should explore to what extent systemic and cellular energetic factors influence the experiential and therapeutic effects of the psychedelic process.",
-      "date": "2026-12-04",
-      "authors": [
-        "Kapri Darshana",
-        "Schuler Heike",
-        "Junker Alex"
-      ],
-      "doi": "10.1177/02698811261506056"
-    },
-    {
-      "title": "5-HT2A receptor and psychedelics: a trip through the mechanisms of action and therapeutic potential in mental disorders.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43132790/",
-      "source": "PubMed",
-      "abstract": "Serotonin (5-hydroxytryptamine; 5-HT) modulates a vast array of brain functions via its diverse receptor subtypes. Among these, the serotonin 5-HT2A receptor (5-HT2AR) has garnered intense recent interest for its pivotal role in mediating the effects of psychedelic compounds. Substantial evidence indicates that psychedelics act as agonists at the 5-HT2AR, triggering profound alterations in cognition, perception, and mood. These effects are hypothesized to stem from the receptor's circuit-specific modulation of neurotransmission and its capacity to promote neuroplasticity. This review synthesizes current knowledge on the neuroanatomical distribution of 5-HT2ARs, their associated signaling pathways, and their implicated role in psychiatric pathophysiology. We further evaluate the receptor's promise as a novel therapeutic target. While several mechanistic models are discussed, a critical outstanding challenge is the precise mapping of neural circuits that translate 5-HT2AR activation into specific behavioral outcomes. This synthesis underscores the imperative for further research to elucidate the 5-HT2AR's role in neuropsychiatric disorders and to advance the development of targeted psychedelic-based therapies.",
-      "date": "2026-09-14",
-      "authors": [
-        "Asim Muhammad",
-        "Soares Julia A Galiza",
-        "Tucciarone Jason M"
-      ],
-      "doi": "10.1038/s41398-026-04455-y"
-    },
-    {
-      "title": "Parameter-dependent behavioral effects of electroconvulsive stimulation in rats: a systematic review and meta-analysis.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43132782/",
-      "source": "PubMed",
-      "abstract": "Electroconvulsive therapy (ECT) is highly effective for treatment-resistant depression, yet the underlying mechanisms remain unclear. Electroconvulsive stimulation (ECS) in rodents provides a translational model, yet studies vary widely in methodology and behavioral outcomes, limiting clinical relevance. Following PRISMA guidelines, we conducted a systematic search for studies assessing behavioral outcomes in rats after ECS. We performed random-effects meta-analyses on depression-like behaviors (Forced Swimming Test, FST; Sucrose Preference Test, SPT), general activity (Open Field Test, OFT), and cognitive function (Morris Water Maze, MWM). Subgroup analyses, meta-regression, and a network meta-analysis were used to investigate the influence of total charge, depression modeling, anesthetic use, rat strain, and other variables. ECS significantly reduced immobility in the FST and increased sucrose preference in the SPT, indicating antidepressant-like effects. In the OFT, ECS enhanced rearing and locomotion, suggesting anxiolytic or locomotor-activating effects. ECS impaired spatial memory acquisition and retrieval in the MWM, with high-charge stimulation producing more severe deficits. Subgroup analyses revealed stronger antidepressant effects in Sprague-Dawley versus Wistar rats, and in depression-model versus naïve animals. Anesthetic agents, particularly propofol, ciprofol and ketamine, mitigated ECS-induced cognitive deficits. Considerable heterogeneity and moderate-to-high risk of bias were observed across studies. ECS produces significant antidepressant-like effects in rats but carries a charge-dependent risk of cognitive impairment and locomotor confounding. Based on current evidence, we recommend low-charge stimulation with routine anesthesia and multidimensional behavioral assessment as the default for preclinical ECS studies. Standardization of stimulation parameters and reporting practices is urgently needed to improve reproducibility and translational validity.",
-      "date": "2026-11-25",
-      "authors": [
-        "Ning Yubo",
-        "Li Wenjun",
-        "Chang Zifu"
-      ],
-      "doi": "10.1038/s41398-026-04450-3"
-    },
-    {
-      "title": "Esketamine ameliorates depression-associated cognitive impairment accompanied by restoration of prefrontal GABAergic-related molecular expression and neuroplasticity.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43132169/",
-      "source": "PubMed",
-      "abstract": "Cognitive impairment is a major clinical feature of depression, and abnormalities in γ-aminobutyric acid (GABA)ergic neurotransmission may contribute to its pathogenesis. We investigated the effects of esketamine on depression-associated cognitive impairment, prefrontal cortical neuroplasticity, and GABAergic-related molecular expression. Rats underwent 28 days of chronic unpredictable mild stress (CUMS) combined with social isolation to establish a model of depression-associated cognitive impairment, followed by pharmacological intervention. Behavioral tests assessed depressive-like behaviors and cognition. Histopathological, ultrastructural, and molecular analyses evaluated prefrontal neuronal injury, ultrastructure, neuroplasticity, and GABAergic-related molecular expression. Molecular docking predicted potential interactions between esketamine and GABAergic-related targets. Lipopolysaccharide (LPS)-stimulated BV2 microglia were used to assess microglial activation and GABAergic-related molecular expression. CUMS combined with social isolation induced depressive-like behaviors, impaired spatial learning and memory and social cognition, prefrontal neuronal and synaptic damage, reduced dendritic complexity and spine density, and decreased GABAergic-related molecular expression. Esketamine ameliorated these behavioral abnormalities and neural injuries to varying degrees and increased related protein expression. Molecular docking suggested potential interactions with multiple GABAergic-related targets. In vitro, esketamine attenuated LPS-induced BV2 microglial activation and morphological abnormalities and partially restored GABAergic-related molecular expression. Esketamine ameliorated depressive-like behaviors, cognitive and social dysfunction, and neuronal injury and improved neuroplasticity in depression-model rats, accompanied by restoration of GABAergic-related molecular expression. These findings suggest that changes in GABAergic-related molecular expression and neuroplasticity may be associated with the beneficial effects of esketamine on depression-associated cognitive impairment, although the underlying functional and causal mechanisms remain to be established.",
-      "date": "2026-12-03",
-      "authors": [
-        "Liu Longfei",
-        "Hu Yongxue",
-        "Li Peifan"
-      ],
-      "doi": "10.1016/j.pnpbp.2026.112033"
+      "title": "Q2 2026: Oregon Psilocybin Services Update",
+      "url": "https://psychedelicalpha.com/news/q2-2026-oregon-psilocybin-services-update/",
+      "source": "Psychedelic Alpha",
+      "abstract": "Oregon Psilocybin Services (OPS) has now published data from the first half of 2026, with updates summarised in our Oregon Psilocybin Services Tracker. Covering January to June 2026, this recent release includes key insights into product sales, client motivations, safety updates, and the individuals and organisations shaping the OPS infrastructure. Although most of the data […]",
+      "date": "2026-12-10",
+      "authors": [],
+      "doi": ""
     },
     {
       "title": "DMT Delivers: Lilly’s VLS-01 Prints Positive Readout in Phase 2 TRD Trial, Heads to Phase 3 in MDD",
@@ -334,15 +342,6 @@
     {
       "title": "Video: AbbVie, Lilly and Definium on Psychedelic R&D",
       "url": "https://psychedelicalpha.com/news/video-abbvie-lilly-and-definium-on-psychedelic-rd/",
-      "source": "Psychedelic Alpha",
-      "abstract": "",
-      "date": "2026-11-26",
-      "authors": [],
-      "doi": ""
-    },
-    {
-      "title": "Video: Courting Capital for Psychedelic Medicine",
-      "url": "https://psychedelicalpha.com/news/video-courting-capital-for-psychedelic-medicine/",
       "source": "Psychedelic Alpha",
       "abstract": "",
       "date": "2026-11-26",
@@ -492,6 +491,19 @@
       "doi": "10.1016/j.bioactmat.2026.09.023"
     },
     {
+      "title": "Palliative Extubation and De-Escalation of Life-Sustaining Treatments in the Emergency Department.",
+      "url": "https://doi.org/10.1016/j.acepjo.2026.100536",
+      "source": "Europe PMC",
+      "abstract": "An aging, increasingly multimorbid population, coupled with challenges in bed availability and staffing, is increasing emergency department (ED) boarding of admitted patients, including those admitted to intensive care units (ICUs). This increase shifts aspects of care traditionally performed in the inpatient setting into the ED, which may include palliative extubation and de-escalation of other life-sustaining treatments when they no longer align with the patient's goals of care. Very little guidance exists in emergency medicine journals or textbooks regarding the care of these patients, and the limited data in the literature focuses primarily on the ICU setting. An expert panel of dual-certified physicians in emergency medicine and hospice and palliative medicine, working in both academic and community settings, convened to perform a narrative review and develop an evidence-based framework for the ethical and procedural aspects of de-escalation of life-sustaining treatment and palliative extubation in the ED, supporting emergency medicine physicians to provide compassionate, patient-centered, goal-concordant care.",
+      "date": "2026-11-25",
+      "authors": [
+        "Gacioch B",
+        "Putman M",
+        "Fleischer-Black J."
+      ],
+      "doi": "10.1016/j.acepjo.2026.100536"
+    },
+    {
       "title": "Early Disturbances of Hypothalamic Tanycytes and Endothelial Cells in Presymptomatic 3xTg Alzheimer's Disease Mice.",
       "url": "https://doi.org/10.1002/glia.70284",
       "source": "Europe PMC",
@@ -556,24 +568,11 @@
       "doi": "10.1016/j.jad.2026.122710"
     },
     {
-      "title": "TrkB and NMDA receptor mRNA expression in phrenic motor neurons following cervical spinal hemisection.",
-      "url": "https://doi.org/10.1016/j.expneurol.2026.116098",
-      "source": "Europe PMC",
-      "abstract": "Cervical spinal cord injury (SCI) can interrupt descending bulbospinal pathways that support breathing, increasing the risk of serious respiratory complications and death. The C2 spinal hemisection (C2SH) model reduces neural drive to the phrenic motor pool, impairing ventilatory-related diaphragm activity with incomplete spontaneous recovery. Signaling via the tropomyosin receptor kinase B (TrkB) and glutamatergic transmission through N-methyl-d-aspartate receptors (NMDA-R) have been implicated in this recovery, but whether injury-related changes in TrkB and NMDA-R mRNA expression are uniform across phrenic motor neurons (PhMNs) remains unknown. We hypothesized that TrkB and NMDA-R mRNA transcript number or density would show size- and side-dependent regulation after C2SH. RNAscope was used to quantify the number and density of TrkB and NMDA-R mRNA transcripts in PhMNs ipsilateral and contralateral to C2SH in adult male rats. In mixed linear models with animal as a random effect, there was no effect of PhMN surface area, spinal cord side relative to C2SH or experimental group on TrkB or NMDA-R mRNA transcript number per PhMN. Interaction effects showed TrkB mRNA transcript number increased after C2SH, predominantly ipsilaterally and at larger PhMNs by 21 days post-C2SH (21DSH). Within individual PhMNs, concurrent increases in TrkB and NMDA-R mRNA transcript number were evident by 21DSH. Results were concordant for TrkB and NMDA-R mRNA density within motor neurons. These findings suggest size- and side-dependent changes in TrkB and NMDA-R mRNA regulation within the phrenic motor pool after C2SH, consistent with motor unit-specific plasticity that may contribute to spontaneous respiratory recovery after cervical SCI.",
-      "date": "2026-11-03",
-      "authors": [
-        "Martinez RC",
-        "Rana S",
-        "Gransee HM"
-      ],
-      "doi": "10.1016/j.expneurol.2026.116098"
-    },
-    {
       "title": "CZ",
       "url": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2018-004480-31/CZ",
       "source": "EU Clinical Trials Register",
       "abstract": "",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "authors": [],
       "doi": ""
     },
@@ -582,7 +581,7 @@
       "url": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2020-005037-32/CZ",
       "source": "EU Clinical Trials Register",
       "abstract": "",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "authors": [],
       "doi": ""
     },
@@ -591,7 +590,7 @@
       "url": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2021-002909-10/NL",
       "source": "EU Clinical Trials Register",
       "abstract": "",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "authors": [],
       "doi": ""
     },
@@ -600,7 +599,7 @@
       "url": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2015-000550-37/NL",
       "source": "EU Clinical Trials Register",
       "abstract": "",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "authors": [],
       "doi": ""
     },
@@ -609,7 +608,7 @@
       "url": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2021-000041-40/NL",
       "source": "EU Clinical Trials Register",
       "abstract": "",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "authors": [],
       "doi": ""
     },
@@ -618,7 +617,7 @@
       "url": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2020-000829-55/DK",
       "source": "EU Clinical Trials Register",
       "abstract": "",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "authors": [],
       "doi": ""
     },
@@ -627,7 +626,7 @@
       "url": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2020-002790-94/SE",
       "source": "EU Clinical Trials Register",
       "abstract": "",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "authors": [],
       "doi": ""
     },
@@ -636,7 +635,7 @@
       "url": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2021-006200-33/FI",
       "source": "EU Clinical Trials Register",
       "abstract": "",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "authors": [],
       "doi": ""
     },
@@ -645,7 +644,7 @@
       "url": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2019-004812-73/NL",
       "source": "EU Clinical Trials Register",
       "abstract": "",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "authors": [],
       "doi": ""
     },
@@ -654,7 +653,7 @@
       "url": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2022-002369-14/BE",
       "source": "EU Clinical Trials Register",
       "abstract": "",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "authors": [],
       "doi": ""
     },

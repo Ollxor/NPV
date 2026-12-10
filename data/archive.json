@@ -1,6 +1,101 @@
 {
   "items": [
     {
+      "title": "Electroconvulsive therapy vs ketamine for acute suicidality: a scoping review and meta-analysis of rapid-acting interventions for adults.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43164013/",
+      "source": "PubMed",
+      "date": "2026-11-19",
+      "authors": [
+        "Sharma Vasudha",
+        "Ather Saad",
+        "Sič Aleksandar"
+      ],
+      "doi": "10.1097/MS9.0000000000005770",
+      "summary_en": "Meta-analysis of 52 studies compared ketamine and electroconvulsive therapy (ECT) for acute suicidality in adults. Ketamine showed significant anti-suicidal effects on standardized scales (SMD = -1.24), with faster onset than conventional treatments. Both interventions demonstrated rapid action in reducing suicide risk, offering alternatives when standard pharmacotherapy and psychotherapy are too slow.",
+      "notable": true,
+      "notable_reason": "Meta-analysis comparing ketamine to ECT with quantified anti-suicidal efficacy (SMD = -1.24); ketamine is a leading rapid-acting intervention in psychiatric research.",
+      "study_type": "review",
+      "substances": [
+        "ketamine"
+      ],
+      "added_at": "2026-12-10T23:16:03.804911+00:00"
+    },
+    {
+      "title": "Associations between dimensions of the acute psilocybin experience and depressive symptoms in treatment-resistant depression: a secondary analysis of a randomised, placebo-controlled feasibility trial in the UK.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43163711/",
+      "source": "PubMed",
+      "date": "2026-12-01",
+      "authors": [
+        "Ko Kwonmok",
+        "Chu Petrina",
+        "Kerr-Gaffney Jess"
+      ],
+      "doi": "10.1016/j.eclinm.2026.104379",
+      "summary_en": "Secondary analysis of a UK feasibility trial examined associations between acute psilocybin experience dimensions and depression outcomes in treatment-resistant depression. Adults (n=56) received 25mg psilocybin or placebo with psychological support. Oceanic boundlessness and dread of ego dissolution, measured via the Five-Dimensional Altered States questionnaire, improved prediction of week-3 depression severity beyond baseline measures alone, suggesting specific experiential dimensions may relate to therapeutic response.",
+      "notable": false,
+      "notable_reason": null,
+      "study_type": "rct",
+      "substances": [
+        "psilocybin"
+      ],
+      "added_at": "2026-12-10T23:16:03.804911+00:00"
+    },
+    {
+      "title": "Spravato (Esketamine): A New US Food and Drug Administration Approval Arrives but Questions Remain.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43160665/",
+      "source": "PubMed",
+      "date": "2026-12-09",
+      "authors": [
+        "Ladds Brian J",
+        "Kwok Lauren A"
+      ],
+      "doi": "10.1055/a-3014-3905",
+      "summary_en": "Esketamine (Spravato), the S-enantiomer of ketamine, gained FDA approval in 2019 for treatment-resistant depression with antidepressants, expanding to suicidal ideation cases. In January 2025, it was approved as monotherapy—the first FDA-approved ketamine-based monotherapy for depression. However, questions persist: if racemic ketamine shows equivalent efficacy and tolerability, its lower cost and broader accessibility would make it preferable.",
+      "notable": true,
+      "notable_reason": "FDA approval of esketamine monotherapy for treatment-resistant depression (January 2025) represents a major regulatory milestone for ketamine-based psychedelic medicine.",
+      "study_type": "other",
+      "substances": [
+        "ketamine"
+      ],
+      "added_at": "2026-12-10T23:16:03.804911+00:00"
+    },
+    {
+      "title": "Sub-dissociative dose sublingual ketamine for acute suicidal ideation: a case series in the primary care setting.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43162756/",
+      "source": "PubMed",
+      "date": "2026-11-25",
+      "authors": [
+        "Grande Lucinda A",
+        "Anderson Nikolaus",
+        "Greenwald Mark K"
+      ],
+      "doi": "10.3389/fpsyt.2026.1970537",
+      "summary_en": "Pilot case series (n=16) of sublingual ketamine (16 mg, 2-3 times daily) for acute suicidal ideation in primary care. 88% responded with symptom resolution or functional improvement; 8 patients showed initial response <3 hours, 10 within 24 hours. Maximal response typically within one week. Treatment duration ranged from >1 week to <1 year. Adverse effects were mild and self-resolving. Results suggest sublingual ketamine may offer accessible rapid intervention for acute suicidality.",
+      "notable": false,
+      "notable_reason": null,
+      "study_type": "case_report",
+      "substances": [
+        "ketamine"
+      ],
+      "added_at": "2026-12-10T23:16:03.804911+00:00"
+    },
+    {
+      "title": "Q2 2026: Oregon Psilocybin Services Update",
+      "url": "https://psychedelicalpha.com/news/q2-2026-oregon-psilocybin-services-update/",
+      "source": "Psychedelic Alpha",
+      "date": "2026-12-10",
+      "authors": [],
+      "doi": "",
+      "summary_en": "Oregon Psilocybin Services has released Q2 2026 data covering January-June operations. The update includes analysis of product sales, client demographics and motivations, safety protocols, and key stakeholders in the OPS infrastructure, tracked in Psychedelic Alpha's monitoring system.",
+      "notable": false,
+      "notable_reason": null,
+      "study_type": "other",
+      "substances": [
+        "psilocybin"
+      ],
+      "added_at": "2026-12-10T23:16:03.804911+00:00"
+    },
+    {
       "title": "Overview on Psychedelics: Efficacy and Underlying Mechanisms.",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43155467/",
       "source": "PubMed",

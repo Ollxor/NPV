@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T23:17:37.140624+00:00",
+  "generated_at": "2026-12-11T23:48:06.441243+00:00",
   "items": [
     {
       "title": "Attitudes of Dutch Addiction Care Professionals Towards Psychedelic-Assisted Therapy for Substance Use Disorders: A Mixed-Methods Study.",
@@ -96,6 +96,36 @@
         "other"
       ],
       "added_at": "2026-11-02T16:23:16.533919+00:00"
+    },
+    {
+      "title": "Psilocybin and the Gastrointestinal Tract-Reply.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43165168/",
+      "source": "PubMed",
+      "date": "2026-12-10",
+      "authors": [
+        "Husain M Ishrat",
+        "Rosenblat Joshua D"
+      ],
+      "doi": "10.1001/jama.2026.23996",
+      "summaries": {
+        "en": "This is a reply article examining psilocybin's effects on the gastrointestinal tract. Without access to the full abstract, the specific study design and findings cannot be detailed. Readers are directed to the PubMed entry for complete information.",
+        "sv": "Detta är en svarskritik som undersöker pslocybins effekter på mag-tarmkanalen. Utan tillgång till den fullständiga sammanfattningen kan studiedesign och resultat inte specificeras. Se PubMed-posten för fullständig information.",
+        "no": "Dette er en svarartikkel som undersøker psylocybins effekter på gastrointestinalkanalen. Uten tilgang til det fullstendige abstraktet kan studiedesign og funn ikke spesifiseres. Se PubMed-oppføringen for fullstendig informasjon.",
+        "da": "Dette er en svarartikkel, der psilcybins virkninger på gastrointestinalkanalen undersøges. Uden adgang til det fulde resumé kan studiedesign og resultater ikke specificeres. Se PubMed-posten for fuldstændig information.",
+        "fi": "Tämä on vastausartikkeli, joka käsittelee psyloksibiinin vaikutuksia ruoansulatuskanavaan. Ilman pääyhteenvetoa tutkimuksen rakennetta ja tuloksia ei voida tarkentaa. Katso täydellisen tiedon saamiseksi PubMed-merkinnästä.",
+        "is": "Þetta er svarsgrein sem fjallar um áhrif psýlósýbíns á meltingarfærið. Án aðgangs að fullri útdrætti er ekki hægt að tilgreina rannsóknarhönnun og niðurstöður. Sjá PubMed-færsluna fyrir fulla upplýsingagjöf.",
+        "et": "See on vastusartikkel, mis käsitleb psülotsibiini mõjusid seedetraktile. Ilma täieliku kokkuvõtteta ei ole võimalik uuringu kujundust ja tulemusi täpsustada. Täielikku teavet leiate PubMedi kirjest.",
+        "lv": "Šis ir atbildes raksts, kurā aplūkoti psilocibiņa ietekmes uz gremošanas traktu. Bez pilnīgas anotācijas pieejamības nav iespējams norādīt pētījuma dizainu un atradumu. Pilnu informāciju skatiet PubMed ierakstā.",
+        "lt": "Tai atsakymo straipsnis, kuriame nagrinėjami psylocibino poveikiai virškinamajam traktui. Be pilno santraukos, negalima nurodyti tyrimo dizaino ir rezultatų. Pilną informaciją rasite PubMed įraše."
+      },
+      "notable": false,
+      "notable_reasons": null,
+      "relevance_score": 2,
+      "study_type": "other",
+      "substances": [
+        "psilocybin"
+      ],
+      "added_at": "2026-12-11T23:47:57.479072+00:00"
     },
     {
       "title": "Q2 2026: Oregon Psilocybin Services Update",
@@ -1914,37 +1944,6 @@
         "ketamine"
       ],
       "added_at": "2026-11-18T15:52:41.200782+00:00"
-    },
-    {
-      "title": "Rapid antidepressant effects of anesthetic and perioperative drugs: mechanisms, clinical evidence, and translational boundaries.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43121772/",
-      "source": "PubMed",
-      "date": "2026-11-17",
-      "authors": [
-        "Wang Xinyi",
-        "Ma Jinqi",
-        "Ren Shujun"
-      ],
-      "doi": "10.3389/fpsyt.2026.1995965",
-      "summaries": {
-        "en": "Rapid antidepressant effects of anesthetic and perioperative drugs: mechanisms, clinical evidence, and translational boundaries.",
-        "sv": "Rapid antidepressant effects of anesthetic and perioperative drugs: mechanisms, clinical evidence, and translational boundaries.",
-        "no": "Rapid antidepressant effects of anesthetic and perioperative drugs: mechanisms, clinical evidence, and translational boundaries.",
-        "da": "Rapid antidepressant effects of anesthetic and perioperative drugs: mechanisms, clinical evidence, and translational boundaries.",
-        "fi": "Rapid antidepressant effects of anesthetic and perioperative drugs: mechanisms, clinical evidence, and translational boundaries.",
-        "is": "Rapid antidepressant effects of anesthetic and perioperative drugs: mechanisms, clinical evidence, and translational boundaries.",
-        "et": "Rapid antidepressant effects of anesthetic and perioperative drugs: mechanisms, clinical evidence, and translational boundaries.",
-        "lv": "Rapid antidepressant effects of anesthetic and perioperative drugs: mechanisms, clinical evidence, and translational boundaries.",
-        "lt": "Rapid antidepressant effects of anesthetic and perioperative drugs: mechanisms, clinical evidence, and translational boundaries."
-      },
-      "notable": false,
-      "notable_reasons": null,
-      "relevance_score": 4,
-      "study_type": "review",
-      "substances": [
-        "ketamine"
-      ],
-      "added_at": "2026-12-03T07:58:35.182427+00:00"
     }
   ]
 }

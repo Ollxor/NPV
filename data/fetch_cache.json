@@ -1,7 +1,58 @@
 {
-  "date": "2026-12-10",
-  "cached_at": "2026-12-10T21:56:54.338120+00:00",
+  "date": "2026-12-11",
+  "cached_at": "2026-12-11T22:50:40.609261+00:00",
   "articles": [
+    {
+      "title": "Medication in Functional Neurological Disorder: Harm, Help or Adjunct to Psychotherapy?",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43169436/",
+      "source": "PubMed",
+      "abstract": "People with functional neurological disorder (FND) are prescribed many drugs, yet treatment reviews focus on psychotherapy and physiotherapy and give medication little attention. This narrative review, based on a structured search of PubMed and Embase, asks three questions from a psychiatric perspective: when medication harms people with FND, what it offers for comorbid psychiatric conditions or functional symptoms, and how it should sit alongside psychotherapy. Findings are synthesised narratively; no formal risk-of-bias assessment or certainty grading was performed. Harm is the best-documented effect of medication in FND. Antiseizure drugs are often given for misdiagnosed functional seizures, and each failed drug trial is associated with a longer delay to the correct diagnosis. Benzodiazepine prescribing is common and tends to continue after diagnosis. In emergencies, prolonged functional seizures treated as status epilepticus are associated with escalating doses, respiratory depression and intubation. In case reports, some drugs, including levetiracetam and interferon, were temporally associated with the onset or worsening of functional symptoms. In small studies, withdrawal of antiseizure drugs after a confident diagnosis appeared safe and may itself have reduced attacks. Evidence of benefit is weak. Antidepressants appear to help mainly when depression or anxiety drives the presentation, and there is insufficient controlled evidence to show whether any drug adds to psychotherapy for the functional symptoms themselves. Benzodiazepines have performed no better than psychological approaches in acute settings, and placebo responses are large. Evidence for antipsychotics, drug-assisted interviews, electroconvulsive therapy, ketamine and psychedelics comes from small or uncontrolled studies. There is no good evidence that medication directly treats FND, and insufficient evidence to show whether adding it to psychotherapy improves functional symptoms. Its main roles are as a source of harm to be reviewed and withdrawn, and as support in treating comorbid depression, anxiety and post-traumatic stress disorder alongside psychological and physiotherapy-based treatment. We propose a stepwise approach: confirm the diagnosis, review and withdraw unnecessary drugs, plan emergency care, treat comorbidity, and keep psychotherapy and physiotherapy central. Randomised trials of antidepressants added to psychotherapy, and of deprescribing beyond antiseizure drugs, are research priorities.",
+      "date": "2026-11-09",
+      "authors": [
+        "Adekanmbi Sheriffdeen A",
+        "Andafa Temebi W",
+        "Soetan Yetunde O"
+      ],
+      "doi": "10.7759/cureus.119396"
+    },
+    {
+      "title": "The 5-HT",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43166733/",
+      "source": "PubMed",
+      "abstract": "The cortical serotonin 2A receptor (5-HT In a cross-sectional study, cortical 5-HT We found no statistically significant association between parental care and overprotection and cortical 5-HT Familial predisposition to depression was negatively associated with cortical 5-HT",
+      "date": "2026-12-10",
+      "authors": [
+        "Marston Lea",
+        "Dam Vibeke H",
+        "Fisher Patrick M"
+      ],
+      "doi": "10.1016/j.bpsc.2026.11.014"
+    },
+    {
+      "title": "Inverting the Translational Lens: Informing Preclinical Neuroscience with Frontiers in Clinical Alcohol Use Disorder Research.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43166560/",
+      "source": "PubMed",
+      "abstract": "Alcohol use disorder (AUD) presents a monumental public health challenge, characterized by high morbidity, staggering under-treatment, and pervasive institutional and self-stigma. While preclinical neuroscience continues to examine intricate molecular cascades and neural circuitry pathways, traditional forward translation, moving from bench to bedside, has frequently stalled in the \"valley of death\". To address this stagnation, the 2026 Clinical Roundtable at the Alcoholism and Stress meeting in Volterra brought together world-leading clinical investigators and trial experts to invert the classic translational paradigm: leveraging human clinical trial targets, stratified phenotypes, and real-world data to directly inform back-translational preclinical neuroscience. Rather than treating human trials solely as endpoints, this paper presents a blueprint for building structurally harmonized animal models based on clinical realities. We illustrate this back-translational framework with concrete examples: using human fMRI striatal cue reactivity responder patterns to design rodent circuit-imaging paradigms (e.g., in vivo fiber photometry) during operant reinstatement, and back-translating population-level incretin signals into \"multi-hit\" animal models that evaluate GLP-1 receptor target engagement across the gut-liver-brain axis in the presence of hepatic pathology. Synthesizing clinical data across six core domains, gut-brain metabolic signaling, functional neuroimaging, precision genetics, psychedelic-assisted psychotherapies, adaptive trial designs, and artificial intelligence, this overview establishes an actionable roadmap for the next generation of mechanistically sound addiction science focused on alcohol and stress.",
+      "date": "2026-12-10",
+      "authors": [
+        "Haass-Koffler Carolina L",
+        "Agabio Roberta",
+        "Bach Patrick"
+      ],
+      "doi": "10.1016/j.alcohol.2026.107514"
+    },
+    {
+      "title": "Psilocybin and the Gastrointestinal Tract-Reply.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43165168/",
+      "source": "PubMed",
+      "abstract": "",
+      "date": "2026-12-10",
+      "authors": [
+        "Husain M Ishrat",
+        "Rosenblat Joshua D"
+      ],
+      "doi": "10.1001/jama.2026.23996"
+    },
     {
       "title": "Electroconvulsive therapy vs ketamine for acute suicidality: a scoping review and meta-analysis of rapid-acting interventions for adults.",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43164013/",
@@ -205,58 +256,6 @@
         "Everett Nicholas A"
       ],
       "doi": "10.1016/j.bpsgos.2026.100833"
-    },
-    {
-      "title": "Attitudes of Dutch Addiction Care Professionals Towards Psychedelic-Assisted Therapy for Substance Use Disorders: A Mixed-Methods Study.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43140322/",
-      "source": "PubMed",
-      "abstract": "Psychedelic-assisted therapy (PAT) is increasingly investigated for substance use disorders (SUD), though evidence remains preliminary. Addiction care professionals, who would deliver such treatment, have not been studied as a distinct group and existing research is almost exclusively from the United States and United Kingdom. This study estimated their attitudes towards PAT, the correlates of these attitudes and reasons for openness and hesitancy. Convergent parallel mixed-methods design in the Dutch addiction care setting, April-June 2025. An online survey (n = 199; 67.3% female; mean age 41.7 years) assessed attitudes towards PAT, familiarity with eight compounds, perceived support, knowledge, risk confidence and evidence strength, analysed by ordinary least squares regression with multiple imputation. Semi-structured interviews (n = 15) were analysed thematically. Professionals reported moderately positive attitudes (M = 3.81, SD = 0.85) alongside low self-rated knowledge (M = 2.28, SD = 1.12). Psilocybin and MDMA were rated most promising. The model explained 68% of the variance; attitudes were most strongly associated with confidence in managing risks, personal psychedelic experience and perceived organisational support. Interviews yielded four themes: openness despite limited knowledge; risks for a vulnerable population; preconditions for safe delivery and the perceived paradox of treating SUDs with psychoactive substances. Dutch addiction care professionals are cautiously open to PAT for SUDs, tempered by concerns about safety, limited knowledge and patient selection. Risk confidence, organisational support and knowledge are modifiable. Professionals made implementation conditional on stronger trial evidence, standardised training, clinical guidelines and clearly defined eligibility criteria.",
-      "date": "2027-Jan",
-      "authors": [
-        "Tap Stephan C",
-        "de Leeuw Kenan",
-        "Venema Simon D"
-      ],
-      "doi": "10.1111/dar.70311"
-    },
-    {
-      "title": "Learning through experience: A mixed-methods investigation of psilocybin experiential therapist training.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43140217/",
-      "source": "PubMed",
-      "abstract": "First-hand experience with psychedelics may help clinicians develop skills and knowledge needed to work with the profound changes to consciousness occasioned by these substances. However, the topic remains contentious and underexplored. We investigated the utility of psilocybin experiential therapist training in a sample of 14 mental-health care professionals training to provide psilocybin-assisted therapy. This mixed-methods study used semi-structured interviews alongside brief quantitative measures. Participants received 25 mg of psilocybin in a clinical research context alongside psychological support before, during and after dosing. Thematic analysis was used to analyse qualitative data and synthesised with descriptive statistics. Through the intervention, participants reported developing a greater and embodied understanding of key therapeutic principles and processes. Moreover, they reported increases in therapeutic qualities (e.g. empathy, attunement, emotion regulation) that underpin therapeutic alliance and promote trust and safety. While participants did not report experiencing harms from participation, they identified two potential risks of psychedelic experiential therapist training: first, it could elicit challenging material that feels transiently destabilising; and second, therapists could project their experience onto clients in a manner that narrows interpretative range and reduces attunement. Recommendations were made for psychedelic experiential therapist training design and implementation, including strategies to mitigate such risks. Participants indicated that psychedelic experiential therapist training is necessary but not sufficient for providing the highest quality of care in psychedelic-assisted therapy. Findings support the inclusion of an optional psychedelic experiential component within psychedelic therapist training programmes for clinicians with prior psychotherapeutic training and well-developed reflective capacity.",
-      "date": "2026-12-04",
-      "authors": [
-        "Ioakimidis-MacDougall Georgia",
-        "Gardner John",
-        "Liknaitzky Paul"
-      ],
-      "doi": "10.1111/papt.70123"
-    },
-    {
-      "title": "A case report of venlafaxine misuse in an individual with an MDMA use disorder.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43136246/",
-      "source": "PubMed",
-      "abstract": "Venlafaxine is a widely prescribed antidepressant generally considered to have low misuse potential. 3,4-Methylenedioxymethamphetamine (MDMA, \"ecstasy\") use disorder remains clinically relevant. We report a 39-year-old man with MDMA use disorder who began taking high-dose venlafaxine (up to 900 mg/day, well above the therapeutic ceiling) two or three days per week as a substitute for MDMA, describing a \"similar effect\" including euphoria, increased energy, insomnia, sweating, and tachycardia. Despite an initial six-month period of MDMA abstinence on standard-dose venlafaxine, aripiprazole, and quetiapine, he relapsed and began misusing venlafaxine at supratherapeutic doses. Tapering precipitated withdrawal symptoms (headache, nausea, and dizziness); subsequent cross-titration through fluoxetine, paroxetine, and bupropion was complicated by further high-dose misuse of paroxetine, bupropion, and venlafaxine obtained outside the clinic, with recurrent tachycardia requiring cardiology referral. At last follow-up he remained on paroxetine, aripiprazole, bupropion, quetiapine, and N-acetylcysteine, with only occasional craving. This case adds to a small body of literature suggesting that venlafaxine, likely through its dose-dependent dopaminergic activity, can produce amphetamine or MDMA-like effects and may carry a misuse potential, although an uncommon one, in patients with a preexisting stimulant use disorder. Clinicians should remain alert to this risk even when prescribing medications generally considered safe.",
-      "date": "2026-12-04",
-      "authors": [
-        "Toker Uğurlu Tuğçe",
-        "Arıbakır Doğruyol Ceren",
-        "Gündüz Muhammet"
-      ],
-      "doi": "10.1080/10550887.2026.2767264"
-    },
-    {
-      "title": "A Phase 1, Double-Blind, Randomized, Placebo-Controlled, Single- and Multiple-Ascending Dose Study to Evaluate the Safety, Tolerability, and Pharmacokinetics of AJA001 Oral Solution in Fasting and Fed Healthy Participants.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43136089/",
-      "source": "PubMed",
-      "abstract": "The safety and pharmacokinetics of single- and multiple-ascending doses of AJA001 Oral Solution (AJA001), a full-spectrum hemp-derived botanical drug product containing cannabidiol (CBD), delta-9-tetrahydrocannabinol (THC), other cannabinoids, and terpenes, were evaluated under fasted and fed conditions in a two-part Phase 1 study of healthy volunteers. Five cohorts received single fasted doses of 113-906 mg (68-543 mg CBD; 3-20 mg THC), with the lowest dose repeated under fed conditions; the highest-dose cohort was stopped after six of the eight planned participants. Three cohorts completed 6 days of twice-daily dosing at 113-330 mg (227-659 mg/day). All cohorts were randomized 6:2 to AJA001 or placebo. AJA001 was generally well tolerated, with somnolence, anxiety, dizziness, and headache the most common adverse events (AEs). Most AEs were mild-moderate; the highest single dose produced two \"severe\" events; a serious adverse event of anxiety and a nonserious Grade 3 syncope, both resolving within 2 days. After single doses, CBD peak concentration (C",
-      "date": "2026-Dec-4",
-      "authors": [
-        "Elder Harrison J",
-        "Lanier Ryan K",
-        "Devinsky Orrin"
-      ],
-      "doi": "10.1002/jcph.70328"
     },
     {
       "title": "Q2 2026: Oregon Psilocybin Services Update",
@@ -572,7 +571,7 @@
       "url": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2018-004480-31/CZ",
       "source": "EU Clinical Trials Register",
       "abstract": "",
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "authors": [],
       "doi": ""
     },
@@ -581,7 +580,7 @@
       "url": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2020-005037-32/CZ",
       "source": "EU Clinical Trials Register",
       "abstract": "",
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "authors": [],
       "doi": ""
     },
@@ -590,7 +589,7 @@
       "url": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2021-002909-10/NL",
       "source": "EU Clinical Trials Register",
       "abstract": "",
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "authors": [],
       "doi": ""
     },
@@ -599,7 +598,7 @@
       "url": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2015-000550-37/NL",
       "source": "EU Clinical Trials Register",
       "abstract": "",
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "authors": [],
       "doi": ""
     },
@@ -608,7 +607,7 @@
       "url": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2021-000041-40/NL",
       "source": "EU Clinical Trials Register",
       "abstract": "",
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "authors": [],
       "doi": ""
     },
@@ -617,7 +616,7 @@
       "url": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2020-000829-55/DK",
       "source": "EU Clinical Trials Register",
       "abstract": "",
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "authors": [],
       "doi": ""
     },
@@ -626,7 +625,7 @@
       "url": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2020-002790-94/SE",
       "source": "EU Clinical Trials Register",
       "abstract": "",
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "authors": [],
       "doi": ""
     },
@@ -635,7 +634,7 @@
       "url": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2021-006200-33/FI",
       "source": "EU Clinical Trials Register",
       "abstract": "",
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "authors": [],
       "doi": ""
     },
@@ -644,7 +643,7 @@
       "url": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2019-004812-73/NL",
       "source": "EU Clinical Trials Register",
       "abstract": "",
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "authors": [],
       "doi": ""
     },
@@ -653,7 +652,7 @@
       "url": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2022-002369-14/BE",
       "source": "EU Clinical Trials Register",
       "abstract": "",
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "authors": [],
       "doi": ""
     },

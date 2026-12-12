@@ -1,6 +1,83 @@
 {
   "items": [
     {
+      "title": "Therapeutic potential of psilocybin in obsessive-compulsive disorder: a systematic review of clinical evidence.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43173308/",
+      "source": "PubMed",
+      "date": "2026-12-12",
+      "authors": [
+        "Owczarek Anna",
+        "Naumnik Zuzanna",
+        "Gorska Zofia"
+      ],
+      "doi": "10.1007/s00406-026-02423-7",
+      "summary_en": "Systematic review of 11 studies (RCTs, open-label trials, surveys, case reports) examining psilocybin for obsessive-compulsive disorder. Single or repeated doses produced rapid, significant OCD symptom reductions on Yale-Brown scales, with notable improvements in compulsive behaviors. Generally well-tolerated, though severe adverse events reported. Evidence supports therapeutic potential, but research remains limited.",
+      "notable": false,
+      "notable_reason": null,
+      "study_type": "review",
+      "substances": [
+        "psilocybin"
+      ],
+      "added_at": "2026-12-12T22:33:18.238556+00:00"
+    },
+    {
+      "title": "When should ketamine be given again? Developing an evidence-base for redosing in bipolar depression.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43172167/",
+      "source": "PubMed",
+      "date": "2026-Dec-11",
+      "authors": [
+        "Singh Manpreet Kaur"
+      ],
+      "doi": "10.1016/j.medj.2026.101362",
+      "summary_en": "A prospective extension study explores optimal redosing intervals for ketamine in treatment-resistant bipolar depression. While maintenance ketamine may prolong antidepressant effects, the ideal timing for repeat infusions remains unclear. Future research should prospectively define relapse criteria, balance cumulative exposure against safety concerns, and compare symptom-guided retreatment with fixed-dose continuation protocols.",
+      "notable": false,
+      "notable_reason": null,
+      "study_type": "observational",
+      "substances": [
+        "ketamine"
+      ],
+      "added_at": "2026-12-12T22:33:18.238556+00:00"
+    },
+    {
+      "title": "Potential protective roles of ApoE and MANF in suicide risk: evidence from mendelian randomization and clinical evaluation.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43172007/",
+      "source": "PubMed",
+      "date": "2026-12-09",
+      "authors": [
+        "Zhang Jianzhao",
+        "Dai Shilin",
+        "Song Xiaodong"
+      ],
+      "doi": "10.1016/j.psychres.2026.117693",
+      "summary_en": "Mendelian randomization study identifies ApoE and MANF as protective plasma proteins against suicide and self-harm using genetic data from 1,975 proteins (UKB-PPP, FinnGen GWAS). Both proteins showed protective effects (ApoE OR=0.92, MANF OR=0.55) with robust colocalization evidence. Clinical analysis of MDD patients confirmed reduced ApoE levels in those with suicidal ideation. Protein interaction analysis linked both to esketamine and lithium targets, suggesting potential therapeutic avenues.",
+      "notable": false,
+      "notable_reason": null,
+      "study_type": "observational",
+      "substances": [
+        "ketamine"
+      ],
+      "added_at": "2026-12-12T22:33:18.238556+00:00"
+    },
+    {
+      "title": "Digital bridges for psychedelic care: Europe's missing layer of implementation.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43171758/",
+      "source": "PubMed",
+      "date": "2026-12-11",
+      "authors": [
+        "Escala Clara",
+        "Madero Santiago"
+      ],
+      "doi": "10.1016/j.euroneuro.2026.113913",
+      "summary_en": "This article examines digital infrastructure gaps in European psychedelic-assisted therapy implementation. It identifies how digital tools and platforms represent a critical but underdeveloped component of psychedelic care delivery systems across Europe, necessary for scaling clinical interventions effectively.",
+      "notable": false,
+      "notable_reason": null,
+      "study_type": "other",
+      "substances": [
+        "other"
+      ],
+      "added_at": "2026-12-12T22:33:18.238556+00:00"
+    },
+    {
       "title": "Psilocybin and the Gastrointestinal Tract-Reply.",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43165168/",
       "source": "PubMed",

@@ -1,7 +1,56 @@
 {
-  "date": "2026-12-11",
-  "cached_at": "2026-12-11T22:50:40.609261+00:00",
+  "date": "2026-12-12",
+  "cached_at": "2026-12-12T21:31:38.584996+00:00",
   "articles": [
+    {
+      "title": "Therapeutic potential of psilocybin in obsessive-compulsive disorder: a systematic review of clinical evidence.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43173308/",
+      "source": "PubMed",
+      "abstract": "Obsessive-Compulsive Disorder (OCD) is a chronic and disabling condition, with a significant proportion of patients failing to respond to standard treatments. Emerging research suggests psilocybin may offer a novel therapeutic approach. This systematic review aims to synthesize current clinical and naturalistic evidence regarding the efficacy, safety, and durability of psilocybin for OCD symptoms. A systematic literature search was conducted across major databases. A total of 11 studies, comprising randomized controlled trials, open-label trials​, survey studies​ and case reports, met the inclusion criteria and were evaluated. Key methodological parameters, interventions, outcome measures, main findings, and limitations were systematically extracted. Across controlled trials, single or repeated doses of psilocybin (ranging from low/moderate to high doses) demonstrated rapid and significant reductions in OCD symptom severity (primarily measured by the Yale-Brown Obsessive-Compulsive Scale), with notable improvements observed in compulsive behaviors. Evidence from survey studies and case reports provided additional context, showing subjective symptom relief in a portion of individuals alongside variable response trajectories and non-responders. Psilocybin was generally well-tolerated, however some severe adverse events were also reported. Current evidence indicates that psilocybin holds therapeutic potential for reducing OCD symptoms. However, existing literature is limited by small sample sizes, brief follow-up periods, and challenges in blinding. Further large-scale, placebo-controlled trials are warranted to establish optimal dosing regimens and long-term efficacy. PROSPERO registration number: CRD420261403149.",
+      "date": "2026-12-12",
+      "authors": [
+        "Owczarek Anna",
+        "Naumnik Zuzanna",
+        "Gorska Zofia"
+      ],
+      "doi": "10.1007/s00406-026-02423-7"
+    },
+    {
+      "title": "When should ketamine be given again? Developing an evidence-base for redosing in bipolar depression.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43172167/",
+      "source": "PubMed",
+      "abstract": "Maintenance ketamine may extend antidepressant benefit in treatment-resistant bipolar depression, but the optimal timing of repeat infusions remains unknown. A prospective extension study highlights some promise but also some uncertainty of individualized redosing. Future trials should prospectively define relapse, weigh cumulative exposure against safety in bipolar disorder, and distinguish symptom-guided retreatment from fixed-dose continuation.",
+      "date": "2026-Dec-11",
+      "authors": [
+        "Singh Manpreet Kaur"
+      ],
+      "doi": "10.1016/j.medj.2026.101362"
+    },
+    {
+      "title": "Potential protective roles of ApoE and MANF in suicide risk: evidence from mendelian randomization and clinical evaluation.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43172007/",
+      "source": "PubMed",
+      "abstract": "Suicide is a leading cause of death worldwide, yet effective peripheral biomarkers and druggable targets are lacking. This study aimed to identify plasma proteins potentially causally associated with suicide or other intentional self-harm (SIS) using a multi-stage genetic and clinical approach. We performed two-sample Mendelian randomization (MR) using cis-pQTLs from the UKB-PPP (1975 proteins) and SIS GWAS data from FinnGen. Significant findings were examined in an independent pQTL dataset and in FinnGen release 13, and were subjected to sensitivity analyses, Bayesian colocalization, and exploratory functional enrichment. Clinical comparison was conducted in an independent cohort of healthy controls (HC) and drug-naive first-episode MDD patients with or without suicidal ideation. MR identified ApoE and MANF as protective factors against SIS (ApoE: OR=0.92, 95% CI 0.89-0.95; MANF: OR=0.55, 95% CI 0.43-0.70). Both passed colocalization (PPH4>0.92), and MANF was replicated externally (OR=0.893, 95% CI 0.808-0.986). Protein interaction analysis linked both proteins to esketamine and lithium targets, including GRIN2B. Clinically, ApoE levels were significantly lower in MDD patients with suicidal ideation than in both HC and MDD patients without suicidal ideation. MANF levels were reduced in MDD patients with suicidal ideation compared to HC, but did not significantly differ from those without suicidal ideation. This study provides genetic evidence that ApoE and MANF are associated with SIS risk. The clinical findings provide preliminary phenotypic context, supporting ApoE as a candidate peripheral marker of suicidal ideation that warrants investigation in larger cohorts.",
+      "date": "2026-12-09",
+      "authors": [
+        "Zhang Jianzhao",
+        "Dai Shilin",
+        "Song Xiaodong"
+      ],
+      "doi": "10.1016/j.psychres.2026.117693"
+    },
+    {
+      "title": "Digital bridges for psychedelic care: Europe's missing layer of implementation.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43171758/",
+      "source": "PubMed",
+      "abstract": "",
+      "date": "2026-12-11",
+      "authors": [
+        "Escala Clara",
+        "Madero Santiago"
+      ],
+      "doi": "10.1016/j.euroneuro.2026.113913"
+    },
     {
       "title": "Medication in Functional Neurological Disorder: Harm, Help or Adjunct to Psychotherapy?",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43169436/",
@@ -207,57 +256,6 @@
       "doi": "10.1016/j.pnpbp.2026.112041"
     },
     {
-      "title": "Negativity Bias, Sleep, and Psychedelic Action: A Unified Model Through Sleep-Dependent Emotional Recalibration.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43143166/",
-      "source": "PubMed",
-      "abstract": "Negativity bias, the heightened tendency to attend to, process, and remember negative over positive or neutral information, is a well-established transdiagnostic process contributing to the onset and maintenance of depression and other psychiatric disorders. Negativity bias is tightly and bidirectionally linked to sleep disturbance: disrupted overnight recalibration of brain circuits impairs next-day emotion regulation and amplifies negativity bias. Conversely, heightened negativity bias may further disrupt sleep by elevating arousal. Despite the interdependence and broad relevance of these processes, conventional treatments rarely target these mechanisms directly, which may contribute to persistent symptoms and modest remission rates in depression. Growing interest in serotonergic psychedelics has emerged in part because these compounds appear to influence multiple common systems, including affective processing and sleep. By synthesizing evidence from self-report, behavioural, physiological, neuroimaging and molecular data, this paper proposes a novel account in which negativity bias may represent one relevant pathway through which psychedelics contribute to a reduction in symptom severity, partly through coordinated modulation of sleep-dependent emotional recalibration. We further argue that this process likely interacts with underlying mechanisms, including neuroplasticity and stress-system regulation. This model advances a hypothesis in which sleep is proposed as a novel and potential mediator of psychedelic efficacy and provides testable hypotheses for future research.",
-      "date": "2026-12-05",
-      "authors": [
-        "Kox Janine",
-        "Hartwig Nele",
-        "Quaedflieg Conny Wem"
-      ],
-      "doi": "10.1016/j.biopsych.2026.11.012"
-    },
-    {
-      "title": "Structural Plasticity and Enhanced Fear Extinction Following Psilocybin in Chronically Stressed Mice.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43142747/",
-      "source": "PubMed",
-      "abstract": "The classic psychedelic psilocybin elicits long-lasting neural plasticity and behavioral effects, but prior studies largely examined stress-naive animals. Using longitudinal imaging, we show that psilocybin increases dendritic spine density in frontal cortical neurons and facilitates fear extinction after chronic restraint stress, demonstrating psilocybin's effects in a translationally relevant mouse model.",
-      "date": "2026-12-05",
-      "authors": [
-        "Knox Cory A",
-        "Woodburn Samuel C",
-        "Gilbert Amelia D"
-      ],
-      "doi": "10.1021/acschemneuro.6c00497"
-    },
-    {
-      "title": "Mechanism-aligned ketamine therapy for treatment-resistant depression: a 2026 update-toward an integrative mechanistic framework for clinical translation.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43141296/",
-      "source": "PubMed",
-      "abstract": "Ketamine is increasingly understood to exert therapeutic effects through multiple interacting biological and experiential processes rather than a single pharmacological mechanism. In treatment-resistant depression (TRD), where conventional monoaminergic antidepressants often fail, ketamine's rapid effects are thought to emerge through the coordinated, temporally structured engagement of five interacting domains: NMDAR modulation, neuroplastogenic processes, anti-inflammatory signaling, entropic brain state modulation, and psychedelic/mystical phenomenology. Building on the previously proposed systems-level model, this narrative review integrates foundational mechanistic evidence with peer-reviewed research published through April 2026, with particular emphasis on advances since the 2021 framework. It further considers how chronic stress, developmental trauma, and attachment disruption may shape treatment resistance and influence response across major depressive disorder, posttraumatic stress disorder, suicidality, and related refractory conditions; these developmental and relational factors are conceptualized as cross-cutting substrates of treatment resistance rather than as a sixth mechanism of ketamine action. By aligning ketamine's biological and experiential effects with therapeutic context, psychotherapy, and structured integration, the proposed framework offers a clinically interpretable perspective to inform future research and support more individualized, durable, and mechanism-aligned approaches to treatment. The review also addresses ketamine's medical, psychiatric, and contextual risks, arguing that safety considerations are integral to mechanism-aligned care. The framework is intended to generate testable predictions regarding patient selection, treatment timing, and durability of response, supporting future controlled evaluation.",
-      "date": "2026-11-20",
-      "authors": [
-        "Muscat Sherry-Anne",
-        "Hartelius Glenn"
-      ],
-      "doi": "10.3389/fpsyt.2026.1966279"
-    },
-    {
-      "title": "Stress History Determines Psilocybin's Effects on Fear Extinction in Male Adolescent Rats.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43140435/",
-      "source": "PubMed",
-      "abstract": "Recent work suggests that psilocybin, a hallucinogenic 5-HT Male adolescent rats were given pairings of an innocuous auditory cue with an aversive foot shock. Study 1 involved nonstressed animals, whereas study 2 involved stressed animals (i.e., corticosterone-exposed). Both studies tested whether a single dose of psilocybin enhanced fear extinction 24 hours after dosing. A moderate dose of psilocybin (1.5 mg/kg) impaired both extinction learning and retention in nonstressed adolescent rats, but a higher (3 mg/kg) or lower (0.5 mg/kg) dose had no effect. The opposite pattern was observed in stressed adolescents, with both a higher (3 mg/kg) and lower (0.5 mg/kg) dose, but not a moderate (1.5 mg/kg) one, enhancing extinction retention. However, extinction learning in stressed adolescents was unaffected by psilocybin. Our findings suggest that, unlike in adults, psilocybin impairs extinction learning and retention in nonstressed male adolescents. However, chronic stress in adolescence alters psilocybin's effects, resulting in enhanced extinction retention. Taken together, this work suggests that psilocybin could be an effective adjunct to extinction-based therapies for reducing fear in adolescent stress-related disorders but may be prescribed at a different dose than the dose for adults. Anxiety is common during adolescence, and treatments are less effective in this age group. Given that early-life stress is a major risk factor for physical and mental health disorders, including those related to anxiety and fear, we examined whether psilocybin (“magic mushrooms”) could effectively reduce fear in adolescents. Using an animal model, we found that psilocybin’s effects on adolescent fear differed based on prior stress history.",
-      "date": "2026-09-25",
-      "authors": [
-        "Virakorn Elizabeth A",
-        "Baker Kathryn D",
-        "Everett Nicholas A"
-      ],
-      "doi": "10.1016/j.bpsgos.2026.100833"
-    },
-    {
       "title": "Q2 2026: Oregon Psilocybin Services Update",
       "url": "https://psychedelicalpha.com/news/q2-2026-oregon-psilocybin-services-update/",
       "source": "Psychedelic Alpha",
@@ -438,6 +436,19 @@
       "doi": ""
     },
     {
+      "title": "3D bioprinted bioactive hybrid matrix promotes full-thickness burn healing in a porcine model.",
+      "url": "https://doi.org/10.1016/j.bioactmat.2026.08.032",
+      "source": "Europe PMC",
+      "abstract": "Burn injuries remain the fourth most common injury worldwide, causing substantial morbidity and long-term impairment. Due to donor scarcity and the invasiveness of autografting, porcine extracellular matrix (ECM) presents a promising alternative for constructing stem cell-laden 3D bioprinted skin substitutes for burn wound treatment. In this study, we developed a 3D bioprinted skin substitute by combining a decellularized skin-derived bioink loaded with burn-derived mesenchymal stem cells (BDMSCs), a novel and highly potent MSC source obtained from discarded burn-excised human skin, with synthetic polymer reinforcement to promote burn wound repair. Using a multi-response design-of-experiments approach, we optimized the 3D bioprinting workflow, focusing on crucial bioprintability factors. Porcine skin was decellularized to create a dECM-based bioink, which was then used to encapsulate BDMSCs for 3D bioprinting. To ensure the construct's suitability for burn treatment, we assessed its mechanical, physicochemical, and antibacterial properties, as well as its cytotoxicity, immunogenicity, cell proliferation, migration, and cell-matrix interactions. Due to its native-like composition, the ECM-based skin substitute provides a non-cytotoxic microenvironment conducive to BDMSC adhesion, infiltration, migration, and proliferation while avoiding any immune response. In a third-degree porcine burn model, the 3D bioprinted dECM-PCL/PEG/Ag + BDMSC construct enhanced granulation tissue formation, collagen deposition, re-epithelialization, and angiogenesis while attenuating wound contraction and inflammation, as supported by histology, immunostaining, RT-qPCR, and flow cytometry. Overall, these findings demonstrate that the 3D bioprinted skin substitute promotes superior deep burn wound regeneration <i>in vivo</i>, highlighting its potential as a clinically translatable, stem cell-based skin substitute for burn patients.",
+      "date": "2026-12-04",
+      "authors": [
+        "Chogan F",
+        "Chen Y",
+        "Hutter MF"
+      ],
+      "doi": "10.1016/j.bioactmat.2026.08.032"
+    },
+    {
       "title": "A chemically addressable polyurethane graft coordinates compartment-specific defense and regeneration for tracheal reconstruction.",
       "url": "https://doi.org/10.1016/j.bioactmat.2026.11.006",
       "source": "Europe PMC",
@@ -488,6 +499,19 @@
         "Al-Jabri T"
       ],
       "doi": "10.1016/j.bioactmat.2026.09.023"
+    },
+    {
+      "title": "Murine ex vivo lung perfusion: A translational platform for mechanistic discovery and therapeutic innovation in lung transplantation.",
+      "url": "https://doi.org/10.1016/j.jhlto.2026.100738",
+      "source": "Europe PMC",
+      "abstract": "Murine ex vivo lung perfusion (EVLP) has emerged as a powerful preclinical platform for investigating donor lung injury, evaluating preservation strategies, and testing therapeutic interventions. Building on earlier isolated perfused lung (IPL) models developed to study pulmonary physiology and mechanisms of lung injury, contemporary murine EVLP systems have evolved into a versatile platform that integrates functional assessment, controlled ex vivo interventions, and transplantation-based validation. This review traces the development of EVLP from early IPL models to modern murine EVLP systems, highlighting key advances in technical implementation that have enabled increasingly controlled and translational applications. Here, we discuss the technical principles underlying cannulation strategies, circuit configuration, perfusion and ventilation strategies, pressure and flow regulation, perfusate composition, temperature control, and assessment of lung function. Furthermore, we examine the applications of murine EVLP in physiological assessment, modeling ischemia-reperfusion injury (IRI), pharmacological studies, and therapeutic intervention testing. We further address key challenges facing the field, including methodological heterogeneity, inconsistent use of IPL and EVLP terminology, limited protocol standardization, and the relatively short duration of current murine perfusion protocols. Particular emphasis is placed on future strategies to achieve prolonged ex vivo perfusion, which will be essential for advanced therapeutic delivery, including gene and RNA-based therapies, extracellular vesicles, and cell-based interventions. Integration of extended perfusion with high-resolution molecular profiling and orthotopic transplantation models will further strengthen the translational relevance of murine EVLP. Continued refinement and standardization of these models will accelerate the development of targeted therapies to improve donor lung utilization and post-transplant outcomes.",
+      "date": "2026-11-12",
+      "authors": [
+        "Vennila Ramachandran S",
+        "Özsoy B",
+        "Barbarossa A"
+      ],
+      "doi": "10.1016/j.jhlto.2026.100738"
     },
     {
       "title": "Palliative Extubation and De-Escalation of Life-Sustaining Treatments in the Emergency Department.",
@@ -542,36 +566,11 @@
       "doi": "10.1016/j.jep.2026.122689"
     },
     {
-      "title": "Pain Management in the Trauma Patient.",
-      "url": "https://doi.org/10.1016/j.emc.2026.07.006",
-      "source": "Europe PMC",
-      "abstract": "Effective pain management in adult trauma patients is essential to improve recovery, reduce complications, and prevent long-term consequences such as chronic pain, depression, and PTSD. Multimodal analgesia combines medications and nonpharmacologic strategies to achieve better pain control while minimizing opioid use and associated risks. Key agents include acetaminophen, nonsteroidal anti-inflammatory agents, ketamine, topical and systemic lidocaine, gabapentinoids, muscle relaxants, and carefully selected opioids when necessary. Pain management should be individualized based on patient factors, including age, comorbidities, traumatic brain injury, and substance use disorders. Early assessment, regular reassessment, and coordinated multidisciplinary care optimize outcomes across trauma settings.",
-      "date": "2026-08-25",
-      "authors": [
-        "Coughlin RF",
-        "Couturier K."
-      ],
-      "doi": "10.1016/j.emc.2026.07.006"
-    },
-    {
-      "title": "MDMA-assisted therapy for social anxiety disorder: A randomized, open-label, wait-list controlled trial.",
-      "url": "https://doi.org/10.1016/j.jad.2026.122710",
-      "source": "Europe PMC",
-      "abstract": "<h4>Background</h4>±3, 4-methylenedioxymethamphetamine (MDMA) has positive effects on socio-emotional processing and MDMA-Assisted Therapy (MDMA-AT) showed promise for treating Social Anxiety Disorder (SAD) in a previous placebo-controlled trial.<h4>Aims</h4>Develop a preliminary estimate of clinical response and safety for MDMA-AT versus waitlist in adults with SAD. Secondary aims included refinement of a standardized psychotherapy manual and assessment of candidate therapeutic processes.<h4>Method</h4>This randomized, open-label, wait-list controlled clinical trial recruited and enrolled 20 participants diagnosed with SAD from April 2022 to March 2024. They were randomly assigned to either immediate treatment with MDMA-AT or a 16-week waitlist condition followed by MDMA-AT equivalent to the immediate treatment arm. MDMA-AT consisted of three 90-min preparation sessions, two MDMA sessions, and six 90-min integration sessions. The preregistered primary outcome was the Liebowitz Social Anxiety Scale; secondary outcomes were functioning, shame, acceptance, belongingness, self-concealment, and self-compassion.<h4>Results</h4>Across 20 participants (45% women, 40% men, 15% transgender; 85% White; mean age 38) we observed a mean difference on the Liebowitz Social Anxiety Scale at 16-week primary outcome of -43.3 (SD = 14.7; 95% CI, -29.5 to -57.1; p < .0001; Hedges' g = 2.8) indicating greater improvement in the MDMA-AT condition. No serious adverse events occurred; adverse events were mild to moderate and transient.<h4>Conclusions</h4>MDMA-AT resulted in a significant reduction in social anxiety symptoms and improvement in functioning compared to waitlist. There were no serious adverse events. Findings provide preliminary data for clinical response, safety, and feasibility of MDMA-AT for SAD, supporting the need for further investigation. Trial Registration https://clinicaltrials.gov/study/NCT05138068.",
-      "date": "2026-11-06",
-      "authors": [
-        "Luoma JB",
-        "Lear MK",
-        "Pilecki B"
-      ],
-      "doi": "10.1016/j.jad.2026.122710"
-    },
-    {
       "title": "CZ",
       "url": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2018-004480-31/CZ",
       "source": "EU Clinical Trials Register",
       "abstract": "",
-      "date": "2026-12-11",
+      "date": "2026-12-12",
       "authors": [],
       "doi": ""
     },
@@ -580,7 +579,7 @@
       "url": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2020-005037-32/CZ",
       "source": "EU Clinical Trials Register",
       "abstract": "",
-      "date": "2026-12-11",
+      "date": "2026-12-12",
       "authors": [],
       "doi": ""
     },
@@ -589,7 +588,7 @@
       "url": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2021-002909-10/NL",
       "source": "EU Clinical Trials Register",
       "abstract": "",
-      "date": "2026-12-11",
+      "date": "2026-12-12",
       "authors": [],
       "doi": ""
     },
@@ -598,7 +597,7 @@
       "url": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2015-000550-37/NL",
       "source": "EU Clinical Trials Register",
       "abstract": "",
-      "date": "2026-12-11",
+      "date": "2026-12-12",
       "authors": [],
       "doi": ""
     },
@@ -607,7 +606,7 @@
       "url": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2021-000041-40/NL",
       "source": "EU Clinical Trials Register",
       "abstract": "",
-      "date": "2026-12-11",
+      "date": "2026-12-12",
       "authors": [],
       "doi": ""
     },
@@ -616,7 +615,7 @@
       "url": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2020-000829-55/DK",
       "source": "EU Clinical Trials Register",
       "abstract": "",
-      "date": "2026-12-11",
+      "date": "2026-12-12",
       "authors": [],
       "doi": ""
     },
@@ -625,7 +624,7 @@
       "url": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2020-002790-94/SE",
       "source": "EU Clinical Trials Register",
       "abstract": "",
-      "date": "2026-12-11",
+      "date": "2026-12-12",
       "authors": [],
       "doi": ""
     },
@@ -634,7 +633,7 @@
       "url": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2021-006200-33/FI",
       "source": "EU Clinical Trials Register",
       "abstract": "",
-      "date": "2026-12-11",
+      "date": "2026-12-12",
       "authors": [],
       "doi": ""
     },
@@ -643,7 +642,7 @@
       "url": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2019-004812-73/NL",
       "source": "EU Clinical Trials Register",
       "abstract": "",
-      "date": "2026-12-11",
+      "date": "2026-12-12",
       "authors": [],
       "doi": ""
     },
@@ -652,7 +651,7 @@
       "url": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2022-002369-14/BE",
       "source": "EU Clinical Trials Register",
       "abstract": "",
-      "date": "2026-12-11",
+      "date": "2026-12-12",
       "authors": [],
       "doi": ""
     },

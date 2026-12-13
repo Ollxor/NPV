@@ -1,7 +1,20 @@
 {
-  "date": "2026-12-12",
-  "cached_at": "2026-12-12T21:31:38.584996+00:00",
+  "date": "2026-12-13",
+  "cached_at": "2026-12-13T20:53:25.949399+00:00",
   "articles": [
+    {
+      "title": "JNJ-46356479 treatment in adolescence increased Bcl-2 levels in adulthood in a postnatal ketamine-induced mouse model of schizophrenia.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43178392/",
+      "source": "PubMed",
+      "abstract": "Schizophrenia (SZ) is a neuropsychiatric disorder in which current dopamine D2-based antipsychotics provide limited benefit for negative and cognitive symptoms. The glutamatergic hypothesis proposes that NMDA receptor dysfunction contributes to excitatory-inhibitory imbalance and abnormal developmental pruning, potentially involving apoptosis-related pathways. JNJ-46356479 (JNJ), a positive allosteric modulator of mGluR2, reduces excessive presynaptic glutamate release and has previously shown efficacy in a ketamine (KET) neurodevelopmental model. C57BL/6J mice received saline or KET (30 mg/kg) on postnatal days (PND) 7, 9, and 11, followed by daily vehicle, JNJ (10 mg/kg), or CLZ (10 mg/kg) during adolescence (PND35-60). At PND120, Bcl-2, Bax, caspase-3, and p53 were assessed by immunofluorescence in the prefrontal cortex (PFC) and the hippocampus (HPC) subfields (CA1, CA2, CA3, and DG), and 155 apoptosis-related genes were profiled by microarray. Significant phenotype and treatment effects were observed for Bcl-2 levels across the PFC and the HPC, respectively, with lower Bcl-2 levels following KET exposure and higher levels following JNJ treatment compared to VEH and CLZ treatments. HPC Bcl-2 levels were negatively correlated with hippocampal VGLUT1 levels and positively correlated with c-Fos in specific hippocampal subregions. CLZ treatment increased p53 immunoreactivity in the PFC. Transcriptomic differences did not survive multiple-testing correction (p < 0.00032), although nominally significant (p < 0.005) associations were identified for  These findings indicate that adolescent treatment with the mGluR2 PAM JNJ is associated with differences in Bcl-2 immunoreactivity in adulthood following postnatal NMDA receptor blockade. Accordingly, compounds targeting abnormal glutamatergic signaling could represent a promising therapeutic strategy for further investigation in relation to apoptosis-related pathological alterations in SZ.",
+      "date": "2026-11-27",
+      "authors": [
+        "Olivares-Berjaga David",
+        "Martínez-Pinteño Albert",
+        "Rodríguez Natalia"
+      ],
+      "doi": "10.3389/fphar.2026.1985595"
+    },
     {
       "title": "Therapeutic potential of psilocybin in obsessive-compulsive disorder: a systematic review of clinical evidence.",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43173308/",
@@ -241,19 +254,6 @@
         "Rodgers Anthony"
       ],
       "doi": "10.1177/10398562261514718"
-    },
-    {
-      "title": "Behavioral effects of intraperitoneal psilocybin following four weeks of unpredictable chronic mild stress in male and female mice.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43143319/",
-      "source": "PubMed",
-      "abstract": "Recently, psychedelic compounds such as psilocybin have shown promise as novel therapeutic options for the treatment of neuropsychiatric conditions including depression. Despite the early success of psychedelic compounds in clinical trials, the mechanisms of action underlying their therapeutic effects are not entirely known. Thus, preclinical studies of psychedelic compounds continue to offer needed mechanistic insight. One of the most commonly used and purportedly robust models of depressive-like behavior for the study of antidepressant compounds is the chronic unpredictable mild stress (UCMS) model. Here, we sought to test the ability of psilocybin to reverse UCMS-induced behavioral deficits. We utilized a four-week UCMS paradigm in which male and female C57BL/6 J mice experienced daily, pseudorandomized stressors throughout the adolescent period before receiving a single intraperitoneal dose of psilocybin (1.0 mg/kg) or saline. Behavioral assays were conducted beginning 24 h after drug administration and included the sucrose preference test, the three-chamber test of social preference, and the tail suspension test. Although we saw decreased weight and sucrose preference in the male mice exposed to UCMS compared to Control conditions, there were no significant differences between UCMS and Control females. Additionally, behavioral deficits did not persist following drug administration regardless of treatment (psilocybin or saline), and there were no significant effects of psilocybin treatment on any behavioral test measured. Our results suggest that the behavioral effects of psilocybin may not be readily visualized in the absence of a robust, persistent baseline perturbation. Furthermore, these results underscore the importance of considering baseline state when designing experiments to test the antidepressant mechanisms of psilocybin and other psychedelic compounds.",
-      "date": "2026-12-05",
-      "authors": [
-        "Flynn L Taylor",
-        "Ghatti Suhas",
-        "Gao Wen-Jun"
-      ],
-      "doi": "10.1016/j.pnpbp.2026.112041"
     },
     {
       "title": "Q2 2026: Oregon Psilocybin Services Update",
@@ -570,7 +570,7 @@
       "url": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2018-004480-31/CZ",
       "source": "EU Clinical Trials Register",
       "abstract": "",
-      "date": "2026-12-12",
+      "date": "2026-12-13",
       "authors": [],
       "doi": ""
     },
@@ -579,7 +579,7 @@
       "url": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2020-005037-32/CZ",
       "source": "EU Clinical Trials Register",
       "abstract": "",
-      "date": "2026-12-12",
+      "date": "2026-12-13",
       "authors": [],
       "doi": ""
     },
@@ -588,7 +588,7 @@
       "url": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2021-002909-10/NL",
       "source": "EU Clinical Trials Register",
       "abstract": "",
-      "date": "2026-12-12",
+      "date": "2026-12-13",
       "authors": [],
       "doi": ""
     },
@@ -597,7 +597,7 @@
       "url": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2015-000550-37/NL",
       "source": "EU Clinical Trials Register",
       "abstract": "",
-      "date": "2026-12-12",
+      "date": "2026-12-13",
       "authors": [],
       "doi": ""
     },
@@ -606,7 +606,7 @@
       "url": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2021-000041-40/NL",
       "source": "EU Clinical Trials Register",
       "abstract": "",
-      "date": "2026-12-12",
+      "date": "2026-12-13",
       "authors": [],
       "doi": ""
     },
@@ -615,7 +615,7 @@
       "url": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2020-000829-55/DK",
       "source": "EU Clinical Trials Register",
       "abstract": "",
-      "date": "2026-12-12",
+      "date": "2026-12-13",
       "authors": [],
       "doi": ""
     },
@@ -624,7 +624,7 @@
       "url": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2020-002790-94/SE",
       "source": "EU Clinical Trials Register",
       "abstract": "",
-      "date": "2026-12-12",
+      "date": "2026-12-13",
       "authors": [],
       "doi": ""
     },
@@ -633,7 +633,7 @@
       "url": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2021-006200-33/FI",
       "source": "EU Clinical Trials Register",
       "abstract": "",
-      "date": "2026-12-12",
+      "date": "2026-12-13",
       "authors": [],
       "doi": ""
     },
@@ -642,7 +642,7 @@
       "url": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2019-004812-73/NL",
       "source": "EU Clinical Trials Register",
       "abstract": "",
-      "date": "2026-12-12",
+      "date": "2026-12-13",
       "authors": [],
       "doi": ""
     },
@@ -651,7 +651,7 @@
       "url": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2022-002369-14/BE",
       "source": "EU Clinical Trials Register",
       "abstract": "",
-      "date": "2026-12-12",
+      "date": "2026-12-13",
       "authors": [],
       "doi": ""
     },

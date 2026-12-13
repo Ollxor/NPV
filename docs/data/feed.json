@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T22:34:28.017072+00:00",
+  "generated_at": "2026-12-13T22:01:42.165417+00:00",
   "items": [
     {
       "title": "Attitudes of Dutch Addiction Care Professionals Towards Psychedelic-Assisted Therapy for Substance Use Disorders: A Mixed-Methods Study.",
@@ -1122,6 +1122,37 @@
       "added_at": "2026-11-30T19:35:37.968060+00:00"
     },
     {
+      "title": "JNJ-46356479 treatment in adolescence increased Bcl-2 levels in adulthood in a postnatal ketamine-induced mouse model of schizophrenia.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43178392/",
+      "source": "PubMed",
+      "date": "2026-11-27",
+      "authors": [
+        "Olivares-Berjaga David",
+        "Martínez-Pinteño Albert",
+        "Rodríguez Natalia"
+      ],
+      "doi": "10.3389/fphar.2026.1985595",
+      "summaries": {
+        "en": "A mouse model study examined how JNJ-46356479, an mGluR2 positive allosteric modulator, affects brain apoptosis pathways in schizophrenia-like conditions. Neonatal ketamine exposure decreased Bcl-2 levels in prefrontal cortex and hippocampus; adolescent JNJ treatment restored these levels, whereas clozapine did not. Microarray analysis of 155 apoptosis genes showed no significant transcriptomic changes after multiple-testing correction, suggesting Bcl-2 protein changes may operate independently of broad genetic expression shifts.",
+        "sv": "En musmodellstudie undersökte hur JNJ-46356479, en mGluR2-modulator, påverkar apoptosvägar i hjärnan vid schizofreniliknande tillstånd. Neonatal ketaminexponering minskade Bcl-2-nivåer i prefrontal cortex och hippocampus; JNJ-behandling under tonåren återställde dessa nivåer, medan klozapin inte gjorde det. Mikroarray-analys av 155 apoptosrelaterade gener visade ingen signifikant transkriptomisk förändring efter multipeltestningskorrigering.",
+        "no": "En musmodellstudie undersøkte hvordan JNJ-46356479, en mGluR2-modulator, påvirker apoptosebaner i hjernen ved schizofrenilike tilstander. Neonatal ketamineksponering reduserte Bcl-2-nivåer i prefrontal cortex og hippocampus; JNJ-behandling i ungdomsårene gjenopprettet disse nivåene, mens klozapin ikke gjorde det. Mikroarray-analyse av 155 apoptoserelaterte gener viste ingen signifikant transkriptomisk endring etter multippel testingskorreksjon.",
+        "da": "Et musmodelstudie undersøgte, hvordan JNJ-46356479, en mGluR2-modulator, påvirker apoptosebaner i hjernen ved schizofreniagtige tilstande. Neonatal ketamineksponering reducerede Bcl-2-niveauer i præfrontal cortex og hippocampus; JNJ-behandling i ungdomsårene gjenoprettede disse niveauer, mens klozapin ikke gjorde det. Mikroarray-analyse af 155 apoptose-relaterede gener viste ingen signifikant transskriptomisk ændring efter multipel testingskorrektion.",
+        "fi": "Hiirimallin tutkimuksessa tutkittiin, kuinka JNJ-46356479, mGluR2-modulaattori, vaikuttaa aivojen apoptoosipolkuihin skitsofrenian kaltaisissa tiloissa. Neonataalinen ketamiinialtistus vähensi Bcl-2-tasoja prefrontaalisessa korteksissa ja hippocampuksessa; JNJ-hoito nuoruudessa palautti nämä tasot, kun taas klozapiini ei. Mikromatriisianalyysi 155 apoptoosiin liittyvästä geenistä ei osoittanut merkittävää transktiptomista muutosta moninkertaisen testauksen korjauksen jälkeen.",
+        "is": "Músalíkön rannsóknin könnuðu hvernig JNJ-46356479, mGluR2-breyting, hefur áhrif á apóptósuleiðir í heila við sýkitskrumandi aðstæður. Nýburanæm ketamín-útsetning minnkaði Bcl-2-stig í forhluti barkans og hippocampus; JNJ-meðferð á unglingsárum endurheimti þessi stig, en klózapín gerði það ekki. Örfjaðir genastig 155 apóptós-tengdra gena sýndu engar marktækar breytingar eftir margreynt próf.",
+        "et": "Hiirmudelis uuriti, kuidas JNJ-46356479, mGluR2 modulaator, mõjutab aju apoptoosi rajasid skisofreeniataolistes seisundites. Neonataalse ketamiini eksponeerimise tulemusena vähenesid Bcl-2 tasemed prefrontaalses kooruses ja hippocampuses; JNJ-ravi noorukieas taastas need tasemed, samas kui klozapiin seda ei teinud. 155 apoptooliga seotud geeni mikrokorrektsioon-analüüs ei näidanud märkimisväärseid transkriptoomi muutusi mitme testiga korrigeerimise järel.",
+        "lv": "Peles modeļa pētījumā pārbaudīja, kā JNJ-46356479, mGluR2 modulators, ietekmē smadzeņu apoptozes ceļus šizofrēnijai līdzīgos stāvokļos. Neonatālā ketamīna ekspozīcija samazināja Bcl-2 līmeni priekšējās garoza mizā un hipokampā; JNJ ārstēšana pusaudžu laikā atjaunoja šos līmeņus, savukārt klozapīns to nedarīja. 155 apoptozei saistīto gēnu mikromasu analīze neuzrādīja nozīmīgas transkriptomu izmaiņas pēc daudzkārtēja testa koriģēšanas.",
+        "lt": "Pelių modelio tyrime buvo tiriama, kaip JNJ-46356479, mGluR2 moduliatorius, veikia apoptozės kelius smegenyse, panašiose į šizofreniją būsenose. Neonatalis ketamino ekspozicija sumažino Bcl-2 lygius priekinėje žievėje ir hipokampe; JNJ gydymas paauglystėje atkūrė šiuos lygius, o klozapinas to nepadarė. 155 apoptozei susijusių genų mikromasyvo analizė nerodė reikšmingų transkriptomo pokyčių po dauginės bandymo korekcijos."
+      },
+      "notable": false,
+      "notable_reasons": null,
+      "relevance_score": 4,
+      "study_type": "preclinical",
+      "substances": [
+        "ketamine"
+      ],
+      "added_at": "2026-12-13T22:01:24.096839+00:00"
+    },
+    {
       "title": "Triple network connectivity in opioid use disorder and ketamine treatment: an integrative review.",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43110524/",
       "source": "PubMed",
@@ -1898,37 +1929,6 @@
         "ketamine",
         "ibogaine",
         "other"
-      ],
-      "added_at": "2026-11-20T15:40:00.448250+00:00"
-    },
-    {
-      "title": "Targeting CGRP signaling reverses maladaptive neurogenic immunosuppression in head and neck squamous cell carcinoma models.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43056154/",
-      "source": "PubMed",
-      "date": "2026-11-19",
-      "authors": [
-        "Idlett-Ali Shaquia L",
-        "Nguyen Alexander Th",
-        "Abdelazeem Khalid Nm"
-      ],
-      "doi": "10.1172/JCI204965",
-      "summaries": {
-        "en": "Study in head and neck cancer models shows tumor-induced sensory nerve hyperactivity promotes immunosuppression. CGRP blockade—via genetic knockout or high-dose psilocybin—reduced tumor growth when combined with radioimmunotherapy by decreasing regulatory T cells. Psilocybin increased circulating serotonin and enhanced antitumor immunity. Findings suggest targeting neurogenic inflammation may improve solid tumor treatment.",
-        "sv": "Studie i huvud- och halscancermodeller visar att tumörinducerad nervöverexcitabilitet främjar immunsuppression. CGRP-blockad—via genetisk knockout eller höga dos psilocybin—minskade tumörtillväxt kombinerat med radioimmunterapi genom att minska regulatoriska T-celler. Psilocybin ökade cirkulerande serotonin och förbättrade antitumörimunitet. Resultaten tyder på att målning av neuroinflammation kan förbättra behandlingen av solida tumörer.",
-        "no": "Studie i hode- og halskreftrmodeller viser at tumorinducert nervøs hypereksitabilitet fremmer immunsuppresjon. CGRP-blokkade—via genetisk knockout eller høye doser psilocybin—reduserte tumorgang kombinert med radioimmunterapi ved å redusere regulatoriske T-celler. Psilocybin økte sirkulerende serotonin og forbedret antitumor-immunitet. Funnene tyder på at målretting av neuroinflammasjon kan forbedre behandlingen av solide tumorer.",
-        "da": "Studie i hoved- og halskræftmodeller viser, at tumorinduceret nervøs hypereksitabilitet fremmer immunsuppression. CGRP-blokade—via genetisk knockout eller høje doser psilocybin—reducerede tumorvækst kombineret med radioimmunterapi ved at reducere regulatoriske T-celler. Psilocybin øgede cirkulerende serotonin og forbedrede anti-tumor-immunitet. Funnene tyder på, at målretning af neuroinflammation kan forbedre behandlingen af solide tumorer.",
-        "fi": "Pää- ja kaulavärinäytettävissä malleissa tutkimus osoittaa tumorin aiheuttaman hermojännityksen edistävän immunosuppressiota. CGRP-esto—geneettisin poistoin tai suurin psilosybiiniannoksin—vähensi tumorin kasvua yhdistettynä radioimmunotherapiaan vähentämällä sääteleviä T-soluja. Psilosybiini lisäsi kiertävää serotoniinia ja paransi anti-tuumori-immuniteettia. Tulokset viittaavat siihen, että neuroinflamaation kohdentaminen voi parantaa kiinteiden kasvainten hoitoa.",
-        "is": "Rannsókn á höfuð- og hálskrabbameinsöðum sýnir að krabbameinsskipt taugaofnæmi stuðlar að ónæmisþvingun. CGRP-blokkun—með erfðalegri óvirkjun eða há skammta psilosýbín—minnkaði vöxt krabbameins ásamt geislun-ónæmismeðferð með því að minnka stjórnandi T-frumur. Psilosýbín jók blóðflæðandi serótonín og bætti mótstöðu gegn krabbameilri. Niðurstöður benda til þess að miðun neuroflóru geti bætt meðferð á óseiglum æxlum.",
-        "et": "Pea- ja kaelavähi mudelites tehtud uuring näitab tuumori põhjustatud närvi ülereageerivust immunosupressiooni edendavat. CGRP blokeerimise—geeniline välja lülitamine või kõrged psilosübiini doosid—tugevdas radioimmunteraapiaga kasutades tuumori kasvu vähendades regulatoorseid T-rakke. Psilosübiini suurendas tsirkuleeruvat serotooniini ja parandas antituumoraalset immuunsust. Leitud tulemused viitavad neuroinflammasiooni sihtimisele kui võimalikule ravile tahkete kasvainite puhul.",
-        "lv": "Galvas un kakla vēža modeļos veiktajā pētījumā parādīts, ka audzēja izraisīta nervu pārkarsība sekmē imūnsupresiju. CGRP bloķēšana—ar ģenētiskas nokošanas vai augstu psilocibīna devu palīdzību—samazināja audzēja augšanu, kombinējot ar radioimūnterapiju, samazinot regulatoros T šūnas. Psilocibīns paaugstināja cirkulējošo serotonīnu un uzlaboja pretaudzēju imunitāti. Konstatētie rezultāti liecina, ka neiroinflammācijas mērķēšana var uzlabot cieto audzēju ārstēšanu.",
-        "lt": "Galvos ir kaklo vėžio modeliuose atliktas tyrimas rodo, kad tumorių sukelta nervų hipereksitabilumas skatina imunosupresiją. CGRP blokada—genetinio išjungimo ar didelių psilocibino dozių būdu—sumažino naviko augimą, derinant su radioimuniterapija, sumažinant reguliacinius T ląstelius. Psilocibinas padidino cirkuliuojančią serotonino ir pagerinęs priešnavikiniu imunitetą. Rezultatai rodo, kad neuroinflammacijos tiblrinimas gali pagerinti kietųjų navikų gydymą."
-      },
-      "notable": false,
-      "notable_reasons": null,
-      "relevance_score": 3,
-      "study_type": "preclinical",
-      "substances": [
-        "psilocybin"
       ],
       "added_at": "2026-11-20T15:40:00.448250+00:00"
     }

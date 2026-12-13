@@ -1,6 +1,26 @@
 {
   "items": [
     {
+      "title": "JNJ-46356479 treatment in adolescence increased Bcl-2 levels in adulthood in a postnatal ketamine-induced mouse model of schizophrenia.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43178392/",
+      "source": "PubMed",
+      "date": "2026-11-27",
+      "authors": [
+        "Olivares-Berjaga David",
+        "Martínez-Pinteño Albert",
+        "Rodríguez Natalia"
+      ],
+      "doi": "10.3389/fphar.2026.1985595",
+      "summary_en": "A mouse model study examined how JNJ-46356479, an mGluR2 positive allosteric modulator, affects brain apoptosis pathways in schizophrenia-like conditions. Neonatal ketamine exposure decreased Bcl-2 levels in prefrontal cortex and hippocampus; adolescent JNJ treatment restored these levels, whereas clozapine did not. Microarray analysis of 155 apoptosis genes showed no significant transcriptomic changes after multiple-testing correction, suggesting Bcl-2 protein changes may operate independently of broad genetic expression shifts.",
+      "notable": false,
+      "notable_reason": null,
+      "study_type": "preclinical",
+      "substances": [
+        "ketamine"
+      ],
+      "added_at": "2026-12-13T22:01:24.096839+00:00"
+    },
+    {
       "title": "Therapeutic potential of psilocybin in obsessive-compulsive disorder: a systematic review of clinical evidence.",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43173308/",
       "source": "PubMed",

@@ -1,6 +1,63 @@
 {
   "items": [
     {
+      "title": "DMT vs. LSD: Short- and long-acting psychedelics share a core phenomenology but differ in meaning, insight, and joy.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43181209/",
+      "source": "PubMed",
+      "date": "2026-12-09",
+      "authors": [
+        "Wießner Isabel",
+        "Falchi-Carvalho Marcelo",
+        "Palhano-Fontes Fernanda"
+      ],
+      "doi": "10.1016/j.psychres.2026.117692",
+      "summary_en": "DMT vs. LSD: Short- and long-acting psychedelics share a core phenomenology but differ in meaning, insight, and joy.",
+      "notable": true,
+      "notable_reason": "First systematic direct comparison of DMT and LSD subjective effects using parallel RCT designs with validated measures (ASC, MEQ, ASI-S); addresses gap in psychedelic neuroscience literature.",
+      "study_type": "rct",
+      "substances": [
+        "lsd",
+        "other"
+      ],
+      "added_at": "2026-12-15T02:22:53.162886+00:00"
+    },
+    {
+      "title": "Psilocybin for obsessive-compulsive disorder: a systematic review and exploratory meta-analysis.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43181125/",
+      "source": "PubMed",
+      "date": "2026-12-13",
+      "authors": [
+        "Erdogan Nilgun Oktar",
+        "Tumkaya Selim",
+        "Yucens Bengu"
+      ],
+      "doi": "10.1016/j.euroneuro.2026.113929",
+      "summary_en": "Systematic review of four clinical studies (71 participants) examining psilocybin for treatment-resistant OCD. Meta-analysis of two randomised trials showed greater Y-BOCS symptom reduction with psilocybin versus comparators at one week, but results became non-significant using robust statistical methods, reflecting high uncertainty from limited data. OCD symptoms improved within 24 hours to one week. Long-term outcomes and dose-response relationships remain unclear.",
+      "notable": false,
+      "notable_reason": null,
+      "study_type": "review",
+      "substances": [
+        "psilocybin"
+      ],
+      "added_at": "2026-12-15T02:22:53.162886+00:00"
+    },
+    {
+      "title": "Podcast: Lilly’s DMT Candidate Delivers in Phase 2, AbbVie Doubles Down on Bretisilocin, and DEA Finalises Its Telemedicine Rule",
+      "url": "https://psychedelicalpha.com/news/lillys-dmt-candidate-delivers-in-phase-2-abbvie-doubles-down-on-bretisilocin-and-dea-finalises-its-telemedicine-rule/",
+      "source": "Psychedelic Alpha",
+      "date": "2026-12-14",
+      "authors": [],
+      "doi": "",
+      "summary_en": "Podcast covering three major developments in psychedelic medicine: Eli Lilly's DMT-based candidate showed positive Phase 2 results, AbbVie is expanding its bretisilocin program, and the US DEA has finalized regulations on telemedicine for psychedelic-assisted treatments.",
+      "notable": true,
+      "notable_reason": "Phase 2 trial results for a novel psychedelic candidate (DMT) and DEA regulatory decision on telemedicine, both significant for the field.",
+      "study_type": "other",
+      "substances": [
+        "other"
+      ],
+      "added_at": "2026-12-15T02:22:53.162886+00:00"
+    },
+    {
       "title": "JNJ-46356479 treatment in adolescence increased Bcl-2 levels in adulthood in a postnatal ketamine-induced mouse model of schizophrenia.",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43178392/",
       "source": "PubMed",

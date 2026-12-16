@@ -1,6 +1,67 @@
 {
   "items": [
     {
+      "title": "Confounded or Compounded? Psychiatric History, Polysubstance Use, and Hallucinogen-Psychosis Risk.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43190737/",
+      "source": "PubMed",
+      "date": "2026-12-02",
+      "authors": [
+        "Forster Ryan",
+        "Caufaglione Johanna"
+      ],
+      "doi": "10.4088/JCP.26lr16750",
+      "summary_en": "Study examining the relationship between psychiatric history, polysubstance use, and psychosis risk associated with hallucinogens. The research investigates whether psychiatric conditions and concurrent drug use confound or compound the risk of psychosis-like experiences following hallucinogen use.",
+      "notable": false,
+      "notable_reason": null,
+      "study_type": "observational",
+      "substances": [
+        "psilocybin",
+        "lsd",
+        "mescaline",
+        "other"
+      ],
+      "added_at": "2026-12-16T02:30:24.574248+00:00"
+    },
+    {
+      "title": "From psychoanalysis to psychoplastogens: The intellectual legacy and future of research at The Menninger Clinic.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43191511/",
+      "source": "PubMed",
+      "date": "2026",
+      "authors": [
+        "Averill Lynnette A"
+      ],
+      "doi": "10.1521/bumc.2026.90.4.353",
+      "summary_en": "The Menninger Clinic's century-long history integrates clinical practice, education, and research. This review traces its evolution from psychoanalytic origins to current leadership in translational neuroscience, suicide prevention, neuromodulation, and psychoplastogens. The institution's research remains grounded in clinical populations, emphasizing continuous evaluation and refinement of treatments through systematic inquiry.",
+      "notable": false,
+      "notable_reason": null,
+      "study_type": "review",
+      "substances": [
+        "other"
+      ],
+      "added_at": "2026-12-16T02:30:24.574248+00:00"
+    },
+    {
+      "title": "Beyond Small Steps: The Need for More Robust Data on Hallucinogens and Psychosis-Reply to Forster and Caufaglione.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43190736/",
+      "source": "PubMed",
+      "date": "2026-12-02",
+      "authors": [
+        "Xu Kevin Y",
+        "Steinle Jacob T",
+        "Grucza Richard A"
+      ],
+      "doi": "10.4088/JCP.26lr16750a",
+      "summary_en": "This reply addresses concerns about the evidence base for hallucinogens and psychosis risk. The authors argue for more rigorous, large-scale studies beyond preliminary findings to better understand the relationship between classical psychedelics and psychotic outcomes in vulnerable populations.",
+      "notable": false,
+      "notable_reason": null,
+      "study_type": "other",
+      "substances": [
+        "psilocybin",
+        "other"
+      ],
+      "added_at": "2026-12-16T02:30:24.574248+00:00"
+    },
+    {
       "title": "DMT vs. LSD: Short- and long-acting psychedelics share a core phenomenology but differ in meaning, insight, and joy.",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43181209/",
       "source": "PubMed",

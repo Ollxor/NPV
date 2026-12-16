@@ -1,7 +1,69 @@
 {
-  "date": "2026-12-15",
-  "cached_at": "2026-12-15T00:28:07.748752+00:00",
+  "date": "2026-12-16",
+  "cached_at": "2026-12-16T01:53:55.617530+00:00",
   "articles": [
+    {
+      "title": "From psychoanalysis to psychoplastogens: The intellectual legacy and future of research at The Menninger Clinic.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43191511/",
+      "source": "PubMed",
+      "abstract": "For more than a century, The Menninger Clinic has served as a rare example of research-embedded psychiatric care, integrating clinical practice, education, and scientific inquiry within a unified institutional mission. This invited review traces the evolution of Menninger's research enterprise from its psychoanalytic origins in Topeka, Kansas, to its current leadership in translational neuroscience, suicide prevention, neuromodulation, and psychoplastogenic medicine. Across eras, Menninger's research has remained grounded in real-world clinical populations and guided by the conviction that treatment must be continuously evaluated, refined, and improved through systematic inquiry. By weaving together selected contributions from key investigators and programs, this review highlights how Menninger's enduring commitment to whole-person psychiatry has generated a coherent intellectual lineage that continues to shape innovation in mental health care and inform its future directions.",
+      "date": "2026",
+      "authors": [
+        "Averill Lynnette A"
+      ],
+      "doi": "10.1521/bumc.2026.90.4.353"
+    },
+    {
+      "title": "Confounded or Compounded? Psychiatric History, Polysubstance Use, and Hallucinogen-Psychosis Risk.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43190737/",
+      "source": "PubMed",
+      "abstract": "",
+      "date": "2026-12-02",
+      "authors": [
+        "Forster Ryan",
+        "Caufaglione Johanna"
+      ],
+      "doi": "10.4088/JCP.26lr16750"
+    },
+    {
+      "title": "Beyond Small Steps: The Need for More Robust Data on Hallucinogens and Psychosis-Reply to Forster and Caufaglione.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43190736/",
+      "source": "PubMed",
+      "abstract": "",
+      "date": "2026-12-02",
+      "authors": [
+        "Xu Kevin Y",
+        "Steinle Jacob T",
+        "Grucza Richard A"
+      ],
+      "doi": "10.4088/JCP.26lr16750a"
+    },
+    {
+      "title": "Clinical presentation of synthetic cannabinoid and other novel psychoactive substances use: a retrospective case series from a specialized addiction rehabilitation facility.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43189382/",
+      "source": "PubMed",
+      "abstract": "Evidence on the clinical presentation of synthetic cannabinoids (SCs) and other novel psychoactive substances (NPS) in the Middle East is limited. This study characterized the clinical, behavioural, and toxicological features of patients with SCs/NPS use presenting to Naufar Qatar's national specialized addiction rehabilitation centre. Retrospective electronic medical records review was conducted for patients at Naufar between March 2024 to October 2025 who had recent use confirmed by forensic toxicology. Data included demographics, primary substances of abuse, psychiatric and physical comorbidities, clinical and behavioural manifestations, point of care UDS findings, and confirmatory forensic toxicology results. 57 patients (mean age: 29.5) were included; 57.9% had completed secondary school to university education and 31.6% were employed. Stimulants, mainly methamphetamine (33.3%), then opioids (24.6%) and SCs (19.3%), were reported as primary substances of abuse, also reports of alcohol, cannabis and sedative hypnotics use. Psychiatric comorbidities were diagnosed in 54% of patients, predominantly anxiety, almost all patients recived an antidepressants and/or antipsychotics for psychiatric indications or sleep aid. Physical comorbidities were present in 84% mostly vitamin D deficiency, hypertension and asthma. 60 point-of-care UDS were negative for SCs/NPS. However, confirmatory forensic toxicology detected SCs including 5F-ADB [5F MDMB PINACA/5F ADB PINACA] (n=15), ADB-4en- PINACA (n=21), MDMB-4en-PINACA (n=24), MDMB-INACA (n=6), MDMB-BUTINACA (n=1), as well as the piperazine stimulant mCPP (n=11) and the psychedelic amphetamine analogue DFMDA (n=1). During intoxication/early withdrawal patients commonly exhibited psychiatrically; blunted cognition, paranoid ideation, hallucinations, mood instability, restricted affect and insomnia with day fatigue, with avoidant behaviour, poor participation, and reluctance towards medical evaluation or UDS. Somatically: ocular hyperaemia, eyelid heaviness/intermittent ptosis, pharyngodynia, nausea, vomiting, dyspepsia, elevated blood pressure and tachycardia, misattributed to viral infection or cardiovascular conditions. Severe cravings were reported post-withdrawal. Clinical and behavioural profile of SCs/NPS as 5F-ADB, ADB-4en- PINACA, MDMB-4en-PINACA and m-CPP use underscores a critical diagnostic gap, whereby routine point of care UDS failed, SCs were later identified by forensic toxicology. There is need for enhanced toxicological diagnostics capabilities and targeted clinical training of addiction and emergency care clinicians across the GCC to manage SCs/NPS use risk.",
+      "date": "2026-11-30",
+      "authors": [
+        "Kamal Rama",
+        "Ali Eied",
+        "Khelifi Safa"
+      ],
+      "doi": "10.3389/fpsyt.2026.1952111"
+    },
+    {
+      "title": "Patterns of substance use among medical students and physician assistant students in Florida.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43187535/",
+      "source": "PubMed",
+      "abstract": "",
+      "date": "2026-12-14",
+      "authors": [
+        "Araujo Cristiana N P",
+        "O'Neill Molly E",
+        "Lewis Ben"
+      ],
+      "doi": "10.1080/07448481.2026.2768882"
+    },
     {
       "title": "DMT vs. LSD: Short- and long-acting psychedelics share a core phenomenology but differ in meaning, insight, and joy.",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43181209/",
@@ -191,69 +253,6 @@
         "Kwok Lauren A"
       ],
       "doi": "10.1055/a-3014-3905"
-    },
-    {
-      "title": "Should psychedelic clinical trials seek to minimise expectancy effects?",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43157940/",
-      "source": "PubMed",
-      "abstract": "Pre-treatment expectancy and other contextual factors have sometimes been viewed as sources of bias in psychedelic clinical trials. We contend that this assumption is mistaken because of the unique neuropsychological effects of 5-HT",
-      "date": "2026-12-09",
-      "authors": [
-        "Bender David A",
-        "Carhart-Harris Robin L",
-        "Hartogsohn Ido"
-      ],
-      "doi": "10.1192/bjp.2026.10899"
-    },
-    {
-      "title": "Navigating the Complexities of Treatment-Resistant Depression in Late Life.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43156396/",
-      "source": "PubMed",
-      "abstract": "Late-life depression is a common, disabling condition associated with functional decline, cognitive impairment, and increased mortality in older adults. A substantial subset of patients do not respond to standard antidepressant treatments, resulting in treatment-resistant late-life depression (TRLLD), typically defined as insufficient response to at least two adequate antidepressant trials. Comorbid medical conditions, polypharmacy, and age-related physiological changes that influence treatment tolerability and response make the management of TRLLD particularly challenging. However, in the past several years there has been a significant evolution of evidence regarding interventions in TRLLD. The authors summarize the epidemiology, clinical characteristics, and risk factors associated with TRLLD and outline evidence-based management strategies. Approaches include optimization of antidepressant therapy, pharmacologic augmentation, and interventional treatments such as electroconvulsive therapy, transcranial magnetic stimulation, and ketamine-based therapies. Psychosocial interventions and collaborative care models also are considered. Finally, emerging research into biological heterogeneity-including pharmacogenetics, neuroimaging, and aging-related mechanisms-may support the development of more personalized treatment strategies for TRLLD.",
-      "date": "2026-10-08",
-      "authors": [
-        "Cross Carolina B",
-        "Hristidis Vasilis C",
-        "Lenze Eric J"
-      ],
-      "doi": "10.1176/appi.focus.20260010"
-    },
-    {
-      "title": "Concerns Over Psychedelic Trials: Suppressed Placebo Response and Lack of Patient Improvement.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43155468/",
-      "source": "PubMed",
-      "abstract": "",
-      "date": "2026-12-09",
-      "authors": [
-        "Szigeti Balázs",
-        "Woolley Josh"
-      ],
-      "doi": "10.1176/appi.ajp.20260482"
-    },
-    {
-      "title": "Overview on Psychedelics: Efficacy and Underlying Mechanisms.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43155467/",
-      "source": "PubMed",
-      "abstract": "There is a resurgence of interest surrounding the potential use of psychedelics and psychedelic-like medications for the treatment of psychiatric disorders. Early observations dating back to the 1940s suggested that drugs such as ibogaine, psilocybin, and LSD may have utility in mental health care. However, this line of investigation was halted in 1970 with the passage of the Controlled Substances Act. For over 20 years, there was a near complete moratorium on human psychedelic research, until restrictions were slowly withdrawn through the 1990s and increasing funding opportunities became available. Since then, the interest and enthusiasm surrounding the use of psychiatric drugs in psychiatry has been accelerating at rapid pace. Over the past few months alone, pivotal phase 3 trials have been reporting on a regular basis, psychedelic-related National Institutes of Health funding opportunities have been announced, the U.S. Food and Drug Administration has issued guidance on the conduct of clinical trials in the field, and an executive order has been issued related to the development of psychedelic-like treatments. This review provides a broad overview of the psychedelic and psychedelic-like treatments currently under development for psychiatric indications. The topics discussed include purported mechanisms of action, clinical trials completed to date, the complexity surrounding interpretation of the psychedelic trial data, and challenges to potential future implementation in clinical practice. This up-to-date overview exploring the potential utility of psychedelic-like drugs in the treatment of psychiatric disorders presents current perspectives on the drugs’ mechanisms of action alongside a high-level review of the rapidly accumulating clinical trial data. The complexities associated with the interpretation of these studies’ results and the challenges that will need to be addressed before the treatments could be widely implemented into clinical practice are further highlighted.",
-      "date": "2026-12-09",
-      "authors": [
-        "Jefferson Sarah J",
-        "Sanacora Gerard"
-      ],
-      "doi": "10.1176/appi.ajp.20260961"
-    },
-    {
-      "title": "Progress in understanding disease mechanisms in pediatric acute-onset neuropsychiatric syndrome: A systematic review.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43154434/",
-      "source": "PubMed",
-      "abstract": "Recent research has advanced the understanding of Pediatric Acute-onset Neuropsychiatric Syndrome (PANS) and Pediatric Autoimmune Neuropsychiatric Disorder Associated with Streptococcal infection (PANDAS). New data is beginning to clarify disease incidence and clinical course while shedding light on disease predisposition and pathophysiology. Converging lines of evidence, including animal studies, show how multifaceted immune activation and dysregulation may follow infection. Data from humans, including studies on brain imaging, polysomnography, and neurologic exam changes provide support for neuroinflammation and dysfunction. Additionally, low-grade systemic immune activation is often present, with a complex, heterogeneous interplay of lymphocytes, T cells, monocytes, and cytokines and genomic, epigenomic, and metabolomic processes. Followed longitudinally, a substantial subset of children with PANS develop additional rheumatological findings and immune-mediated conditions, further supporting a role for immune dysregulation. Studies of responses to immune modulation help provide mechanistic clues. Growing understanding of clinical and pathogenic overlap of PANS with other psychiatric and neurodevelopmental syndromes offers an opportunity for insight into a broad range of neurobehavioral conditions. However, existing reviews do not systematically cover the full breadth of burgeoning research in recent years. For researchers and clinicians, prior reviews do not identify areas with the greatest need for investigation and potential implications for patient care. This paper provides a comprehensive, systematic overview of recent advances, with an emphasis on pathogenesis, aiming to provide a working framework for future investigation and current clinical care.",
-      "date": "2026-12-08",
-      "authors": [
-        "Tang Angela W",
-        "He Jiaxin J",
-        "Gauch Abigail"
-      ],
-      "doi": "10.1016/j.nbd.2026.107713"
     },
     {
       "title": "Podcast: Lilly’s DMT Candidate Delivers in Phase 2, AbbVie Doubles Down on Bretisilocin, and DEA Finalises Its Telemedicine Rule",
@@ -570,7 +569,7 @@
       "url": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2018-004480-31/CZ",
       "source": "EU Clinical Trials Register",
       "abstract": "",
-      "date": "2026-12-15",
+      "date": "2026-12-16",
       "authors": [],
       "doi": ""
     },
@@ -579,7 +578,7 @@
       "url": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2020-005037-32/CZ",
       "source": "EU Clinical Trials Register",
       "abstract": "",
-      "date": "2026-12-15",
+      "date": "2026-12-16",
       "authors": [],
       "doi": ""
     },
@@ -588,7 +587,7 @@
       "url": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2021-002909-10/NL",
       "source": "EU Clinical Trials Register",
       "abstract": "",
-      "date": "2026-12-15",
+      "date": "2026-12-16",
       "authors": [],
       "doi": ""
     },
@@ -597,7 +596,7 @@
       "url": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2015-000550-37/NL",
       "source": "EU Clinical Trials Register",
       "abstract": "",
-      "date": "2026-12-15",
+      "date": "2026-12-16",
       "authors": [],
       "doi": ""
     },
@@ -606,7 +605,7 @@
       "url": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2021-000041-40/NL",
       "source": "EU Clinical Trials Register",
       "abstract": "",
-      "date": "2026-12-15",
+      "date": "2026-12-16",
       "authors": [],
       "doi": ""
     },
@@ -615,7 +614,7 @@
       "url": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2020-000829-55/DK",
       "source": "EU Clinical Trials Register",
       "abstract": "",
-      "date": "2026-12-15",
+      "date": "2026-12-16",
       "authors": [],
       "doi": ""
     },
@@ -624,7 +623,7 @@
       "url": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2020-002790-94/SE",
       "source": "EU Clinical Trials Register",
       "abstract": "",
-      "date": "2026-12-15",
+      "date": "2026-12-16",
       "authors": [],
       "doi": ""
     },
@@ -633,7 +632,7 @@
       "url": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2021-006200-33/FI",
       "source": "EU Clinical Trials Register",
       "abstract": "",
-      "date": "2026-12-15",
+      "date": "2026-12-16",
       "authors": [],
       "doi": ""
     },
@@ -642,7 +641,7 @@
       "url": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2019-004812-73/NL",
       "source": "EU Clinical Trials Register",
       "abstract": "",
-      "date": "2026-12-15",
+      "date": "2026-12-16",
       "authors": [],
       "doi": ""
     },
@@ -651,7 +650,7 @@
       "url": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2022-002369-14/BE",
       "source": "EU Clinical Trials Register",
       "abstract": "",
-      "date": "2026-12-15",
+      "date": "2026-12-16",
       "authors": [],
       "doi": ""
     },

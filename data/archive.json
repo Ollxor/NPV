@@ -1,6 +1,165 @@
 {
   "items": [
     {
+      "title": "First-in-human safety, pharmacokinetics, and pharmacodynamics of MSD-001 (5-MeO-MiPT), an oral tryptamine psychedelic, in healthy adults.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43200570/",
+      "source": "PubMed",
+      "date": "2026-12-16",
+      "authors": [
+        "Krol Fas J",
+        "Jacobs Gabriel E",
+        "Borghans Laura G J M"
+      ],
+      "doi": "10.1177/02698811261510977",
+      "summary_en": "First-in-human safety, pharmacokinetics, and pharmacodynamics of MSD-001 (5-MeO-MiPT), an oral tryptamine psychedelic, in healthy adults.",
+      "notable": true,
+      "notable_reason": "First-in-human study for a novel psychedelic compound (5-MeO-MiPT/MSD-001) with randomized, double-blind, placebo-controlled design and systematic CYP2D6 phenotyping.",
+      "study_type": "rct",
+      "substances": [
+        "other"
+      ],
+      "added_at": "2026-12-17T13:36:09.586614+00:00"
+    },
+    {
+      "title": "Rapid-acting and neuromodulatory interventions for treatment-resistant OCD: clinical implications in stress reduction.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43199415/",
+      "source": "PubMed",
+      "date": "2026-09-28",
+      "authors": [
+        "Saelens Johan",
+        "Stadler Franziska",
+        "Forschauer Victoria"
+      ],
+      "doi": "10.1038/s41398-026-04480-x",
+      "summary_en": "This narrative review examines rapid-acting and neuromodulatory treatments for treatment-resistant OCD, including ketamine and psilocybin alongside rTMS and DBS. As many OCD patients fail to respond to SSRIs or CBT, these novel approaches show promise, though clinical trial results remain mixed with limited evidence on repeated dosing. The review highlights stress-related mechanisms involving neuroinflammation and HPA axis dysregulation as potential treatment targets.",
+      "notable": false,
+      "notable_reason": null,
+      "study_type": "review",
+      "substances": [
+        "ketamine",
+        "psilocybin"
+      ],
+      "added_at": "2026-12-17T13:36:09.586614+00:00"
+    },
+    {
+      "title": "The Italian paradox: intranasal esketamine for treatment-resistant depression as a marker of territorial inequity in mental‑health innovation across health systems.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43197092/",
+      "source": "PubMed",
+      "date": "2026-12-16",
+      "authors": [
+        "Martiadis Vassilis"
+      ],
+      "doi": "10.1007/s00127-026-03268-0",
+      "summary_en": "Italian study examines regional disparities in access to intranasal esketamine for treatment-resistant depression, revealing how health system inequities affect innovation adoption across territories.",
+      "notable": false,
+      "notable_reason": null,
+      "study_type": "other",
+      "substances": [
+        "ketamine"
+      ],
+      "added_at": "2026-12-17T13:36:09.586614+00:00"
+    },
+    {
+      "title": "Subanesthetic nitrous oxide alters large-scale network organization and insula connectivity during visual stimulation.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43193559/",
+      "source": "PubMed",
+      "date": "2026-08-31",
+      "authors": [
+        "Pouyan Niloufar",
+        "Kaplan Chelsea M",
+        "Larkin Tony E"
+      ],
+      "doi": "10.1038/s42003-026-10838-0",
+      "summary_en": "Subanesthetic nitrous oxide alters large-scale network organization and insula connectivity during visual stimulation.",
+      "notable": false,
+      "notable_reason": null,
+      "study_type": "observational",
+      "substances": [
+        "other"
+      ],
+      "added_at": "2026-12-17T13:36:09.586614+00:00"
+    },
+    {
+      "title": "Psilocybin-Assisted Early Palliative Care for Demoralization and Chronic Pain: An Open-Label Pilot Feasibility Study.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43193129/",
+      "source": "PubMed",
+      "date": "2026-12-15",
+      "authors": [
+        "Zarrabi Ali John",
+        "Mletzko Tanja",
+        "Grant George H"
+      ],
+      "doi": "10.1177/10966218261514184",
+      "summary_en": "Open-label pilot study (n=10) examined psilocybin-assisted therapy (PAT) integrated with multidisciplinary palliative care for cancer patients with demoralization and chronic pain. Participants received a single 25 mg oral psilocybin dose with psychological and spiritual support. The intervention showed safety with no serious adverse events, high feasibility, and complete acceptability. 70% rated it among life's most meaningful experiences; 60% found it spiritually significant.",
+      "notable": false,
+      "notable_reason": null,
+      "study_type": "case_report",
+      "substances": [
+        "psilocybin"
+      ],
+      "added_at": "2026-12-17T13:36:09.586614+00:00"
+    },
+    {
+      "title": "Efficacy and safety of racemic ketamine for treatment-resistant depression: A systematic review and meta-analysis.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43192446/",
+      "source": "PubMed",
+      "date": "2026-12-10",
+      "authors": [
+        "Adebowale Akinade",
+        "Olarewaju Ayodeji",
+        "Odutola Peter"
+      ],
+      "doi": "10.1016/j.jpsychires.2026.12.017",
+      "summary_en": "Efficacy and safety of racemic ketamine for treatment-resistant depression: A systematic review and meta-analysis.",
+      "notable": true,
+      "notable_reason": "Meta-analysis synthesizing multiple RCTs with rigorous methodology (GRADE, RoB 2 assessment) on a clinically important indication; represents state-of-evidence summary for ketamine in TRD.",
+      "study_type": "review",
+      "substances": [
+        "ketamine"
+      ],
+      "added_at": "2026-12-17T13:36:09.586614+00:00"
+    },
+    {
+      "title": "Correlation of hydroxynorketamine levels with depressive symptom improvement during repeated ketamine infusions: An exploratory secondary analysis of an open-label trial.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43195361/",
+      "source": "PubMed",
+      "date": "2026-12-14",
+      "authors": [
+        "Kitada Shinto",
+        "Setoyama Daiki",
+        "Kato Takahiro A"
+      ],
+      "doi": "10.1002/pcn5.70466",
+      "summary_en": "Secondary analysis of 30 treatment-resistant depression patients receiving four ketamine infusions (0.5 mg/kg) examined whether plasma hydroxynorketamine (HNK) levels correlate with symptom improvement. While depressive symptoms improved significantly on the QIDS-SR scale, HNK concentrations showed no significant correlation with treatment response, suggesting other mechanisms may mediate ketamine's antidepressant effects.",
+      "notable": false,
+      "notable_reason": null,
+      "study_type": "observational",
+      "substances": [
+        "ketamine"
+      ],
+      "added_at": "2026-12-17T13:36:09.586614+00:00"
+    },
+    {
+      "title": "Can off-the-shelf sentiment models characterise ME/CFS forum discourse on psychoactive substances? An audited, stance-aware natural language processing study.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43192888/",
+      "source": "PubMed",
+      "date": "2026-12-15",
+      "authors": [
+        "Kujawski Sławomir",
+        "Kujawska Agnieszka",
+        "Świeczkowski Damian"
+      ],
+      "doi": "10.1016/j.pnpbp.2026.112052",
+      "summary_en": "Study audits whether standard sentiment analysis models can accurately characterize online forum discussions of psychoactive substances by ME/CFS patients seeking off-label treatments. Researchers analyzed 108 forum pages from two sites using DuckDuckGo searches, identifying 46 classifiable threads with 165 drug-symptom phrases. Sentiment polarity was computed using VADER, DistilBERT, and Twitter-RoBERTa models, with statistical analysis via Kruskal-Wallis tests on thread medians.",
+      "notable": false,
+      "notable_reason": null,
+      "study_type": "qualitative",
+      "substances": [
+        "other"
+      ],
+      "added_at": "2026-12-17T13:36:09.586614+00:00"
+    },
+    {
       "title": "Confounded or Compounded? Psychiatric History, Polysubstance Use, and Hallucinogen-Psychosis Risk.",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43190737/",
       "source": "PubMed",

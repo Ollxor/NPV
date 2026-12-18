@@ -3,13 +3,13 @@
     "PubMed": {
       "error_streak": 0,
       "zero_streak": 0,
-      "last_ok": "2026-12-17",
+      "last_ok": "2026-12-18",
       "alerted": false,
       "last_error": ""
     },
     "Semantic Scholar": {
       "error_streak": 0,
-      "zero_streak": 165,
+      "zero_streak": 166,
       "last_ok": "",
       "alerted": false,
       "last_error": ""
@@ -17,38 +17,38 @@
     "Psychedelic Alpha": {
       "error_streak": 0,
       "zero_streak": 0,
-      "last_ok": "2026-12-17",
+      "last_ok": "2026-12-18",
       "alerted": false,
       "last_error": ""
     },
     "DiVA": {
       "error_streak": 0,
       "zero_streak": 0,
-      "last_ok": "2026-12-17",
+      "last_ok": "2026-12-18",
       "alerted": false,
       "last_error": ""
     },
     "Europe PMC": {
-      "error_streak": 1,
-      "zero_streak": 1,
-      "last_ok": "2026-12-16",
+      "error_streak": 0,
+      "zero_streak": 0,
+      "last_ok": "2026-12-18",
       "alerted": false,
-      "last_error": "503 Server Error: Service Temporarily Unavailable for url: https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=psilocybin+OR+psychedelic+OR+MDMA+OR+ayahuasca+OR+ketamine&resultType=core&pageSize=10&format=json&sort=P_PDATE_D%20desc"
+      "last_error": ""
     },
     "EU Clinical Trials Register": {
       "error_streak": 0,
       "zero_streak": 0,
-      "last_ok": "2026-12-17",
+      "last_ok": "2026-12-18",
       "alerted": false,
       "last_error": ""
     },
     "OpenAIRE": {
       "error_streak": 0,
       "zero_streak": 0,
-      "last_ok": "2026-12-17",
+      "last_ok": "2026-12-18",
       "alerted": false,
       "last_error": ""
     }
   },
-  "last_updated": "2026-12-17T12:20:40.340478+00:00"
+  "last_updated": "2026-12-18T11:57:49.758505+00:00"
 }

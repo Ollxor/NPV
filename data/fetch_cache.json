@@ -1,7 +1,46 @@
 {
-  "date": "2026-12-17",
-  "cached_at": "2026-12-17T12:20:40.340985+00:00",
+  "date": "2026-12-18",
+  "cached_at": "2026-12-18T11:57:49.758848+00:00",
   "articles": [
+    {
+      "title": "Prior ayahuasca experience is associated with improved mental health: observational data from ritualistic settings.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43206512/",
+      "source": "PubMed",
+      "abstract": "This observational survey study investigated the relationship between prior ayahuasca experience and mental health and mindset outcomes. Participants planning to attend an ayahuasca ceremony completed a survey before their upcoming ayahuasca use. Measures included substance use, depression, anxiety, stress, spiritual well-being, aberrant salience, and metaphysical beliefs. Participants were categorized into three groups according to their prior ayahuasca experience: naïve, low/moderate, and high-experience users. High-experience users reported significantly lower alcohol use, depression, stress, and anxiety, as well as higher spiritual well-being and stronger metaphysical beliefs. Aberrant salience scores were higher in both low- and high-experience groups compared to naïve users, with no differences observed between the two experienced groups. Tobacco use differences were modest, and other cognitive measures showed smaller effects. These findings suggest that greater prior experience with ayahuasca is associated with improved psychological and spiritual well-being and stronger metaphysical beliefs, with more limited effects on substance use and cognitive variables, highlighting areas for further investigation into its potential therapeutic applications.",
+      "date": "2026-09-10",
+      "authors": [
+        "Cruz Lucas V M",
+        "Longo Marcio S C",
+        "Rodrigues Rafael"
+      ],
+      "doi": "10.1038/s44184-026-00235-0"
+    },
+    {
+      "title": "Clinical guidance on psilocybin-assisted psychotherapy for depression: A rapid review and thematic analysis.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43205278/",
+      "source": "PubMed",
+      "abstract": "The medical use of psilocybin-assisted psychotherapy (PAP) for depression is rapidly evolving, with authorised prescribing and special access schemes emerging across several jurisdictions. This rapid review synthesised documents containing clinically relevant guidance in this emerging therapeutic area. Bibliographic databases and grey literature were searched using Cochrane rapid review methodology to identify documents published between 2020 and 2026 that reported guidance on the clinical application of PAP for depression. Statements were thematically analysed and mapped to the Medicine Management Pathway stages of prescribing, dispensing, administration, and monitoring, adapted to reflect the pharmaco-psychotherapeutic model. AGREE II was used to compare methodological characteristics across document types. Seven position statements, five clinical guidelines, four consensus statements, and two regulatory documents with clinical relevance from seven jurisdictions were included. Guidance on PAP for depression ranged from research-only to conditional consideration following non-response to existing treatments. Alignment with regulatory status varied. Documents included 251 practise-oriented statements, primarily focused on patient safety, clinical governance, and workforce standards. Guidance on patient selection, therapeutic models and optimal dosing lacked sufficient detail to support consistent implementation. Reporting of methodological characteristics varied, though guidelines scored higher across AGREE II domains. This is the first synthesis of guidance addressing the clinical use of PAP for depression. No included guidelines exclusively focused on PAP for depression. Findings reflect cautious optimism and a shift towards clinical consideration and implementation guidance since 2023 but remain constrained by uncertainty regarding longer-term safety and efficacy. High-quality, indication-specific clinical guidelines are needed as PAP becomes increasingly integrated into clinical care.",
+      "date": "2026-12-11",
+      "authors": [
+        "Freeburn Aimée",
+        "Bell J Simon",
+        "Hopwood Malcolm"
+      ],
+      "doi": "10.1016/j.psychres.2026.117700"
+    },
+    {
+      "title": "Maternal glucocorticoid exposure during pregnancy induces long-lasting depression-like behaviors in offspring.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43201318/",
+      "source": "PubMed",
+      "abstract": "Major depressive disorder (MDD) is a globally prevalent psychiatric disorder. Epidemiological studies have demonstrated that maternal stress during pregnancy increases the risk of depression in offspring later in life and is associated with treatment-resistant depression. However, the mechanisms by which prenatal stress influences fetal brain development and contributes to long-term vulnerability to depression remain unclear. To establish a model of prenatal glucocorticoid exposure, corticosterone (CORT) was administered to pregnant mice throughout pregnancy. Behavioral analyses were performed in offspring from adolescence to adulthood. Responsiveness to conventional antidepressants and ketamine was evaluated using the forced swim test. Molecular alterations were investigated using RNA sequencing, quantitative PCR, and monoamine analyses in fetal and adult hippocampi. Prenatal CORT exposure induced persistent depressive-like behavior, anxiety-like behavior, and reduced sociability in offspring. These behavioral abnormalities remained detectable into adulthood and were ameliorated by ketamine but not by conventional antidepressants. Maternal care and offspring growth were unaffected, suggesting that the observed phenotypes were not secondary to altered postnatal nurturing. No significant alterations in hippocampal monoamine concentrations were detected in adulthood. In contrast, expression of several purine metabolic enzymes was increased in the adult hippocampus. During fetal development, expression of growth and neurotrophic factors, including FGF2, EGF, BDNF, and their receptors, was significantly reduced. Prenatal glucocorticoid exposure induces long-lasting behavioral changes and a limited responsiveness to fluoxetine and mirtazapine in offspring. No significant changes in total hippocampal monoamine content were detected, whereas altered expression of purine metabolic enzymes and developmental growth factor-related genes was observed. The functional significance of these molecular changes and their relationship to the behavioral phenotype remain to be determined. In particular, further studies are required to determine whether alterations in purine metabolism contribute to the long-term effects of maternal glucocorticoid exposure during pregnancy.",
+      "date": "2026-12-02",
+      "authors": [
+        "Kondo Aya",
+        "Eguchi Ryota",
+        "Ikenaka Yoshinori"
+      ],
+      "doi": "10.3389/fpsyt.2026.1926490"
+    },
     {
       "title": "First-in-human safety, pharmacokinetics, and pharmacodynamics of MSD-001 (5-MeO-MiPT), an oral tryptamine psychedelic, in healthy adults.",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43200570/",
@@ -219,41 +258,22 @@
       "doi": "10.3389/fphar.2026.1985595"
     },
     {
-      "title": "Therapeutic potential of psilocybin in obsessive-compulsive disorder: a systematic review of clinical evidence.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43173308/",
-      "source": "PubMed",
-      "abstract": "Obsessive-Compulsive Disorder (OCD) is a chronic and disabling condition, with a significant proportion of patients failing to respond to standard treatments. Emerging research suggests psilocybin may offer a novel therapeutic approach. This systematic review aims to synthesize current clinical and naturalistic evidence regarding the efficacy, safety, and durability of psilocybin for OCD symptoms. A systematic literature search was conducted across major databases. A total of 11 studies, comprising randomized controlled trials, open-label trials​, survey studies​ and case reports, met the inclusion criteria and were evaluated. Key methodological parameters, interventions, outcome measures, main findings, and limitations were systematically extracted. Across controlled trials, single or repeated doses of psilocybin (ranging from low/moderate to high doses) demonstrated rapid and significant reductions in OCD symptom severity (primarily measured by the Yale-Brown Obsessive-Compulsive Scale), with notable improvements observed in compulsive behaviors. Evidence from survey studies and case reports provided additional context, showing subjective symptom relief in a portion of individuals alongside variable response trajectories and non-responders. Psilocybin was generally well-tolerated, however some severe adverse events were also reported. Current evidence indicates that psilocybin holds therapeutic potential for reducing OCD symptoms. However, existing literature is limited by small sample sizes, brief follow-up periods, and challenges in blinding. Further large-scale, placebo-controlled trials are warranted to establish optimal dosing regimens and long-term efficacy. PROSPERO registration number: CRD420261403149.",
-      "date": "2026-12-12",
-      "authors": [
-        "Owczarek Anna",
-        "Naumnik Zuzanna",
-        "Gorska Zofia"
-      ],
-      "doi": "10.1007/s00406-026-02423-7"
+      "title": "Breaking: ARPA-H Seeks to Fund Phase 3 Psychedelic Trials for Addiction, with Cost-Plus Pricing Strings Attached",
+      "url": "https://psychedelicalpha.com/news/breaking-arpa-h-seeks-to-fund-phase-3-psychedelic-trials-for-addiction-with-cost-plus-pricing-strings-attached/",
+      "source": "Psychedelic Alpha",
+      "abstract": "Today, the U.S. Advanced Research Projects Agency for Health (ARPA-H) announced ASCENT-3, a new funding opportunity that aims to accelerate Phase 3 trials and New Drug Applications (NDAs) for psychedelic-based therapies for substance use disorders (SUDs). It’s the latest in a series of funding opportunities related to psychedelics out of ARPA-H, though this one broadens […]",
+      "date": "2026-12-17",
+      "authors": [],
+      "doi": ""
     },
     {
-      "title": "When should ketamine be given again? Developing an evidence-base for redosing in bipolar depression.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43172167/",
-      "source": "PubMed",
-      "abstract": "Maintenance ketamine may extend antidepressant benefit in treatment-resistant bipolar depression, but the optimal timing of repeat infusions remains unknown. A prospective extension study highlights some promise but also some uncertainty of individualized redosing. Future trials should prospectively define relapse, weigh cumulative exposure against safety in bipolar disorder, and distinguish symptom-guided retreatment from fixed-dose continuation.",
-      "date": "2026-Dec-11",
-      "authors": [
-        "Singh Manpreet Kaur"
-      ],
-      "doi": "10.1016/j.medj.2026.101362"
-    },
-    {
-      "title": "Potential protective roles of ApoE and MANF in suicide risk: evidence from mendelian randomization and clinical evaluation.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43172007/",
-      "source": "PubMed",
-      "abstract": "Suicide is a leading cause of death worldwide, yet effective peripheral biomarkers and druggable targets are lacking. This study aimed to identify plasma proteins potentially causally associated with suicide or other intentional self-harm (SIS) using a multi-stage genetic and clinical approach. We performed two-sample Mendelian randomization (MR) using cis-pQTLs from the UKB-PPP (1975 proteins) and SIS GWAS data from FinnGen. Significant findings were examined in an independent pQTL dataset and in FinnGen release 13, and were subjected to sensitivity analyses, Bayesian colocalization, and exploratory functional enrichment. Clinical comparison was conducted in an independent cohort of healthy controls (HC) and drug-naive first-episode MDD patients with or without suicidal ideation. MR identified ApoE and MANF as protective factors against SIS (ApoE: OR=0.92, 95% CI 0.89-0.95; MANF: OR=0.55, 95% CI 0.43-0.70). Both passed colocalization (PPH4>0.92), and MANF was replicated externally (OR=0.893, 95% CI 0.808-0.986). Protein interaction analysis linked both proteins to esketamine and lithium targets, including GRIN2B. Clinically, ApoE levels were significantly lower in MDD patients with suicidal ideation than in both HC and MDD patients without suicidal ideation. MANF levels were reduced in MDD patients with suicidal ideation compared to HC, but did not significantly differ from those without suicidal ideation. This study provides genetic evidence that ApoE and MANF are associated with SIS risk. The clinical findings provide preliminary phenotypic context, supporting ApoE as a candidate peripheral marker of suicidal ideation that warrants investigation in larger cohorts.",
-      "date": "2026-12-09",
-      "authors": [
-        "Zhang Jianzhao",
-        "Dai Shilin",
-        "Song Xiaodong"
-      ],
-      "doi": "10.1016/j.psychres.2026.117693"
+      "title": "Pα+ Psychedelic Bulletin #236: AbbVie’s Bretisilocin Phase 3 Design; EMA’s Top Doc Talks Psychedelics; Does Psychedelic Experience Undermine Blinding?",
+      "url": "https://psychedelicalpha.com/news/p%ce%b1-psychedelic-bulletin-236-abbvies-bretisilocin-phase-3-design-emas-top-doc-talks-psychedelics-does-psychedelic-experience-undermine-blinding/",
+      "source": "Psychedelic Alpha",
+      "abstract": "AbbVie’s First Bretisilocin Phase 3 Is a 775-Patient Safety Study Hot on the heels of its latest Phase 2 data readout earlier this month, AbbVie has shared further information about its first Phase 3 study of bretisilocin by way of a ClinicalTrials.gov registry entry that appeared last week (NCT07979478). As we reported on the day, […]",
+      "date": "2026-12-17",
+      "authors": [],
+      "doi": ""
     },
     {
       "title": "Podcast: Lilly’s DMT Candidate Delivers in Phase 2, AbbVie Doubles Down on Bretisilocin, and DEA Finalises Its Telemedicine Rule",
@@ -321,24 +341,6 @@
     {
       "title": "Video: Launching Psychedelic Therapies: A Roundtable",
       "url": "https://psychedelicalpha.com/news/video-launching-psychedelic-therapies-a-roundtable/",
-      "source": "Psychedelic Alpha",
-      "abstract": "",
-      "date": "2026-11-26",
-      "authors": [],
-      "doi": ""
-    },
-    {
-      "title": "Video: Who Will Pay for Psychedelic Therapies, and When?",
-      "url": "https://psychedelicalpha.com/news/video-who-will-pay-for-psychedelic-therapies-and-when/",
-      "source": "Psychedelic Alpha",
-      "abstract": "",
-      "date": "2026-11-26",
-      "authors": [],
-      "doi": ""
-    },
-    {
-      "title": "Video: From FDA Approval to First Appointment",
-      "url": "https://psychedelicalpha.com/news/video-from-fda-approval-to-first-appointment/",
       "source": "Psychedelic Alpha",
       "abstract": "",
       "date": "2026-11-26",
@@ -436,11 +438,139 @@
       "doi": ""
     },
     {
+      "title": "Intranasal &lt;i&gt;Levilactobacillus brevis&lt;/i&gt; and &lt;i&gt;Ligilactobacillus salivarius&lt;/i&gt; differentially affect pulmonary bacterial burden and lung immune responses in murine &lt;i&gt;Pseudomonas aeruginosa&lt;/i&gt; pneumonia.",
+      "url": "https://doi.org/10.1016/j.crmicr.2026.100687",
+      "source": "Europe PMC",
+      "abstract": "The increasing antibiotic resistance of <i>Pseudomonas aeruginosa</i> highlights the need for alternative strategies to prevent pneumonia. We previously showed that intranasal administration of a three-strain lactobacilli blend (<i>Ligilactobacillus salivarius, Levilactobacillus brevis</i> and <i>Lacticaseibacillus paracasei</i>) 18 h before infection significantly improved survival in a murine model of <i>P. aeruginosa</i> pneumonia. Here, we investigated each strain individually using bacteriological analyses, conventional histology and imaging mass cytometry (IMC), a high-dimensional spatial imaging approach. <i>In vitro</i>, L. <i>salivarius</i> and L. <i>paracasei</i> significantly inhibited <i>P. aeruginosa</i> growth. <i>In vivo</i>, pretreatment with L. <i>salivarius</i> or <i>Lactobacillus brevis</i> was associated with an approximately 1-log reduction in pulmonary bacterial burden, although statistical significance was reached only with L. <i>salivarius</i>. The strains displayed distinct pulmonary persistence profiles: L. <i>brevis</i> remained detectable 42 h after intranasal administration, whereas L. <i>salivarius</i> was no longer detectable. Histological analysis showed fewer lung lesions in L. <i>brevis</i>-pretreated mice. IMC revealed abundant B lymphocytes in control lungs. B-cell numbers were significantly lower in PA-infected mice than in controls, whereas no significant difference was observed between controls and either pretreated group. Similarly, CD11b⁺Ly6G⁻/low myeloid cell density was higher in PA-infected mice than in controls, with no significant difference between controls and either pretreated group. These findings support further investigation of L. <i>salivarius</i> and L. <i>brevis</i> as candidates for intranasal live biotherapeutic products against <i>P. aeruginosa</i> pneumonia. Their distinct pulmonary persistence profiles and the immune-cell patterns observed warrant further study.",
+      "date": "2026-12-02",
+      "authors": [
+        "Berre RL",
+        "Paranthoën C",
+        "Hemon P"
+      ],
+      "doi": "10.1016/j.crmicr.2026.100687"
+    },
+    {
+      "title": "3D bioprinted bioactive hybrid matrix promotes full-thickness burn healing in a porcine model.",
+      "url": "https://doi.org/10.1016/j.bioactmat.2026.08.032",
+      "source": "Europe PMC",
+      "abstract": "Burn injuries remain the fourth most common injury worldwide, causing substantial morbidity and long-term impairment. Due to donor scarcity and the invasiveness of autografting, porcine extracellular matrix (ECM) presents a promising alternative for constructing stem cell-laden 3D bioprinted skin substitutes for burn wound treatment. In this study, we developed a 3D bioprinted skin substitute by combining a decellularized skin-derived bioink loaded with burn-derived mesenchymal stem cells (BDMSCs), a novel and highly potent MSC source obtained from discarded burn-excised human skin, with synthetic polymer reinforcement to promote burn wound repair. Using a multi-response design-of-experiments approach, we optimized the 3D bioprinting workflow, focusing on crucial bioprintability factors. Porcine skin was decellularized to create a dECM-based bioink, which was then used to encapsulate BDMSCs for 3D bioprinting. To ensure the construct's suitability for burn treatment, we assessed its mechanical, physicochemical, and antibacterial properties, as well as its cytotoxicity, immunogenicity, cell proliferation, migration, and cell-matrix interactions. Due to its native-like composition, the ECM-based skin substitute provides a non-cytotoxic microenvironment conducive to BDMSC adhesion, infiltration, migration, and proliferation while avoiding any immune response. In a third-degree porcine burn model, the 3D bioprinted dECM-PCL/PEG/Ag + BDMSC construct enhanced granulation tissue formation, collagen deposition, re-epithelialization, and angiogenesis while attenuating wound contraction and inflammation, as supported by histology, immunostaining, RT-qPCR, and flow cytometry. Overall, these findings demonstrate that the 3D bioprinted skin substitute promotes superior deep burn wound regeneration <i>in vivo</i>, highlighting its potential as a clinically translatable, stem cell-based skin substitute for burn patients.",
+      "date": "2026-12-04",
+      "authors": [
+        "Chogan F",
+        "Chen Y",
+        "Hutter MF"
+      ],
+      "doi": "10.1016/j.bioactmat.2026.08.032"
+    },
+    {
+      "title": "A chemically addressable polyurethane graft coordinates compartment-specific defense and regeneration for tracheal reconstruction.",
+      "url": "https://doi.org/10.1016/j.bioactmat.2026.11.006",
+      "source": "Europe PMC",
+      "abstract": "Reconstruction of segmental tracheal defects requires simultaneous restoration of luminal defense and load-bearing wall integrity, yet conventional grafts treat these requirements as spatially uniform. Here, we developed NG-PUNT, a compartmentalized bilayer electrospun graft that matches distinct bioactivities to the luminal and abluminal pathological environments. Pendant alkenes were introduced into polyurethane to create a chemically addressable platform, followed by photoinitiated thiol-ene functionalization with N-acetylcysteine (NAC) or glutathione (GSH). Sequential electrospinning generated an NAC-derived functionalized luminal layer and a GSH-derived cysteinyl-thioether-functionalized abluminal layer while preserving graft architecture and mechanics. Incubation with NAC-derived functionalized scaffolds altered mucus rheological properties. In separate assays, scaffold-conditioned preparations generated from NAC-derived functionalized scaffolds inhibited bacterial growth and biofilm accumulation and attenuated bronchial epithelial oxidative injury and apoptosis. Preparations generated from GSH-derived functionalized scaffolds attenuated macrophage oxidative and inflammatory responses and were associated with preservation of redox-responsive signaling and chondrogenic marker expression under oxidative stress. In a rabbit segmental tracheal-defect model, NG-PUNT improved survival and airway patency, reduced luminal bacterial burden and inflammation, supported repopulation of basal, ciliated and secretory epithelial phenotypes, and promoted COL II- and aggrecan-rich cartilage-matrix reconstruction. Transcriptomic profiling revealed coordinated antimicrobial, redox-responsive and chondrogenic signatures with suppression of inflammatory and chemokine-related programs. These findings support compartment-matched biofunctionalization as a strategy for coupling luminal defense with functional structural regeneration in tracheal grafts and hollow-organ regenerative implants.",
+      "date": "2026-11-13",
+      "authors": [
+        "Xu Y",
+        "Chondropoulos N",
+        "Wang Z"
+      ],
+      "doi": "10.1016/j.bioactmat.2026.11.006"
+    },
+    {
+      "title": "A let-7a-5p-engineered extracellular vesicle-laden bioactive scaffold promotes immunomodulation and regeneration of segmental tracheal defects.",
+      "url": "https://doi.org/10.1016/j.bioactmat.2026.10.008",
+      "source": "Europe PMC",
+      "abstract": "Segmental tracheal defects resulting from trauma, tumor resection, or congenital malformations pose significant challenges for reconstruction. Persistent post-injury inflammation, inadequate neovascularization, and delayed epithelial restoration contribute to the formation of granulation tissue and subsequent graft failure. In this study, we developed a bioactive tracheal scaffold for sustained local delivery of let-7a-5p-engineered extracellular vesicles (let-7a-5p-EVs) to modulate the regenerative microenvironment during tracheal repair. The scaffold was constructed by integrating a mechanically optimized polycaprolactone (PCL) framework with a 20% Pluronic F127 hydrogel, which served as a local reservoir for EV retention and sustained release. Let-7a-5p-EVs were generated from lentivirally engineered human gingiva-derived mesenchymal stem cells and showed typical EV morphology, representative EV marker expression, and efficient uptake by airway epithelial cells. In vitro, let-7a-5p-EVs enhanced airway epithelial cell migration and shifted lipopolysaccharide (LPS)-induced macrophages from a pro-inflammatory M1-like phenotype toward a reparative M2-like phenotype, accompanied by reduced inflammatory cytokine expression. In a rabbit segmental tracheal defect model, the let-7a-5p-EV-laden scaffold enhanced neovascularization, mitigated local inflammatory responses, promoted mucociliary epithelial reconstruction, and maintained airway patency. The let-7a-5p-EV scaffold improved biomechanical recovery, and increased survival rates. Transcriptomic profiling and molecular validation indicated that these effects were associated with the attenuation of nuclear factor kappa B (NF-κB)-associated inflammatory activation, as evidenced by reduced p65 phosphorylation and nuclear localization. These findings demonstrate that sustained local delivery of engineered EVs from a mechanically competent bioactive scaffold provides an effective immunomodulatory strategy for the regenerative repair of segmental tracheal defects and offers translational potential for functional airway reconstruction.",
+      "date": "2026-10-30",
+      "authors": [
+        "Liu B",
+        "Wei N",
+        "Liang L"
+      ],
+      "doi": "10.1016/j.bioactmat.2026.10.008"
+    },
+    {
+      "title": "Update on Sedation for Upper Gastrointestinal Endoscopy in Japan: Current Evidence on Remimazolam.",
+      "url": "https://doi.org/10.1002/deo2.70402",
+      "source": "Europe PMC",
+      "abstract": "Sedation is an essential component of upper gastrointestinal endoscopy because it reduces patient discomfort and anxiety while improving patient acceptance and procedural quality. In Japan, benzodiazepines such as midazolam and opioid analgesics have long been widely used in routine clinical practice; however, many of these agents historically lacked formal insurance approval for sedation during gastrointestinal endoscopy. Propofol is also a useful sedative because of its rapid onset and recovery, but its use in Japan has been limited because of concerns regarding respiratory and cardiovascular depression and the need for management by anesthesia-trained personnel. Against this background, the approval of remimazolam for sedation during gastrointestinal endoscopy in June 2025 represented a major turning point in Japanese endoscopic sedation practice. Remimazolam is an ultra-short-acting benzodiazepine rapidly metabolized by carboxylesterases and reversible with flumazenil. Japanese phase III trials demonstrated high sedation success rates and rapid recovery during upper gastrointestinal endoscopy, including in elderly patients. Compared with midazolam, remimazolam shortened awakening and ambulation times, whereas compared with propofol, it may cause fewer respiratory and cardiovascular adverse events. This review summarizes the current status of upper gastrointestinal endoscopic sedation in Japan, focusing on the clinical evidence and positioning of the newly approved ultra-short-acting benzodiazepine, remimazolam.",
+      "date": "2026-08-12",
+      "authors": [
+        "Ichijima R",
+        "Toyama M",
+        "Shishido T"
+      ],
+      "doi": "10.1002/deo2.70402"
+    },
+    {
+      "title": "Virtual reality as sensory anchoring during esketamine treatment: A mechanistic hypothesis on partially separable dissociative and antidepressant effects.",
+      "url": "https://doi.org/10.1016/j.jad.2026.122853",
+      "source": "Europe PMC",
+      "abstract": "",
+      "date": "2026-12-08",
+      "authors": [
+        "Nagamine T."
+      ],
+      "doi": "10.1016/j.jad.2026.122853"
+    },
+    {
+      "title": "3D printed Bouncy Bioglass enhances articular cartilage regeneration.",
+      "url": "https://doi.org/10.1016/j.bioactmat.2026.09.023",
+      "source": "Europe PMC",
+      "abstract": "Articular cartilage is an avascular tissue with limited intrinsic repair capacity, and untreated defects will deteriorate progressively over time. Lining the ends of bones, it plays a critical role in joint lubrication and shock absorption. Current surgical interventions, such as microfracture, typically result in the formation of mechanically inferior fibrocartilage. There remains a significant unmet clinical need for biomaterials that can support the regeneration of functional articular cartilage. We present a non-cytotoxic sol-gel hybrid scaffold, of composition silica/poly(tetrahydrofuran)/polycaprolactone (SiO<sub>2</sub>/PTHF/PCL-diCOOH), termed 'Bouncy Bioglass' to address that need. Our ovine model revealed that Bouncy Bioglass scaffolds with 250 μm channels stimulated hyaline cartilage regeneration. They outperformed scaffolds with 500 μm channel and microfracture alone, by improved integration and filling of the defect site with articular-like cartilage tissue. This tissue showed a significant increase in collagen type II and other primary components of healthy articular cartilage, compared to the tissue formed from the other two conditions. Our hybrid biomaterial, Bouncy Bioglass, enhances the regeneration of articular cartilage and may offer an 'off-the-shelf' synthetic implant option to treat localised articular defects and prevent their continued degeneration.",
+      "date": "2026-09-22",
+      "authors": [
+        "Heyraud A",
+        "Tallia F",
+        "Al-Jabri T"
+      ],
+      "doi": "10.1016/j.bioactmat.2026.09.023"
+    },
+    {
+      "title": "Murine ex vivo lung perfusion: A translational platform for mechanistic discovery and therapeutic innovation in lung transplantation.",
+      "url": "https://doi.org/10.1016/j.jhlto.2026.100738",
+      "source": "Europe PMC",
+      "abstract": "Murine ex vivo lung perfusion (EVLP) has emerged as a powerful preclinical platform for investigating donor lung injury, evaluating preservation strategies, and testing therapeutic interventions. Building on earlier isolated perfused lung (IPL) models developed to study pulmonary physiology and mechanisms of lung injury, contemporary murine EVLP systems have evolved into a versatile platform that integrates functional assessment, controlled ex vivo interventions, and transplantation-based validation. This review traces the development of EVLP from early IPL models to modern murine EVLP systems, highlighting key advances in technical implementation that have enabled increasingly controlled and translational applications. Here, we discuss the technical principles underlying cannulation strategies, circuit configuration, perfusion and ventilation strategies, pressure and flow regulation, perfusate composition, temperature control, and assessment of lung function. Furthermore, we examine the applications of murine EVLP in physiological assessment, modeling ischemia-reperfusion injury (IRI), pharmacological studies, and therapeutic intervention testing. We further address key challenges facing the field, including methodological heterogeneity, inconsistent use of IPL and EVLP terminology, limited protocol standardization, and the relatively short duration of current murine perfusion protocols. Particular emphasis is placed on future strategies to achieve prolonged ex vivo perfusion, which will be essential for advanced therapeutic delivery, including gene and RNA-based therapies, extracellular vesicles, and cell-based interventions. Integration of extended perfusion with high-resolution molecular profiling and orthotopic transplantation models will further strengthen the translational relevance of murine EVLP. Continued refinement and standardization of these models will accelerate the development of targeted therapies to improve donor lung utilization and post-transplant outcomes.",
+      "date": "2026-11-12",
+      "authors": [
+        "Vennila Ramachandran S",
+        "Özsoy B",
+        "Barbarossa A"
+      ],
+      "doi": "10.1016/j.jhlto.2026.100738"
+    },
+    {
+      "title": "Palliative Extubation and De-Escalation of Life-Sustaining Treatments in the Emergency Department.",
+      "url": "https://doi.org/10.1016/j.acepjo.2026.100536",
+      "source": "Europe PMC",
+      "abstract": "An aging, increasingly multimorbid population, coupled with challenges in bed availability and staffing, is increasing emergency department (ED) boarding of admitted patients, including those admitted to intensive care units (ICUs). This increase shifts aspects of care traditionally performed in the inpatient setting into the ED, which may include palliative extubation and de-escalation of other life-sustaining treatments when they no longer align with the patient's goals of care. Very little guidance exists in emergency medicine journals or textbooks regarding the care of these patients, and the limited data in the literature focuses primarily on the ICU setting. An expert panel of dual-certified physicians in emergency medicine and hospice and palliative medicine, working in both academic and community settings, convened to perform a narrative review and develop an evidence-based framework for the ethical and procedural aspects of de-escalation of life-sustaining treatment and palliative extubation in the ED, supporting emergency medicine physicians to provide compassionate, patient-centered, goal-concordant care.",
+      "date": "2026-11-25",
+      "authors": [
+        "Gacioch B",
+        "Putman M",
+        "Fleischer-Black J."
+      ],
+      "doi": "10.1016/j.acepjo.2026.100536"
+    },
+    {
+      "title": "Early Disturbances of Hypothalamic Tanycytes and Endothelial Cells in Presymptomatic 3xTg Alzheimer's Disease Mice.",
+      "url": "https://doi.org/10.1002/glia.70284",
+      "source": "Europe PMC",
+      "abstract": "Alzheimer's disease (AD) is a multifactorial neurodegenerative disease that leads to irreversible decline of cognitive functions. Beyond memory impairments, AD is also associated with prodromal alterations in systemic and homeostatic functions that potentially implicate the hypothalamus, the brain's center of metabolic regulation. However, despite its potential involvement in AD pathogenesis, the hypothalamus remains largely unexplored in this context. Here, we combined physiological measurements and single-cell RNA sequencing (scRNA-seq) to characterize alterations in hypothalamic functions and identify cell type-specific mechanisms at a presymptomatic stage in the 3xTg model of AD. Three-month-old 3xTg-AD mice exhibited neuroendocrine alterations involving the hypothalamic-pituitary-adrenal, -thyroid, and -gonadal axes, and sex-specific changes in body weight. At the cellular level, scRNA-seq revealed transcriptomic changes in hypothalamic endothelial cells, tanycytes, and microglia of female 3xTg-AD mice. Bioinformatics and in situ analyses more specifically showed (1) activation of proteostasis pathways and downregulation of immune-related pathways across capillary and arteriolar hypothalamic endothelial cells, (2) a strong Type I interferon response that was specific to median eminence β-tanycytes, and (3) associated with disrupted Dlk1-Notch signaling between β-tanycytes and capillary endothelial cells. Interestingly, bioinformatic interrogations of publicly available human AD hypothalamus scRNAseq data identified tanycytes as the most relevant hypothalamic cell type for AD genetic risk. Thus, hypothalamic dysfunction is present in 3xTg-AD mice at both physiological and cellular levels prior to onset of cognitive decline and AD pathological hallmarks, with hypothalamic endothelial cells and β-tanycytes being novel players at early stages of disease and interferon signaling as a potential early therapeutic target.",
+      "date": "2027-02-01",
+      "authors": [
+        "Valderrama-Carmona P",
+        "Pratesi F",
+        "Avila-Lopez J"
+      ],
+      "doi": "10.1002/glia.70284"
+    },
+    {
       "title": "CZ",
       "url": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2018-004480-31/CZ",
       "source": "EU Clinical Trials Register",
       "abstract": "",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "authors": [],
       "doi": ""
     },
@@ -449,7 +579,7 @@
       "url": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2020-005037-32/CZ",
       "source": "EU Clinical Trials Register",
       "abstract": "",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "authors": [],
       "doi": ""
     },
@@ -458,7 +588,7 @@
       "url": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2021-002909-10/NL",
       "source": "EU Clinical Trials Register",
       "abstract": "",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "authors": [],
       "doi": ""
     },
@@ -467,7 +597,7 @@
       "url": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2015-000550-37/NL",
       "source": "EU Clinical Trials Register",
       "abstract": "",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "authors": [],
       "doi": ""
     },
@@ -476,7 +606,7 @@
       "url": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2021-000041-40/NL",
       "source": "EU Clinical Trials Register",
       "abstract": "",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "authors": [],
       "doi": ""
     },
@@ -485,7 +615,7 @@
       "url": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2020-000829-55/DK",
       "source": "EU Clinical Trials Register",
       "abstract": "",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "authors": [],
       "doi": ""
     },
@@ -494,7 +624,7 @@
       "url": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2020-002790-94/SE",
       "source": "EU Clinical Trials Register",
       "abstract": "",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "authors": [],
       "doi": ""
     },
@@ -503,7 +633,7 @@
       "url": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2021-006200-33/FI",
       "source": "EU Clinical Trials Register",
       "abstract": "",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "authors": [],
       "doi": ""
     },
@@ -512,7 +642,7 @@
       "url": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2019-004812-73/NL",
       "source": "EU Clinical Trials Register",
       "abstract": "",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "authors": [],
       "doi": ""
     },
@@ -521,7 +651,7 @@
       "url": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2022-002369-14/BE",
       "source": "EU Clinical Trials Register",
       "abstract": "",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "authors": [],
       "doi": ""
     },

@@ -1,6 +1,116 @@
 {
   "items": [
     {
+      "title": "Prior ayahuasca experience is associated with improved mental health: observational data from ritualistic settings.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43206512/",
+      "source": "PubMed",
+      "date": "2026-09-10",
+      "authors": [
+        "Cruz Lucas V M",
+        "Longo Marcio S C",
+        "Rodrigues Rafael"
+      ],
+      "doi": "10.1038/s44184-026-00235-0",
+      "summary_en": "Observational survey study of ceremony participants found that prior ayahuasca experience was associated with lower depression, anxiety, stress, and alcohol use, plus higher spiritual well-being. High-experience users showed stronger effects than naïve users. Effects on other cognitive measures and tobacco use were modest. Results suggest potential therapeutic applications warranting further investigation.",
+      "notable": false,
+      "notable_reason": null,
+      "study_type": "observational",
+      "substances": [
+        "ayahuasca"
+      ],
+      "added_at": "2026-12-18T13:08:57.069672+00:00"
+    },
+    {
+      "title": "Clinical guidance on psilocybin-assisted psychotherapy for depression: A rapid review and thematic analysis.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43205278/",
+      "source": "PubMed",
+      "date": "2026-12-11",
+      "authors": [
+        "Freeburn Aimée",
+        "Bell J Simon",
+        "Hopwood Malcolm"
+      ],
+      "doi": "10.1016/j.psychres.2026.117700",
+      "summary_en": "Rapid review of clinical guidance on psilocybin-assisted psychotherapy for depression across seven jurisdictions (2020-2026). Analysis of 18 documents including guidelines, position statements, and regulatory documents reveals growing clinical application, though guidance varies from research-only to conditional use post-treatment failure. Focus on patient safety and governance, but limited detail on patient selection, therapeutic models, and dosing for consistent implementation.",
+      "notable": false,
+      "notable_reason": null,
+      "study_type": "review",
+      "substances": [
+        "psilocybin"
+      ],
+      "added_at": "2026-12-18T13:08:57.069672+00:00"
+    },
+    {
+      "title": "Maternal glucocorticoid exposure during pregnancy induces long-lasting depression-like behaviors in offspring.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43201318/",
+      "source": "PubMed",
+      "date": "2026-12-02",
+      "authors": [
+        "Kondo Aya",
+        "Eguchi Ryota",
+        "Ikenaka Yoshinori"
+      ],
+      "doi": "10.3389/fpsyt.2026.1926490",
+      "summary_en": "Mouse study demonstrates that prenatal glucocorticoid exposure induces persistent depression-like and anxiety-like behaviors in offspring into adulthood. Behavioral analyses from adolescence to adulthood showed reduced responsiveness to conventional antidepressants but improved response to ketamine. RNA sequencing and molecular analysis revealed altered purine metabolism in adult hippocampi, while monoamine levels remained unchanged. These findings suggest prenatal stress vulnerability involves distinct neurobiological mechanisms.",
+      "notable": false,
+      "notable_reason": null,
+      "study_type": "preclinical",
+      "substances": [
+        "ketamine"
+      ],
+      "added_at": "2026-12-18T13:08:57.069672+00:00"
+    },
+    {
+      "title": "Breaking: ARPA-H Seeks to Fund Phase 3 Psychedelic Trials for Addiction, with Cost-Plus Pricing Strings Attached",
+      "url": "https://psychedelicalpha.com/news/breaking-arpa-h-seeks-to-fund-phase-3-psychedelic-trials-for-addiction-with-cost-plus-pricing-strings-attached/",
+      "source": "Psychedelic Alpha",
+      "date": "2026-12-17",
+      "authors": [],
+      "doi": "",
+      "summary_en": "ARPA-H has announced ASCENT-3, a funding initiative to accelerate Phase 3 clinical trials and regulatory approval for psychedelic-based treatments of substance use disorders. This represents an expansion of ARPA-H's psychedelic research portfolio, with funding contingent on cost-plus pricing agreements.",
+      "notable": true,
+      "notable_reason": "National-level funding announcement explicitly targeting Phase 3 trials and NDAs for psychedelic therapies, representing significant policy/infrastructure development in the field.",
+      "study_type": "other",
+      "substances": [
+        "other"
+      ],
+      "added_at": "2026-12-18T13:08:57.069672+00:00"
+    },
+    {
+      "title": "Pα+ Psychedelic Bulletin #236: AbbVie’s Bretisilocin Phase 3 Design; EMA’s Top Doc Talks Psychedelics; Does Psychedelic Experience Undermine Blinding?",
+      "url": "https://psychedelicalpha.com/news/p%ce%b1-psychedelic-bulletin-236-abbvies-bretisilocin-phase-3-design-emas-top-doc-talks-psychedelics-does-psychedelic-experience-undermine-blinding/",
+      "source": "Psychedelic Alpha",
+      "date": "2026-12-17",
+      "authors": [],
+      "doi": "",
+      "summary_en": "AbbVie has initiated a Phase 3 safety study of bretisilocin involving 775 patients, following recent Phase 2 data. The bulletin also covers EMA leadership's perspectives on hallucinogens in clinical development and examines whether the subjective intensity of hallucinogenic experiences compromises blinding in randomized trials.",
+      "notable": true,
+      "notable_reason": "Phase 3 trial design announcement (775-patient safety study) for bretisilocin plus EMA regulatory perspective on psychedelics.",
+      "study_type": "other",
+      "substances": [
+        "psilocybin"
+      ],
+      "added_at": "2026-12-18T13:08:57.069672+00:00"
+    },
+    {
+      "title": "Virtual reality as sensory anchoring during esketamine treatment: A mechanistic hypothesis on partially separable dissociative and antidepressant effects.",
+      "url": "https://doi.org/10.1016/j.jad.2026.122853",
+      "source": "Europe PMC",
+      "date": "2026-12-08",
+      "authors": [
+        "Nagamine T."
+      ],
+      "doi": "10.1016/j.jad.2026.122853",
+      "summary_en": "Researchers propose using virtual reality as sensory anchoring during esketamine treatment for depression. The hypothesis suggests VR could help separate dissociative effects from antidepressant effects, potentially optimizing therapeutic outcomes while managing side effects.",
+      "notable": false,
+      "notable_reason": null,
+      "study_type": "other",
+      "substances": [
+        "ketamine"
+      ],
+      "added_at": "2026-12-18T13:08:57.069672+00:00"
+    },
+    {
       "title": "First-in-human safety, pharmacokinetics, and pharmacodynamics of MSD-001 (5-MeO-MiPT), an oral tryptamine psychedelic, in healthy adults.",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43200570/",
       "source": "PubMed",

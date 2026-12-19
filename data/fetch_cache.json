@@ -1,7 +1,33 @@
 {
-  "date": "2026-12-18",
-  "cached_at": "2026-12-18T11:57:49.758848+00:00",
+  "date": "2026-12-19",
+  "cached_at": "2026-12-19T11:28:44.433694+00:00",
   "articles": [
+    {
+      "title": "Reconciling discrepancies in psychedelic neuroimaging: A multi-site examination.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43212850/",
+      "source": "PubMed",
+      "abstract": "Randomized clinical trials have renewed interest in psychedelic compounds such as psilocybin and LSD, prompting efforts to understand their neural mechanisms. Pharmacological resting-state fMRI (ph-rsfMRI) offers a powerful means of identifying systems-level signatures of psychedelic neurobiology, but conflicting findings have raised concerns about reliability-particularly regarding 'global brain connectivity' (GBC), which has yielded nearly opposite effects across two leading sites. We applied multiple preprocessing and analysis pipelines to four datasets-LSD and psilocybin from both Imperial College London (ICL; n = 20 LSD, n = 15 psilocybin) and the University of Zurich (UZH; n = 24 LSD, n = 23 psilocybin)-and compared group- and subject-level effects. To further investigate, we conducted principal component analysis (PCA) on pooled drug-specific datasets to assess latent structure in interindividual variability. While differences in preprocessing strategy accounted for part of the divergence, inconsistencies persisted. PCA revealed substantial interindividual variability and shared spatial patterns across sites, despite divergent group-level effects. These findings suggest that, beyond methodological variation, insufficient recognition of individual differences and sampling variability are key contributors to reported inconsistencies. Findings were more consistent for LSD than psilocybin; the latter should be considered preliminary given methodological differences in scan design across datasets. While limited to voxel-wise GBC, our findings highlight the need to complement group-level averages with study designs that also explicitly characterize and account for interindividual variability. Larger and more richly phenotyped ph-rsfMRI studies are needed to systematically characterize the diversity of responses to psychedelics, thereby advancing towards precision psychiatry approaches to therapy.",
+      "date": "2026-12-18",
+      "authors": [
+        "Moujaes Flora",
+        "Girn Manesh",
+        "Roseman Leor"
+      ],
+      "doi": "10.1002/bcp.70970"
+    },
+    {
+      "title": "CSF diagnostics in psychiatry: from CSF biology to emerging diagnostic methods.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43212183/",
+      "source": "PubMed",
+      "abstract": "Cerebrospinal fluid (CSF) forms a dynamic interface between the central nervous system and the peripheral immune system, thus providing direct insight into neuroimmune processes. CSF analysis is an essential diagnostic tool to detect inflammatory, autoimmune, infectious, and neurodegenerative processes that may underlie neuropsychiatric syndromes. Differences in inflammatory and metabolic CSF composition can help to identify psychiatric syndromes with a specific immune, inflammatory, or metabolic aetiology. Recent methodological advances including expansion of immunological biomarkers, detection of autoantibodies, and high-dimensional molecular analyses have expanded the potential of CSF diagnostics to detect subtle inflammatory processes relevant to psychiatry. In this consensus review, experts in psychiatry, neurology, and immunology outline current concepts of CSF physiology, discuss diagnostic and methodological considerations, and propose future directions for integrating CSF diagnostics into precision-oriented research and clinical practice in severe mental disorders.",
+      "date": "2026-12-15",
+      "authors": [
+        "Bechter Karl",
+        "Skripuletz Thomas",
+        "Tebartz van Elst Ludger"
+      ],
+      "doi": "10.1016/j.ebiom.2026.106590"
+    },
     {
       "title": "Prior ayahuasca experience is associated with improved mental health: observational data from ritualistic settings.",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43206512/",
@@ -230,32 +256,6 @@
         "Palhano-Fontes Fernanda"
       ],
       "doi": "10.1016/j.psychres.2026.117692"
-    },
-    {
-      "title": "Psilocybin for obsessive-compulsive disorder: a systematic review and exploratory meta-analysis.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43181125/",
-      "source": "PubMed",
-      "abstract": "A considerable proportion of patients with obsessive-compulsive disorder (OCD) do not respond adequately to established treatments. Psilocybin may offer rapid symptom relief, but evidence in OCD remains limited. We searched PubMed and Scopus on July 17, 2026, for clinical studies evaluating psilocybin in OCD. Four studies comprising 71 participants met eligibility criteria: two randomised, parallel-group trials, a fixed-order within-subject dose comparison, and a sequential dose-escalation study. The primary meta-analysis included the two randomised trials reporting one-week Yale-Brown Obsessive Compulsive Scale (Y-BOCS) outcomes, while sensitivity analyses examined alternative dose selection and inclusion of the non-randomised study. The primary random-effects analysis favoured psilocybin over the respective active comparators (mean difference [MD] = 10.23 Y-BOCS points, 95% CI 5.65-14.80; p < 0.0001), with positive pooled estimates in both sensitivity analyses. However, statistical significance was not maintained using modified Hartung-Knapp inference (95% CI -19.44 to 39.89; p = 0.143), highlighting substantial uncertainty due to the very small number of studies. Across the included studies, OCD symptoms decreased within 24 h to one week of dosing. Data on longer-term outcomes were limited. Descriptive dose comparisons were insufficient to establish a reliable dose-response relationship. Most adverse events were transient and mild to moderate; one serious adverse event involving active suicidal ideation resolved within 72 h. Larger, adequately powered randomised controlled trials are needed to establish efficacy, optimal dosing, durability, and safety.",
-      "date": "2026-12-13",
-      "authors": [
-        "Erdogan Nilgun Oktar",
-        "Tumkaya Selim",
-        "Yucens Bengu"
-      ],
-      "doi": "10.1016/j.euroneuro.2026.113929"
-    },
-    {
-      "title": "JNJ-46356479 treatment in adolescence increased Bcl-2 levels in adulthood in a postnatal ketamine-induced mouse model of schizophrenia.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43178392/",
-      "source": "PubMed",
-      "abstract": "Schizophrenia (SZ) is a neuropsychiatric disorder in which current dopamine D2-based antipsychotics provide limited benefit for negative and cognitive symptoms. The glutamatergic hypothesis proposes that NMDA receptor dysfunction contributes to excitatory-inhibitory imbalance and abnormal developmental pruning, potentially involving apoptosis-related pathways. JNJ-46356479 (JNJ), a positive allosteric modulator of mGluR2, reduces excessive presynaptic glutamate release and has previously shown efficacy in a ketamine (KET) neurodevelopmental model. C57BL/6J mice received saline or KET (30 mg/kg) on postnatal days (PND) 7, 9, and 11, followed by daily vehicle, JNJ (10 mg/kg), or CLZ (10 mg/kg) during adolescence (PND35-60). At PND120, Bcl-2, Bax, caspase-3, and p53 were assessed by immunofluorescence in the prefrontal cortex (PFC) and the hippocampus (HPC) subfields (CA1, CA2, CA3, and DG), and 155 apoptosis-related genes were profiled by microarray. Significant phenotype and treatment effects were observed for Bcl-2 levels across the PFC and the HPC, respectively, with lower Bcl-2 levels following KET exposure and higher levels following JNJ treatment compared to VEH and CLZ treatments. HPC Bcl-2 levels were negatively correlated with hippocampal VGLUT1 levels and positively correlated with c-Fos in specific hippocampal subregions. CLZ treatment increased p53 immunoreactivity in the PFC. Transcriptomic differences did not survive multiple-testing correction (p < 0.00032), although nominally significant (p < 0.005) associations were identified for  These findings indicate that adolescent treatment with the mGluR2 PAM JNJ is associated with differences in Bcl-2 immunoreactivity in adulthood following postnatal NMDA receptor blockade. Accordingly, compounds targeting abnormal glutamatergic signaling could represent a promising therapeutic strategy for further investigation in relation to apoptosis-related pathological alterations in SZ.",
-      "date": "2026-11-27",
-      "authors": [
-        "Olivares-Berjaga David",
-        "Martínez-Pinteño Albert",
-        "Rodríguez Natalia"
-      ],
-      "doi": "10.3389/fphar.2026.1985595"
     },
     {
       "title": "Breaking: ARPA-H Seeks to Fund Phase 3 Psychedelic Trials for Addiction, with Cost-Plus Pricing Strings Attached",
@@ -570,7 +570,7 @@
       "url": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2018-004480-31/CZ",
       "source": "EU Clinical Trials Register",
       "abstract": "",
-      "date": "2026-12-18",
+      "date": "2026-12-19",
       "authors": [],
       "doi": ""
     },
@@ -579,7 +579,7 @@
       "url": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2020-005037-32/CZ",
       "source": "EU Clinical Trials Register",
       "abstract": "",
-      "date": "2026-12-18",
+      "date": "2026-12-19",
       "authors": [],
       "doi": ""
     },
@@ -588,7 +588,7 @@
       "url": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2021-002909-10/NL",
       "source": "EU Clinical Trials Register",
       "abstract": "",
-      "date": "2026-12-18",
+      "date": "2026-12-19",
       "authors": [],
       "doi": ""
     },
@@ -597,7 +597,7 @@
       "url": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2015-000550-37/NL",
       "source": "EU Clinical Trials Register",
       "abstract": "",
-      "date": "2026-12-18",
+      "date": "2026-12-19",
       "authors": [],
       "doi": ""
     },
@@ -606,7 +606,7 @@
       "url": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2021-000041-40/NL",
       "source": "EU Clinical Trials Register",
       "abstract": "",
-      "date": "2026-12-18",
+      "date": "2026-12-19",
       "authors": [],
       "doi": ""
     },
@@ -615,7 +615,7 @@
       "url": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2020-000829-55/DK",
       "source": "EU Clinical Trials Register",
       "abstract": "",
-      "date": "2026-12-18",
+      "date": "2026-12-19",
       "authors": [],
       "doi": ""
     },
@@ -624,7 +624,7 @@
       "url": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2020-002790-94/SE",
       "source": "EU Clinical Trials Register",
       "abstract": "",
-      "date": "2026-12-18",
+      "date": "2026-12-19",
       "authors": [],
       "doi": ""
     },
@@ -633,7 +633,7 @@
       "url": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2021-006200-33/FI",
       "source": "EU Clinical Trials Register",
       "abstract": "",
-      "date": "2026-12-18",
+      "date": "2026-12-19",
       "authors": [],
       "doi": ""
     },
@@ -642,7 +642,7 @@
       "url": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2019-004812-73/NL",
       "source": "EU Clinical Trials Register",
       "abstract": "",
-      "date": "2026-12-18",
+      "date": "2026-12-19",
       "authors": [],
       "doi": ""
     },
@@ -651,7 +651,7 @@
       "url": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2022-002369-14/BE",
       "source": "EU Clinical Trials Register",
       "abstract": "",
-      "date": "2026-12-18",
+      "date": "2026-12-19",
       "authors": [],
       "doi": ""
     },

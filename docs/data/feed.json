@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T13:10:31.808211+00:00",
+  "generated_at": "2026-12-19T12:37:38.197345+00:00",
   "items": [
     {
       "title": "Attitudes of Dutch Addiction Care Professionals Towards Psychedelic-Assisted Therapy for Substance Use Disorders: A Mixed-Methods Study.",
@@ -96,6 +96,38 @@
         "other"
       ],
       "added_at": "2026-11-02T16:23:16.533919+00:00"
+    },
+    {
+      "title": "Reconciling discrepancies in psychedelic neuroimaging: A multi-site examination.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43212850/",
+      "source": "PubMed",
+      "date": "2026-12-18",
+      "authors": [
+        "Moujaes Flora",
+        "Girn Manesh",
+        "Roseman Leor"
+      ],
+      "doi": "10.1002/bcp.70970",
+      "summaries": {
+        "en": "Multi-site fMRI study (ICL and UZH, n=82 total) examined neural mechanisms of LSD and psilocybin using resting-state imaging. Conflicting findings on global brain connectivity across sites prompted investigation of preprocessing pipelines and individual variability. While methodological differences explained some discrepancies, substantial between-subject variability and sampling effects persisted. LSD findings showed greater consistency than psilocybin results.",
+        "sv": "Multicenterstudien (ICL och UZH, n=82) undersökte neurala mekanismer för LSD och psilo­cybin med funktionell MR-avbildning. Motsägelsefulla fynd om global hjärnkonnektivitet utreddes genom att testa olika analysmetoder och individuell variation. Metodologiska skillnader förklarade en del av avvikelserna, men betydande skillnader mellan individer kvarstod. LSD-fynd visade större överensstämmelse än psilocybin-resultat.",
+        "no": "Flersentersstudie (ICL og UZH, n=82) undersøkte nevrale mekanismer for LSD og psilocybin ved funksjonell MR-avbildning. Motsier­ende funn om global hjernekonektivitet ble utredet gjennom testing av ulike analysetilnærminger og individuell variasjon. Metodologiske forskjeller forklarte deler av avvikene, men betydelig individvariasjon vedvarte. LSD-funn var mer konsistente enn psilocybinresultater.",
+        "da": "Multisite-undersøgelse (ICL og UZH, n=82) undersøgte neurale mekanismer for LSD og psilocybin ved funktionel MR-scanning. Modstridende resultater om global hjernekonnektivitet blev undersøgt gennem forskellige analysepipelines og individuell variation. Metodologiske forskelle forklarede nogle uoverensstemmelser, men betydelig mellem-individuel variation blev påvist. LSD-resultater var mere konsistente end psilocybin-resultater.",
+        "fi": "Monisairaalatutkimus (ICL ja UZH, n=82) tutki LSD:n ja psilo­sybiinin neuraalisia mekanismeja funktionaalisen MRI-kuvantamisen avulla. Ristiriitaiset tulokset globaalista aivojen konektiviteetista tutkittiin eri analysointimenetelmillä ja yksilöllisillä eroilla. Metodologiset erot selittivät osan eroista, mutta huomattava yksilöiden välinen vaihtelu säilyi. LSD-tulokset olivat johdonmukaisempia kuin psilosybiinin tulokset.",
+        "is": "Fjölstöð rannsókn (ICL og UZH, n=82) rannsakaði taugakerfi LSD og psiló­sýbíns með virkni-MR-myndum. Misvísandi niðurstöður um heilheildarkjarnastig voru rannsökuð með mismunandi greiningaraðferðum og einstaklingsbundnum breytileika. Aðferðafræðilegir munir skýrðu hluta ósamræmis, en verulegur munur milli einstaklinga varðist. LSD-niðurstöður voru samhæfðari en psiló­sýbín-niðurstöður.",
+        "et": "Mitmekohaline uuringus (ICL ja UZH, n=82) uuriti LSD-i ja psilotsübiini neurobi­oloogilisi mehhanisme funktsionaalse MRT-kuvamise abil. Vasturääkivaid tulemusi globaalse aju ühendatavuse kohta uuriti erinevate analüüsimeetoditega ja individuaalse varieeruvusega. Metoodoloogilised erinevused selgitasid osa lahknevustest, kuid märkimisväärne indiviidide vaheline varieeruvus jäi. LSD-tulemused olid järjekindlamad kui psilotsübiini-tulemused.",
+        "lv": "Daudzvietu pētījumā (ICL un UZH, n=82) tika pētīti LSD un psilotsibīna neuroloģiskie mehānismi, izmantojot funkcionālās MR attēlveidošanu. Pretrunīgos atradumus par globālo smadzeņu savienojamību pēta, izmantojot dažādas analīzes metodes un individuālu mainību. Metodiskas atšķirības izskaidroja daļu neatbilstību, taču palikusi nozīmīga starpindividuāla mainība. LSD atradumi bija konsekventi nekā psilotsibīna rezultāti.",
+        "lt": "Daugiacentrinis tyrimas (ICL ir UZH, n=82) tyrinėjo LSD ir psilocinės psicho­aktyvių medžiagų neurobiologinius mechanizmus naudojant funkcinį MRT vaizda­vimą. Prieštaringi globalios smegenų sąsajos rezultatai tyrinėti taikant skirtingus analitinės apdorojimo metodus ir individualų kintamumą. Metodologiniai skirtumai paaiškino dalį neatitikimų, tačiau išliko reikšmingas tarpasmeninių skirtumų kintamumas. LSD rezultatai buvo nuoseklesnės nei psilocinės medžiagos rezultatai."
+      },
+      "notable": false,
+      "notable_reasons": null,
+      "relevance_score": 4,
+      "study_type": "observational",
+      "substances": [
+        "psilocybin",
+        "lsd"
+      ],
+      "added_at": "2026-12-19T12:37:21.809340+00:00"
     },
     {
       "title": "Breaking: ARPA-H Seeks to Fund Phase 3 Psychedelic Trials for Addiction, with Cost-Plus Pricing Strings Attached",
@@ -1914,37 +1946,6 @@
         "ketamine"
       ],
       "added_at": "2026-12-10T23:16:03.804911+00:00"
-    },
-    {
-      "title": "Soothing Pain After ChEmotherapy with Psilocybin As INtervention (SPACE-PAIN): protocol for a pilot feasibility randomised controlled trial in patients with chemotherapy-induced chronic neuropathic pain at a tertiary hospital in the Netherlands.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43085981/",
-      "source": "PubMed",
-      "date": "2026-11-25",
-      "authors": [
-        "van Strien Willem Wijnand Johannes",
-        "Wensing Carin",
-        "de Klerk Eline"
-      ],
-      "doi": "10.1136/bmjopen-2026-116605",
-      "summaries": {
-        "en": "SPACE-PAIN is a pilot randomized controlled trial investigating psilocybin as a treatment for chemotherapy-induced chronic neuropathic pain in Dutch patients. The study protocol outlines a feasibility assessment of this intervention at a tertiary hospital, examining whether psilocybin may alleviate persistent pain symptoms in cancer survivors.",
-        "sv": "SPACE-PAIN är en pilotöverstudie som undersöker psilocybin som behandling för kronisk neuropatisk smärta orsakad av kemoterapy hos holländska patienter. Studidesignen är en randomiserad kontrollerad försöksstudie som utvärderar möjligheten att använda psilocybin på ett sjukhus för att lindra ihållande smärtsymtom.",
-        "no": "SPACE-PAIN er en pilotstudie som undersøker psilocybin som behandling for kronisk nevropatisk smerte forårsaket av kjemoterapy hos nederlandske pasienter. Den randomiserte, kontrollerte designen vurderer gjennomførbarhet av intervensjonen ved et tertiærsykehus for å lindre vedvarende smerter.",
-        "da": "SPACE-PAIN er en pilotforsøg, der undersøger psilocybin som behandling for kronisk neuropatisk smerte induceret af kemoterapi hos hollandske patienter. Det randomiserede, kontrollerede studiedesign vurderer muligheden for denne intervention på et tertiært hospital til at lindre vedvarende smertesymptomer.",
-        "fi": "SPACE-PAIN on pilotti-tutkimus, joka tutkii psilosybiinia hoitona kemoterapian aiheuttamaan krooniiseen neuropaattiseen kipuun hollantilaisten potilaiden parissa. Satunnaistettu kontrolloitu tutkimusasetelma arvioi intervention toteutettavuutta tertiaarisairaalassa pitkittyneistä kivuista kärsivien syöpäpotilaiden hoidossa.",
-        "is": "SPACE-PAIN er tilraunastutti þar sem könnuð er notkun psýlósýbín gegn langvinnri taugaverkjum frá sýklalyfjameðferð hjá holnskum sjúklingum. Tilraunin metur framkvæmunarhæfni inngriparinnar á þriðja flokks sjúkrahúsi til að draga úr langvarandi verkvanda hjá krabbameinsmönnum.",
-        "et": "SPACE-PAIN on pilootkat­se, mis uurib psilosübiini kui ravi keemiaravi põhjustatud kroonilistele neuro­paatilistele valu­dele Hollandis. Juhuslik­ult kontrollitud uuringu disain hindab sekkumise praktilist teostamist kolmanda taseme haiglas pikaaegsete valuga patsientide ravis.",
-        "lv": "SPACE-PAIN ir pilota pētījums, kas pēta psilo­cibi­nu kā ārstēšanu hemoterāpijas izraisītai hroniskai neiropātiski bolai Nīderlandē. Randomizētā kontrolētā pētījuma noformējums novērtē intervences īstenojamību terciārā slimnīcā, lai mazinātu noturīgus sāpju simptomus.",
-        "lt": "SPACE-PAIN yra pilotinis atsitiktinis kontroliuojamas tyrimas, kuriame tiriamas psilocibinas gydant chemoterapijos sukeltą lėtinę neuropatinę skausmą Nyderlandoje. Tyrime vertinama šios intervencijos įgyvendinimo galimybė trečiojo lygio ligoninėje siekiant sušvelninti ilgalaikius skausmą."
-      },
-      "notable": false,
-      "notable_reasons": null,
-      "relevance_score": 4,
-      "study_type": "other",
-      "substances": [
-        "psilocybin"
-      ],
-      "added_at": "2026-11-26T17:11:18.527072+00:00"
     }
   ]
 }

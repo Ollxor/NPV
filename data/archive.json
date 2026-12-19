@@ -1,6 +1,27 @@
 {
   "items": [
     {
+      "title": "Reconciling discrepancies in psychedelic neuroimaging: A multi-site examination.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43212850/",
+      "source": "PubMed",
+      "date": "2026-12-18",
+      "authors": [
+        "Moujaes Flora",
+        "Girn Manesh",
+        "Roseman Leor"
+      ],
+      "doi": "10.1002/bcp.70970",
+      "summary_en": "Multi-site fMRI study (ICL and UZH, n=82 total) examined neural mechanisms of LSD and psilocybin using resting-state imaging. Conflicting findings on global brain connectivity across sites prompted investigation of preprocessing pipelines and individual variability. While methodological differences explained some discrepancies, substantial between-subject variability and sampling effects persisted. LSD findings showed greater consistency than psilocybin results.",
+      "notable": false,
+      "notable_reason": null,
+      "study_type": "observational",
+      "substances": [
+        "psilocybin",
+        "lsd"
+      ],
+      "added_at": "2026-12-19T12:37:21.809340+00:00"
+    },
+    {
       "title": "Prior ayahuasca experience is associated with improved mental health: observational data from ritualistic settings.",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43206512/",
       "source": "PubMed",

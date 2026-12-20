@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T12:37:38.197345+00:00",
+  "generated_at": "2026-12-20T12:43:46.403809+00:00",
   "items": [
     {
       "title": "Attitudes of Dutch Addiction Care Professionals Towards Psychedelic-Assisted Therapy for Substance Use Disorders: A Mixed-Methods Study.",
@@ -202,6 +202,66 @@
         "psilocybin"
       ],
       "added_at": "2026-12-18T13:08:57.069672+00:00"
+    },
+    {
+      "title": "Knowledge and attitudes toward psychedelic-assisted psychotherapy among French patients with psychiatric and substance use disorders.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43216422/",
+      "source": "PubMed",
+      "date": "2026-12-16",
+      "authors": [
+        "Bezo Aurore",
+        "Miloudi Amine",
+        "Fauvel Baptiste"
+      ],
+      "doi": "10.1016/j.psychres.2026.117680",
+      "summaries": {
+        "en": "French cross-sectional study (n=201) examined knowledge and attitudes toward psychedelic-assisted therapy (PAT) among patients with psychiatric and/or substance use disorders. Results showed 44% lacked knowledge of therapeutic psychedelics, 51% questioned PAT's usefulness, 59% feared worsening psychiatric symptoms, and 45.5% worried about increased substance use. Prior psychedelic experiences, especially negative ones, significantly influenced perceptions.",
+        "sv": "Fransk tvärsnittsstudie (n=201) undersökte kunskaper och attityder kring psykedelikaassisterad psykoterapi (PAT) bland patienter med psykiatriska och/eller missbrukslidanden. 44% saknade kunskap om terapeutiska psykedelika, 51% ifrågasatte PAT:s nytta, 59% fruktade försämring av psykiatriska symtom och 45,5% oroades för ökat missbruk. Tidigare psykedelikaerfarenheter, särskilt negativa sådana, påverkade attityderna signifikant.",
+        "no": "Fransk tverrsnittsstudie (n=201) undersøkte kunnskap og holdninger til psykedelika-assistert psykoterapi (PAT) blant pasienter med psykiatriske og/eller rusmiddelmisbrukslidelser. 44% manglet kunnskap om terapeutisk bruk av psykedelika, 51% stilte spørsmål ved PAT sin nytte, 59% fryktet forverring av psykiatriske symptomer, og 45,5% bekymret seg for økt rusmiddelbruk. Tidligere psykedelika-erfaring, særlig negative opplevelser, påvirket holdningene betydelig.",
+        "da": "Fransk tværsnitstudie (n=201) undersøgte viden og holdninger til psykedelika-assisteret psykoterapi (PAT) blandt patienter med psykiatriske og/eller misbrug-relaterede lidelser. 44% manglede viden om terapeutisk brug af psykedelika, 51% satte spørgsmålstegn ved PAT's nytte, 59% frygtede forværring af psykiatriske symptomer, og 45,5% bekymrede sig for øget misbrug. Tidligere psykedelika-erfaring, især negative oplevelser, påvirkede holdningerne væsentligt.",
+        "fi": "Ranskalainen poikkileikkaustutkimus (n=201) tutki psykedeliavusteisen psykoterapian (PAT) tuntemusta ja asenteita psykiatrisista häiriöistä tai päihdeongelmista kärsivillä potilailla. 44% ei tuntenut psykedeliikkojen terapeuttista käyttöä, 51% epäili PAT:n hyödyllisyyttä, 59% pelkäsi psykiatristen oireiden pahenemista ja 45,5% huolestui päihteiden käytön lisääntymisestä. Aiemmat psykedeliakokemukset, erityisesti negatiiviset, vaikuttivat merkittävästi asenteisiin.",
+        "is": "Franskur þversnitsrannsókn (n=201) kannaði þekkingu og afstöðu gagnvart geðlyfjaaðstoðuðri sálarfræðilegri meðferð (PAT) meðal sjúklinga með geðrofa og/eða vímuefnamisnotkun. 44% höfðu engar þekkingu á meðferðarlegri notkun geðlyfja, 51% efuðust gagnsemi PAT, 59% óttaðist versnun geðraskana og 45,5% höfðu áhyggjur af aukinni vímuefnamisnotkun. Fyrri reynsla af geðlyfjanotkunar, sérstaklega neikvæð reynsla, hafði veruleg áhrif á afstöðu.",
+        "et": "Prantsuse ristlõikeuuring (n=201) uuris teadmisi ja suhtumist psühhedeltaabiga assisteeritud psühhoteraapiale (PAT) patsientide seas, kellel on psühhiaatrilised ja/või ained kasutamise häired. 44% ei teadnud psühhedeeltide terapeudilisest kasutamisest, 51% kahtlesid PAT-i kasulikkuses, 59% kardavad psühhiaatriliste sümptomite halvenemist ja 45,5% ärevustavad ainete tarvitamise suurenemise pärast. Varasemate psühhedeeltidega seotud kogemuste, eriti negatiivsete, mõju oli oluline.",
+        "lv": "Franču šķērsgriezuma pētījums (n=201) pētīja zināšanas un attieksmi pret psihedeliku-asistētu psihoterapiju (PAT) pacientiem ar psihiatriem un/vai vielu lietošanas traucējumiem. 44% nezināja par psihedeliku terapeitisko lietošanu, 51% šaubījās par PAT lietderību, 59% baidījās no psihiatrisko simptomu pasliktināšanās, bet 45,5% baidījās par vielu lietošanas pieaugumu. Iepriekšējā psihedeliku pierīde, īpaši negatīva, būtiski ietekmēja attieksmi.",
+        "lt": "Prancūziška skerspjūvio studija (n=201) nagrinėjo žinias ir požiūrį į psichedeliku-asistavimo psichoterapiją (PAT) tarp pacientų, turinčių psichiatrinių ir (arba) medžiagų vartojimo sutrikimų. 44% neturėjo žinių apie psichedelikų terapinį naudojimą, 51% suabejojo PAT naudingumu, 59% bijojo psichiatrinių simptomų pablogėjimo, o 45,5% susirūpino padidėjusia medžiagų vartojimu. Ankstesnė psichedeliko patirtis, ypač neigiama, reikšmingai paveikė požiūrį."
+      },
+      "notable": false,
+      "notable_reasons": null,
+      "relevance_score": 4,
+      "study_type": "observational",
+      "substances": [
+        "other"
+      ],
+      "added_at": "2026-12-20T12:43:18.691271+00:00"
+    },
+    {
+      "title": "Psychedelic therapies as emerging treatments for mental disorders: Promise, plurality, and the work still to be done.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43214195/",
+      "source": "PubMed",
+      "date": "2026-12-16",
+      "authors": [
+        "Husain M Ishrat"
+      ],
+      "doi": "10.1177/20451253261518424",
+      "summaries": {
+        "en": "This review examines psychedelics as emerging psychiatric treatments, discussing their therapeutic potential alongside methodological challenges. The article addresses current evidence, diverse treatment approaches, and remaining research gaps necessary for clinical implementation.",
+        "sv": "Denna översikt granskar psykedelika som framväxande psykiatriska behandlingar och diskuterar terapeutisk potential tillsammans med metodologiska utmaningar. Artikeln behandlar nuvarande evidens, olika behandlingsmetoder och återstående forskningsluckor för klinisk tillämpning.",
+        "no": "Denne oversikten undersøker psykedelika som framvoksende psykiatriske behandlinger og diskuterer terapeutisk potensial sammen med metodologiske utfordringer. Artikkelen tar for seg nåværende evidens, ulike behandlingsmetoder og gjenstående forskningsgap for klinisk implementering.",
+        "da": "Denne oversigt undersøger psykedelika som fremvoksende psykiatriske behandlinger og diskuterer terapeutisk potentiale sammen med metodologiske udfordringer. Artiklen behandler nuværende evidens, forskellige behandlingstilgange og resterende forskningsgab for klinisk implementering.",
+        "fi": "Tämä katsaus tarkastelee psykedeelejä nousevina psykiatrisina hoitoina ja käsittelee niiden terapeuttista potentiaalia sekä metodologisia haasteita. Artikkeli käsittelee nykyisiä näyttöjä, erilaisia hoitomenetelmiä ja jäljellä olevia tutkimusaukkoja kliiniselle soveltamiselle.",
+        "is": "Þessi yfirlitsgreining skoðar sálkirtla lyf sem nýmarkaða geðlækningarmeðferð og fjallar um heilandi möguleika ásamt aðferðafræðilegum áskorunum. Greinin tekur til núverandi sönnunargagna, margvíslegra meðferðaraða og eftirstandandi rannsóknargapa fyrir klíníska beitingu.",
+        "et": "See ülevaade käsitleb psühhedeelikume kui tekkivaid psühhiaatrilisi ravimeetodeid ning nende teraapilist potentsiaali metodoloogiliste väljakutsetega koos. Artiklis käsitletakse praegust tõendusmaterjali, erinevaid ravimeetodeid ja jäänud uurimisvajadusi kliiniliseks rakendamiseks.",
+        "lv": "Šis pārskats pārbauda psihedelikus kā jaunajus psihiatrijas ārstēšanas veidus un aplūko to terapeitisko potenciālu kopā ar metodiskajiem izaicinājumiem. Rakstā aplūkota pašreizējā pierādījumi, dažādi ārstēšanas pieejienu un atlikušie pētniecības spradziņi klīniskai ieviešanai.",
+        "lt": "Šis apžvalga nagrinėja psichedelikus kaip besivystančius psichiatrijos gydymo būdus ir svarsto jų terapinį potencialą kartu su metodiniais iššūkiais. Straipsnyje aptariamas dabartinis įrodymas, įvairūs gydymo metodai ir likutinės tyrimo spragos klinikiniam taikymui."
+      },
+      "notable": false,
+      "notable_reasons": null,
+      "relevance_score": 3,
+      "study_type": "review",
+      "substances": [
+        "other"
+      ],
+      "added_at": "2026-12-20T12:43:18.691271+00:00"
     },
     {
       "title": "First-in-human safety, pharmacokinetics, and pharmacodynamics of MSD-001 (5-MeO-MiPT), an oral tryptamine psychedelic, in healthy adults.",
@@ -1884,68 +1944,6 @@
         "ketamine"
       ],
       "added_at": "2026-11-27T16:52:47.012006+00:00"
-    },
-    {
-      "title": "A license to use? Evaluating consumer licensure for psychedelics.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43097936/",
-      "source": "PubMed",
-      "date": "2026-11-26",
-      "authors": [
-        "Cheung Katherine",
-        "Jacobs Edward",
-        "Yaden David B"
-      ],
-      "doi": "10.1016/j.drugpo.2026.105615",
-      "summaries": {
-        "en": "Policy analysis examining consumer licensure for psychedelics, requiring adults to demonstrate safety knowledge before purchase. The article identifies unresolved empirical and ethical questions: whether safety education reduces harms, if licensure is the least restrictive approach, equitable implementation feasibility, and curriculum design. Provides guidance for policymakers balancing public safety with individual autonomy.",
-        "sv": "Policyanalys som granskar konsumentlicensering för psykedelika, där vuxna skulle behöva visa kunskap om säkerhet före köp. Artikeln identifierar olösta empiriska och etiska frågor: om säkerhetsinformation minskar skador, om licensering är det minst restriktiva sättet, genomförbarhet med rättvisa och utformning av läroplan. Vägledning för beslutsfattare.",
-        "no": "Policyanalyse som vurderer forbrukerlisens for psykedelika, der voksne må demonstrere sikkerhetskunnskap før kjøp. Artikkelen identifiserer uløste empiriske og etiske spørsmål: om sikkerhetsinformasjon reduserer skader, om lisens er minst restriktivt, mulig rettferdig gjennomføring og læreplandesign. Veiledning for beslutningstakere.",
-        "da": "Politikanalyse der undersøger forbrugerlicenser for psykedelika, hvor voksne skal demonstrere sikkerhedsviden før køb. Artiklen identificerer uløste empiriske og etiske spørgsmål: om sikkerhedsoplysning reducerer skader, om licensering er mindst restriktivt, mulig retfærdig gennemførelse og læreplandesign. Vejledning for politikere.",
-        "fi": "Politiikka-analyysi, joka tarkastelee kuluttajalisensointia psykedeelistä edellyttäen aikuisilta turvallisuustietämystä ennen ostoa. Artikkelissa tunnistetaan ratkaisemattomia empiirisiä ja eettisiä kysymyksiä: vähentääkö turvallisuuskoulutus haittoja, onko lisensiointi vähiten rajoittava keino, tasapuolinen toteutus ja opetussuunnitelmasuunnittelu. Ohjeita päätöksentekijöille.",
-        "is": "Stefnugreiningu um neytandaleyfi fyrir sálkirtla, þar sem fullorðnir verða að sýna fram á þekkingu á öryggi fyrir kaup. Greinin bendir á óleysta reynslufræðilega og siðfræðilega spurningar: hvort öryggismenntun minnki skaða, hvort leyfi sé minnst takmarkandi leið og sanngjarnt útfærslu. Leiðbeiningar fyrir stefnumótendur.",
-        "et": "Poliitikaaanalüüs, mis uurib tarbija litsentsieerimist psühhodeeliliste ainete jaoks, kus täiskasvanud peavad enne ostmist näitama turvatealaseid teadmisi. Artikkel tuvastab lahendamata empiirilisi ja eetilisi küsimusi: kas turvaharidus vähendab kahjusid, kas litsentseerimine on kõige vähem piirav vahend ja õiglane rakendamine. Juhised otsustajatele.",
-        "lv": "Politikas analīze par patērētāju licencēšanu psihedelikas, kur pieaugušajiem pirms pirkuma jāpierāda drošības zināšanas. Raksts identificē neatrisinātos empīriskos un ētiskos jautājumus: vai drošības izglītība samazina kaitējumus, vai licencēšana ir vismazāk ierobežojošais līdzeklis un taisnīga īstenošana. Vadlīnijas lēmējiem.",
-        "lt": "Politikos analizė, vertinanti vartotojų licenciavimą psichedelikams, kai suaugusieji turi įrodyti žinias apie saugumą prieš pirkimą. Straipsnis nustatyta neišsprustas empirines ir etines klausimus: ar saugumo edukacija sumažina žalą, ar licenciavimas yra mažiausiai ribojantis būdas ir sąžininga įgyvendinimas. Gairės sprendimų priėmėjams."
-      },
-      "notable": false,
-      "notable_reasons": null,
-      "relevance_score": 4,
-      "study_type": "other",
-      "substances": [
-        "other"
-      ],
-      "added_at": "2026-11-27T16:52:47.012006+00:00"
-    },
-    {
-      "title": "Sub-dissociative dose sublingual ketamine for acute suicidal ideation: a case series in the primary care setting.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43162756/",
-      "source": "PubMed",
-      "date": "2026-11-25",
-      "authors": [
-        "Grande Lucinda A",
-        "Anderson Nikolaus",
-        "Greenwald Mark K"
-      ],
-      "doi": "10.3389/fpsyt.2026.1970537",
-      "summaries": {
-        "en": "Pilot case series (n=16) of sublingual ketamine (16 mg, 2-3 times daily) for acute suicidal ideation in primary care. 88% responded with symptom resolution or functional improvement; 8 patients showed initial response <3 hours, 10 within 24 hours. Maximal response typically within one week. Treatment duration ranged from >1 week to <1 year. Adverse effects were mild and self-resolving. Results suggest sublingual ketamine may offer accessible rapid intervention for acute suicidality.",
-        "sv": "Pilotfall-serie (n=16) med sublingual ketamin (16 mg, 2-3 gånger dagligen) för akut suicidtankar i primärvård. 88% responderade med symptomlindringar eller förbättrad funktionalitet; 8 patienter visade initialt svar <3 timmar, 10 inom 24 timmar. Maximal effekt typiskt inom en vecka. Behandlingsvaraktighet >1 vecka till <1 år. Biverkningar var milda och självbegränsade. Resultaten tyder på att sublingual ketamin kan erbjuda tillgänglig snabb intervention för akut suiciditet.",
-        "no": "Pilotkasusstudium (n=16) av sublingual ketamin (16 mg, 2-3 ganger daglig) for akutt suicidal ideasjon i primærhelsetjenesten. 88% responderte med symptomlindrering eller bedret funksjonsevne; 8 pasienter viste initialt respons <3 timer, 10 innen 24 timer. Maksimal respons typisk innen en uke. Behandlingsvarighet >1 uke til <1 år. Bivirkninger var milde og selvbegrensende. Resultatene antyder at sublingual ketamin kan tilby tilgjengelig rask intervensjon ved akutt suicidalitet.",
-        "da": "Pilotkasusstudium (n=16) med sublingual ketamin (16 mg, 2-3 gange dagligt) for akut selvmordstanker i primærplejen. 88% responderede med symptomlindrering eller forbedret funktionalitet; 8 patienter viste initialt respons <3 timer, 10 inden for 24 timer. Maksimal respons typisk inden en uge. Behandlingsvarighed >1 uge til <1 år. Bivirkninger var milde og selvbegrænsende. Resultaterne tyder på, at sublingual ketamin kan tilbyde tilgængelig hurtig intervention ved akut selvmordsfarlighed.",
-        "fi": "Pilottikapaustapaustutkimus (n=16) sublingvaalisen ketamiinin (16 mg, 2-3 kertaa päivässä) käytöstä akuuttiin itsemurhapensuksiin perusterveydenhuollossa. 88% vastasi oireiston lievitykseen tai parantuneeseen toimintakykyyn; 8 potilasta osoitti alkuvasteena <3 tuntia, 10 24 tunnin sisällä. Maksimaalinen vastaus tyypillisesti viikon sisällä. Hoitoaika >1 viikko - <1 vuosi. Haittavaikutukset olivat lieviä ja itsensä rajoittavia. Tulokset viittaavat siihen, että sublingvaalinen ketamiini voi tarjota saatavilla olevan nopean intervention akuutin itsemurhariski.",
-        "is": "Tilraun dæmisafn (n=16) með undirtunguflugu ketamíni (16 mg, 2-3 sinnum dagalega) við bráða sjálfsmorðshugsanir í heilsugæslu. 88% svöruðu með bata á einkennum eða bettri starfsgetu; 8 sjúklingar sýndu upphaflega viðbrögð <3 klukkustundir, 10 innan 24 klukkustunda. Hámarksviðbrögð venjulega innan einnar viku. Meðferðarútkoma >1 vika til <1 ár. Óæskileg áhrif voru mild og takmarkuð sjálf. Niðurstöður benda til að undirtungufluga ketamín gæti boðið aðgengilega hraða inngrip fyrir bráða sjálfsmorðshættu.",
-        "et": "Piloodikohtumisjuhtumite seeria (n=16) sublingvaalse ketamiini (16 mg, 2-3 korda päevas) kasutamisest ägedate enesetapu mõtetega esmatasandi tervishoius. 88% reageeris sümptomite leevendamisele või parandatud toimivusele; 8 patsienti näitas algset reageeringut <3 tunni, 10 24 tunni jooksul. Maksimaalne reageering tavaliselt nädala jooksul. Ravi kestus >1 nädal kuni <1 aasta. Soovimatud toimed olid kerged ja isesäiliv. Tulemused viitavad, et sublingvaalse ketamiini võib pakkuda juurdepääsetavat kiiret sekkumist ägedate enesetapu mõtetega.",
-        "lv": "Pilot gadījuma sērija (n=16) ar sublingvālo ketamīnu (16 mg, 2-3 reizes dienā) akūtai pašnāvības idejām primārajā aprūpē. 88% atsaucās ar simptomu mazināšanu vai uzlabotu funkcionēšanu; 8 pacientiem bija sākotnējā atbilde <3 stundas, 10 24 stundu laikā. Maksimālā atbilde parasti vienas nedēļas laikā. Ārstēšanas ilgums >1 nedēļa līdz <1 gads. Nevēlamie blakusefekti bija viegli un pašierobežojoši. Rezultāti liecina, ka sublingvālais ketamīns var piedāvāt pieejamu ātru iejaukšanos akūtā pašnāvības risks.",
-        "lt": "Atvirų atsitikimų serija (n=16) su sublingvinių psichedelikų ketaminu (16 mg, 2-3 kartus per dieną) ūmiems savižudybės mąstymams pirminėje sveikatos priežiūroje. 88% reagavo symptomų palengvinimu arba pagerėjusia funkcionalumu; 8 pacientai parodė pradinį atsaką <3 valandas, 10 per 24 valandas. Maksimalus atsakas paprastai per savaitę. Gydymo trukmė >1 savaitė iki <1 metų. Nepageidaujami poveikiai buvo švelnūs ir savaime riboti. Rezultatai rodo, kad sublingvinis ketaminas gali suteikti pasiekiamą greitą intervenciją dėl ūmaus savižudybės pavojaus."
-      },
-      "notable": false,
-      "notable_reasons": null,
-      "relevance_score": 3,
-      "study_type": "case_report",
-      "substances": [
-        "ketamine"
-      ],
-      "added_at": "2026-12-10T23:16:03.804911+00:00"
     }
   ]
 }

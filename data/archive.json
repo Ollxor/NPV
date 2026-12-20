@@ -1,6 +1,44 @@
 {
   "items": [
     {
+      "title": "Knowledge and attitudes toward psychedelic-assisted psychotherapy among French patients with psychiatric and substance use disorders.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43216422/",
+      "source": "PubMed",
+      "date": "2026-12-16",
+      "authors": [
+        "Bezo Aurore",
+        "Miloudi Amine",
+        "Fauvel Baptiste"
+      ],
+      "doi": "10.1016/j.psychres.2026.117680",
+      "summary_en": "French cross-sectional study (n=201) examined knowledge and attitudes toward psychedelic-assisted therapy (PAT) among patients with psychiatric and/or substance use disorders. Results showed 44% lacked knowledge of therapeutic psychedelics, 51% questioned PAT's usefulness, 59% feared worsening psychiatric symptoms, and 45.5% worried about increased substance use. Prior psychedelic experiences, especially negative ones, significantly influenced perceptions.",
+      "notable": false,
+      "notable_reason": null,
+      "study_type": "observational",
+      "substances": [
+        "other"
+      ],
+      "added_at": "2026-12-20T12:43:18.691271+00:00"
+    },
+    {
+      "title": "Psychedelic therapies as emerging treatments for mental disorders: Promise, plurality, and the work still to be done.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43214195/",
+      "source": "PubMed",
+      "date": "2026-12-16",
+      "authors": [
+        "Husain M Ishrat"
+      ],
+      "doi": "10.1177/20451253261518424",
+      "summary_en": "This review examines psychedelics as emerging psychiatric treatments, discussing their therapeutic potential alongside methodological challenges. The article addresses current evidence, diverse treatment approaches, and remaining research gaps necessary for clinical implementation.",
+      "notable": false,
+      "notable_reason": null,
+      "study_type": "review",
+      "substances": [
+        "other"
+      ],
+      "added_at": "2026-12-20T12:43:18.691271+00:00"
+    },
+    {
       "title": "Reconciling discrepancies in psychedelic neuroimaging: A multi-site examination.",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43212850/",
       "source": "PubMed",

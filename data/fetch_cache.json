@@ -1,7 +1,33 @@
 {
-  "date": "2026-12-21",
-  "cached_at": "2026-12-21T14:12:22.765309+00:00",
+  "date": "2026-12-22",
+  "cached_at": "2026-12-22T13:28:14.948320+00:00",
   "articles": [
+    {
+      "title": "A complex intervention perspective on psychedelic-assisted psychotherapy: the role of music.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43224017/",
+      "source": "PubMed",
+      "abstract": "Music is played in almost every psychedelic-assisted psychotherapy (PAP) session and is one of the top contextual factors that trials should report. This narrative review examines how music acts on the brain, how it is used in PAP, and why it is difficult to study. We argue that PAP is a complex intervention in which music shapes the drug experience, and that standardization should apply to function rather than form.",
+      "date": "2026-09-15",
+      "authors": [
+        "Bacchi Pedro Starzynski",
+        "Barbosa Sabrina Lopes",
+        "Tomazela José Vitor Guedes"
+      ],
+      "doi": "10.1038/s44184-026-00243-0"
+    },
+    {
+      "title": "Substance Use Differences by Sexual Orientation and Gender.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43223184/",
+      "source": "PubMed",
+      "abstract": "The objective of this study was to examine patterns of substance use among heterosexual and sexual minority individuals who use substances and explore whether these patterns also differ by gender. Cisgender adults with a history of substance use (n=2694) in 15 US states were recruited via social media and completed an online questionnaire detailing past-90-day substance use for cannabis, cocaine, methamphetamine, prescription stimulants not as prescribed, MDMA, inhalants, sedatives, ketamine, hallucinogens, heroin, fentanyl, and prescription opioids not as prescribed. Gender moderated the relationship between sexual orientation and recent cannabis use. Heterosexual and sexual minority men did not differ in their cannabis use, but sexual minority women were more likely than heterosexual women to have recently used cannabis. There was a significant interaction between sexual orientation and gender for recent heroin use, but sexual minority status was not associated with heroin use in men or women. Sexual minority participants, regardless of gender, were more likely than heterosexual participants to have recently used inhalants. Sexual minority status is associated with use of some substances, but the association is specific to the substance and often to a person's gender.",
+      "date": "2026-12-15",
+      "authors": [
+        "Hawes Elizabeth S",
+        "Antenucci Rachel",
+        "Bontemps Andrew P"
+      ],
+      "doi": "10.1097/ADM.0000000000001819"
+    },
     {
       "title": "Knowledge and attitudes toward psychedelic-assisted psychotherapy among French patients with psychiatric and substance use disorders.",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43216422/",
@@ -228,32 +254,6 @@
         "Caufaglione Johanna"
       ],
       "doi": "10.4088/JCP.26lr16750"
-    },
-    {
-      "title": "Beyond Small Steps: The Need for More Robust Data on Hallucinogens and Psychosis-Reply to Forster and Caufaglione.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43190736/",
-      "source": "PubMed",
-      "abstract": "",
-      "date": "2026-12-02",
-      "authors": [
-        "Xu Kevin Y",
-        "Steinle Jacob T",
-        "Grucza Richard A"
-      ],
-      "doi": "10.4088/JCP.26lr16750a"
-    },
-    {
-      "title": "Clinical presentation of synthetic cannabinoid and other novel psychoactive substances use: a retrospective case series from a specialized addiction rehabilitation facility.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43189382/",
-      "source": "PubMed",
-      "abstract": "Evidence on the clinical presentation of synthetic cannabinoids (SCs) and other novel psychoactive substances (NPS) in the Middle East is limited. This study characterized the clinical, behavioural, and toxicological features of patients with SCs/NPS use presenting to Naufar Qatar's national specialized addiction rehabilitation centre. Retrospective electronic medical records review was conducted for patients at Naufar between March 2024 to October 2025 who had recent use confirmed by forensic toxicology. Data included demographics, primary substances of abuse, psychiatric and physical comorbidities, clinical and behavioural manifestations, point of care UDS findings, and confirmatory forensic toxicology results. 57 patients (mean age: 29.5) were included; 57.9% had completed secondary school to university education and 31.6% were employed. Stimulants, mainly methamphetamine (33.3%), then opioids (24.6%) and SCs (19.3%), were reported as primary substances of abuse, also reports of alcohol, cannabis and sedative hypnotics use. Psychiatric comorbidities were diagnosed in 54% of patients, predominantly anxiety, almost all patients recived an antidepressants and/or antipsychotics for psychiatric indications or sleep aid. Physical comorbidities were present in 84% mostly vitamin D deficiency, hypertension and asthma. 60 point-of-care UDS were negative for SCs/NPS. However, confirmatory forensic toxicology detected SCs including 5F-ADB [5F MDMB PINACA/5F ADB PINACA] (n=15), ADB-4en- PINACA (n=21), MDMB-4en-PINACA (n=24), MDMB-INACA (n=6), MDMB-BUTINACA (n=1), as well as the piperazine stimulant mCPP (n=11) and the psychedelic amphetamine analogue DFMDA (n=1). During intoxication/early withdrawal patients commonly exhibited psychiatrically; blunted cognition, paranoid ideation, hallucinations, mood instability, restricted affect and insomnia with day fatigue, with avoidant behaviour, poor participation, and reluctance towards medical evaluation or UDS. Somatically: ocular hyperaemia, eyelid heaviness/intermittent ptosis, pharyngodynia, nausea, vomiting, dyspepsia, elevated blood pressure and tachycardia, misattributed to viral infection or cardiovascular conditions. Severe cravings were reported post-withdrawal. Clinical and behavioural profile of SCs/NPS as 5F-ADB, ADB-4en- PINACA, MDMB-4en-PINACA and m-CPP use underscores a critical diagnostic gap, whereby routine point of care UDS failed, SCs were later identified by forensic toxicology. There is need for enhanced toxicological diagnostics capabilities and targeted clinical training of addiction and emergency care clinicians across the GCC to manage SCs/NPS use risk.",
-      "date": "2026-11-30",
-      "authors": [
-        "Kamal Rama",
-        "Ali Eied",
-        "Khelifi Safa"
-      ],
-      "doi": "10.3389/fpsyt.2026.1952111"
     },
     {
       "title": "Breaking: ARPA-H Seeks to Fund Phase 3 Psychedelic Trials for Addiction, with Cost-Plus Pricing Strings Attached",
@@ -568,7 +568,7 @@
       "url": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2018-004480-31/CZ",
       "source": "EU Clinical Trials Register",
       "abstract": "",
-      "date": "2026-12-21",
+      "date": "2026-12-22",
       "authors": [],
       "doi": ""
     },
@@ -577,7 +577,7 @@
       "url": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2020-005037-32/CZ",
       "source": "EU Clinical Trials Register",
       "abstract": "",
-      "date": "2026-12-21",
+      "date": "2026-12-22",
       "authors": [],
       "doi": ""
     },
@@ -586,7 +586,7 @@
       "url": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2021-002909-10/NL",
       "source": "EU Clinical Trials Register",
       "abstract": "",
-      "date": "2026-12-21",
+      "date": "2026-12-22",
       "authors": [],
       "doi": ""
     },
@@ -595,7 +595,7 @@
       "url": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2015-000550-37/NL",
       "source": "EU Clinical Trials Register",
       "abstract": "",
-      "date": "2026-12-21",
+      "date": "2026-12-22",
       "authors": [],
       "doi": ""
     },
@@ -604,7 +604,7 @@
       "url": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2021-000041-40/NL",
       "source": "EU Clinical Trials Register",
       "abstract": "",
-      "date": "2026-12-21",
+      "date": "2026-12-22",
       "authors": [],
       "doi": ""
     },
@@ -613,7 +613,7 @@
       "url": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2020-000829-55/DK",
       "source": "EU Clinical Trials Register",
       "abstract": "",
-      "date": "2026-12-21",
+      "date": "2026-12-22",
       "authors": [],
       "doi": ""
     },
@@ -622,7 +622,7 @@
       "url": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2020-002790-94/SE",
       "source": "EU Clinical Trials Register",
       "abstract": "",
-      "date": "2026-12-21",
+      "date": "2026-12-22",
       "authors": [],
       "doi": ""
     },
@@ -631,7 +631,7 @@
       "url": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2021-006200-33/FI",
       "source": "EU Clinical Trials Register",
       "abstract": "",
-      "date": "2026-12-21",
+      "date": "2026-12-22",
       "authors": [],
       "doi": ""
     },
@@ -640,7 +640,7 @@
       "url": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2019-004812-73/NL",
       "source": "EU Clinical Trials Register",
       "abstract": "",
-      "date": "2026-12-21",
+      "date": "2026-12-22",
       "authors": [],
       "doi": ""
     },
@@ -649,7 +649,7 @@
       "url": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2022-002369-14/BE",
       "source": "EU Clinical Trials Register",
       "abstract": "",
-      "date": "2026-12-21",
+      "date": "2026-12-22",
       "authors": [],
       "doi": ""
     },

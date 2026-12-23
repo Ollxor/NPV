@@ -1,6 +1,85 @@
 {
   "items": [
     {
+      "title": "Genotype-dependent transcriptomic and proteomic responses to chronic low-dose ketamine in the hippocampus of wild-type and Alzheimer's disease model mice.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43229657/",
+      "source": "PubMed",
+      "date": "2026-Dec-23",
+      "authors": [
+        "Lima-Filho Ricardo",
+        "Isaac Alinny R",
+        "de Lanna Cristovão A"
+      ],
+      "doi": "10.1002/alz.72018",
+      "summary_en": "Study of chronic low-dose ketamine (10 mg/kg every 5 days for 39 days) in wild-type and Alzheimer's disease model mice. Transcriptomic and proteomic analysis of hippocampal tissue showed that ketamine induced molecular signatures partially overlapping with AD pathology, with genotype-dependent effects. Findings suggest ketamine engages AD-associated pathways and warrant investigation of long-term neurological consequences.",
+      "notable": false,
+      "notable_reason": null,
+      "study_type": "preclinical",
+      "substances": [
+        "ketamine"
+      ],
+      "added_at": "2026-12-23T14:09:59.086871+00:00"
+    },
+    {
+      "title": "Exploratory safety, tolerability, and feasibility of psilocybin-assisted psychotherapy for adults with co-occurring treatment-resistant depression and cluster B personality disorders.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43228838/",
+      "source": "PubMed",
+      "date": "2026-09-16",
+      "authors": [
+        "Lipsitz Orly",
+        "Brudner Ryan M",
+        "Doyle Zoe"
+      ],
+      "doi": "10.1038/s44184-026-00248-9",
+      "summary_en": "First clinical trial of psilocybin-assisted psychotherapy (PAP) for treatment-resistant depression with comorbid cluster B personality disorders. Secondary analysis of 10 participants (7 completers) showed MADRS depression scores decreased from 30.4 to 22.3 at 6 months, with suicidal ideation declining from 3.2 to 1.2. No serious adverse events recorded. Results suggest PAP warrants further investigation in this challenging population.",
+      "notable": false,
+      "notable_reason": null,
+      "study_type": "case_report",
+      "substances": [
+        "psilocybin"
+      ],
+      "added_at": "2026-12-23T14:09:59.086871+00:00"
+    },
+    {
+      "title": "Single-dose Intravenous Ketamine Following a Medically Serious Suicide Attempt.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43226617/",
+      "source": "PubMed",
+      "date": "2026-12-22",
+      "authors": [
+        "Diaz Alexandre Paim",
+        "Rengasamy Manivel",
+        "Shivanekar Sharvari"
+      ],
+      "doi": "10.1056/EVIDoa2600258",
+      "summary_en": "Randomized controlled trial (n=200) comparing standard care with single-dose IV ketamine (0.5 mg/kg) in hospitalized adults post-suicide attempt. Ketamine showed no significant difference versus control in suicidal ideation reduction at Day 1 (SSI scores), though both groups improved. Effects over 30-day follow-up assessed using blinded clinician ratings.",
+      "notable": true,
+      "notable_reason": "RCT with n=200 in high-risk post-attempt population, addressing urgent psychiatric need with rapid-acting intervention during critical post-hospitalization window.",
+      "study_type": "rct",
+      "substances": [
+        "ketamine"
+      ],
+      "added_at": "2026-12-23T14:09:59.086871+00:00"
+    },
+    {
+      "title": "Ketamine Treatment in a Medical Setting after a Suicide Attempt - Who, When, and Where? It's Complicated.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43226620/",
+      "source": "PubMed",
+      "date": "2026-12-22",
+      "authors": [
+        "Cusin Cristina",
+        "Silbersweig David"
+      ],
+      "doi": "10.1056/EVIDe2600471",
+      "summary_en": "This article examines the clinical complexities of administering ketamine treatment in medical settings for patients following suicide attempts. It addresses key questions about patient selection, optimal timing of intervention, and appropriate treatment settings, highlighting that these decisions involve multiple intersecting clinical and practical considerations.",
+      "notable": false,
+      "notable_reason": null,
+      "study_type": "other",
+      "substances": [
+        "ketamine"
+      ],
+      "added_at": "2026-12-23T14:09:59.086871+00:00"
+    },
+    {
       "title": "A complex intervention perspective on psychedelic-assisted psychotherapy: the role of music.",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43224017/",
       "source": "PubMed",

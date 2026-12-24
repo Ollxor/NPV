@@ -3,13 +3,13 @@
     "PubMed": {
       "error_streak": 0,
       "zero_streak": 0,
-      "last_ok": "2026-12-23",
+      "last_ok": "2026-12-24",
       "alerted": false,
       "last_error": ""
     },
     "Semantic Scholar": {
       "error_streak": 0,
-      "zero_streak": 171,
+      "zero_streak": 172,
       "last_ok": "",
       "alerted": false,
       "last_error": ""
@@ -17,38 +17,38 @@
     "Psychedelic Alpha": {
       "error_streak": 0,
       "zero_streak": 0,
-      "last_ok": "2026-12-23",
+      "last_ok": "2026-12-24",
       "alerted": false,
       "last_error": ""
     },
     "DiVA": {
-      "error_streak": 1,
-      "zero_streak": 1,
-      "last_ok": "2026-12-22",
+      "error_streak": 0,
+      "zero_streak": 0,
+      "last_ok": "2026-12-24",
       "alerted": false,
-      "last_error": "HTTPSConnectionPool(host='www.diva-portal.org', port=443): Read timed out. (read timeout=20)"
+      "last_error": ""
     },
     "Europe PMC": {
       "error_streak": 0,
       "zero_streak": 0,
-      "last_ok": "2026-12-23",
+      "last_ok": "2026-12-24",
       "alerted": false,
       "last_error": ""
     },
     "EU Clinical Trials Register": {
       "error_streak": 0,
       "zero_streak": 0,
-      "last_ok": "2026-12-23",
+      "last_ok": "2026-12-24",
       "alerted": false,
       "last_error": ""
     },
     "OpenAIRE": {
       "error_streak": 0,
       "zero_streak": 0,
-      "last_ok": "2026-12-23",
+      "last_ok": "2026-12-24",
       "alerted": false,
       "last_error": ""
     }
   },
-  "last_updated": "2026-12-23T13:05:15.254295+00:00"
+  "last_updated": "2026-12-24T13:13:13.202295+00:00"
 }

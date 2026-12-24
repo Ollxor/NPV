@@ -1,6 +1,58 @@
 {
   "items": [
     {
+      "title": "Breaking: FDA Accepts Compass’ Psilocybin NDA, Says It Plans to Act Early",
+      "url": "https://psychedelicalpha.com/news/breaking-fda-accepts-compass-psilocybin-nda-says-it-plans-to-act-early/",
+      "source": "Psychedelic Alpha",
+      "date": "2026-12-23",
+      "authors": [],
+      "doi": "",
+      "summary_en": "The FDA has accepted Compass Pathways' New Drug Application for psilocybin-assisted therapy in treatment-resistant depression, signaling plans for expedited review. This regulatory milestone represents significant progress toward potential clinical availability of psilocybin treatments.",
+      "notable": true,
+      "notable_reason": "FDA acceptance of NDA and commitment to early action is a pivotal regulatory milestone toward potential approval of psilocybin-assisted therapy.",
+      "study_type": "other",
+      "substances": [
+        "psilocybin"
+      ],
+      "added_at": "2026-12-24T14:11:25.996036+00:00"
+    },
+    {
+      "title": "Maintenance and therapeutic benefits following ketamine-assisted therapy in adults with depressive disorders: A scoping review.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43234226/",
+      "source": "PubMed",
+      "date": "2026-12-23",
+      "authors": [
+        "Tsang Vivian W L",
+        "Thapar Alisha",
+        "Chen Frank X F"
+      ],
+      "doi": "10.1016/j.jad.2026.122917",
+      "summary_en": "A scoping review examined maintenance strategies following ketamine-assisted therapy (KAT) for depression. Only six studies met criteria, revealing substantial heterogeneity in approaches: continued ketamine dosing, psychotherapy, combined pharmacotherapy, or structured follow-up. Continued administration generally preserved acute antidepressant response, but dosing schedules, remission criteria, and relapse definitions varied inconsistently across studies.",
+      "notable": false,
+      "notable_reason": null,
+      "study_type": "review",
+      "substances": [
+        "ketamine"
+      ],
+      "added_at": "2026-12-24T14:11:25.996036+00:00"
+    },
+    {
+      "title": "Small Trial, Big Effect? Sandeep Nayak on Psilocybin for Opioid Use Disorder",
+      "url": "https://psychedelicalpha.com/news/small-trial-big-effect-sandeep-nayak-on-psilocybin-for-opioid-use-disorder/",
+      "source": "Psychedelic Alpha",
+      "date": "2026-12-24",
+      "authors": [],
+      "doi": "",
+      "summary_en": "Johns Hopkins researchers published a preprint of BIPOD, a randomised trial examining psilocybin (30 mg single dose) combined with buprenorphine for opioid use disorder. Using a Bayesian sequential design, the trial met its efficacy stopping criterion unusually rapidly, suggesting potentially significant treatment effects.",
+      "notable": false,
+      "notable_reason": null,
+      "study_type": "rct",
+      "substances": [
+        "psilocybin"
+      ],
+      "added_at": "2026-12-24T14:11:25.996036+00:00"
+    },
+    {
       "title": "Genotype-dependent transcriptomic and proteomic responses to chronic low-dose ketamine in the hippocampus of wild-type and Alzheimer's disease model mice.",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43229657/",
       "source": "PubMed",

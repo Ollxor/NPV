@@ -1,7 +1,32 @@
 {
-  "date": "2026-12-24",
-  "cached_at": "2026-12-24T13:13:13.202786+00:00",
+  "date": "2026-12-25",
+  "cached_at": "2026-12-25T13:01:23.562356+00:00",
   "articles": [
+    {
+      "title": "Affective instability and the pharmacology of neuronal self-regulation in bipolar disorder.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43240782/",
+      "source": "PubMed",
+      "abstract": "Affective instability in bipolar disorder includes persistent depressive or manic symptoms, mixed features, rapid cycling, and recurrence despite treatment. This narrative review examines the pharmacology of neuronal self-regulation as a conceptual framework for understanding these clinical problems and selecting complementary treatments. Neuronal excitability, synaptic plasticity, circadian regulation, neurotransmitter signaling, and cellular bioenergetics are implicated in affective regulation, but their relationship to individual drug response remains incompletely established. Treatment resistance should be assessed by episode polarity, adequacy of exposure, adherence, and the durability of response. Lithium, valproate, lamotrigine, and second-generation antipsychotics have distinct phase-specific profiles. Combination treatment may address residual morbidity without sacrificing established benefit. Adjunctive antidepressants and supraphysiological thyroid hormone require individualized assessment because their evidence and destabilization risks differ across populations. Electroconvulsive therapy remains an important option for severe refractory episodes. Adjunctive intravenous ketamine has short-term randomized evidence in bipolar depression, but controlled maintenance evidence is lacking. Intranasal esketamine has more limited bipolar-specific evidence. Evidence for other investigational adjuncts remains limited or inconsistent. We propose a phase-sensitive framework linking clinical phenotype, pharmacological rationale, evidence strength, and longitudinal outcomes. The central distinction is between acute symptom reduction and sustained affective stability, which must be demonstrated clinically rather than inferred from molecular mechanisms.",
+      "date": "2026-12-24",
+      "authors": [
+        "Bourin Michel",
+        "Ballaz Santiago"
+      ],
+      "doi": "10.1016/j.pnpbp.2026.112074"
+    },
+    {
+      "title": "Longitudinal behavioral responses to ketamine, methionine, and Lactobacillus rhamnosus GG in a zebrafish model of schizophrenia-relevant mechanisms.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43239667/",
+      "source": "PubMed",
+      "abstract": "Schizophrenia (SCZ) involves glutamatergic dysfunction, epigenetic alterations, and potential microbiota-brain interactions. This study investigated the longitudinal behavioral effects of ketamine (KET), methionine (MET), and Lactobacillus rhamnosus GG (LGG) coadministration in adult zebrafish. Fish were exposed daily for 7 days to KET (20 or 40 mg/L), MET (4.5 or 6.0 mM), or corresponding LGG cotreatments. Behavioral endpoints were assessed after each exposure and analyzed using mixed-effects models. Significant Time, Treatment, and Time × Treatment effects were observed for social-arm occupancy, entry frequency, mean distance from the social zone, swimming distance, velocity, and mobility (all P < 0.05). Social-arm occupancy decreased across KET-based conditions at D4, while social-arm entry frequency showed an early increase with KET 40 mg/L at D1, followed by reductions across several KET- and MET-based conditions at D6. Locomotor responses were transient and directionally variable. Zone-transition frequency showed an overall Treatment effect without significant temporal effects or interaction. Direct comparisons revealed no significant behavioral differences between KET- or MET-treated groups and their corresponding LGG cotreatment groups (all Šídák-adjusted P > 0.05). Overall, KET and MET induced time-dependent behavioral alterations, with KET producing the clearest early locomotor effects. LGG coadministration did not significantly modify these responses. These findings highlight the value of longitudinal zebrafish assessment for investigating selected SCZ-relevant pharmacological and epigenetic perturbations.",
+      "date": "2026-12-22",
+      "authors": [
+        "Nita Ilinca-Bianca",
+        "Ilie Ovidiu-Dumitru",
+        "Ciobica Alin"
+      ],
+      "doi": "10.1097/FBP.0000000000000907"
+    },
     {
       "title": "Maintenance and therapeutic benefits following ketamine-assisted therapy in adults with depressive disorders: A scoping review.",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43234226/",
@@ -230,32 +255,6 @@
         "Kato Takahiro A"
       ],
       "doi": "10.1002/pcn5.70466"
-    },
-    {
-      "title": "Profiles of Distress in OCD: Anhedonia Across a Continuum of General Distress.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43195199/",
-      "source": "PubMed",
-      "abstract": "Obsessive-compulsive disorder (OCD) is clinically heterogeneous, and its relationship with anhedonia, a diminished capacity for pleasure, remains unclear. This study identified profiles of general distress in adults with OCD and examined their association with anhedonia. In this cross-sectional investigation, a",
-      "date": "2026-12-14",
-      "authors": [
-        "Zaboski Brian A",
-        "Jones Katherine",
-        "Mattera Elizabeth F"
-      ],
-      "doi": "10.1155/da/1039397"
-    },
-    {
-      "title": "Subanesthetic nitrous oxide alters large-scale network organization and insula connectivity during visual stimulation.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43193559/",
-      "source": "PubMed",
-      "abstract": "Pharmacological agents that alter consciousness, including classic psychedelics and non-classic agents such as nitrous oxide, are known to affect multiple domains of conscious experience, including visual perception. While most neuroimaging studies rely on resting-state data to characterize altered states of consciousness, task-based approaches enable investigation of specific perceptual domains. Here, we examine the visual domain using task-based functional magnetic resonance imaging in healthy adults before and during administration of subanesthetic nitrous oxide (35% in oxygen). Participants viewed a flashing annulus checkerboard and rated its sensory attributes, including perceived intensity and unpleasantness. Functional connectivity and large-scale network analyses show that nitrous oxide reduces network modularity and disrupts the hierarchical organization of large-scale brain networks, with the strongest effects in higher-order integrative systems and relative preservation of visual networks. Reduced coupling between the anterior insula and anterior cingulate and lateral occipital cortices is associated with greater subjective unpleasantness. These findings indicate that altered visual experience under nitrous oxide reflects reorganization of large-scale integrative brain networks and disrupted salience integration rather than changes within visual networks themselves.",
-      "date": "2026-08-31",
-      "authors": [
-        "Pouyan Niloufar",
-        "Kaplan Chelsea M",
-        "Larkin Tony E"
-      ],
-      "doi": "10.1038/s42003-026-10838-0"
     },
     {
       "title": "Small Trial, Big Effect? Sandeep Nayak on Psilocybin for Opioid Use Disorder",
@@ -555,22 +554,24 @@
       "doi": "10.1016/j.omta.2026.201890"
     },
     {
-      "title": "Virtual reality as sensory anchoring during esketamine treatment: A mechanistic hypothesis on partially separable dissociative and antidepressant effects.",
-      "url": "https://doi.org/10.1016/j.jad.2026.122853",
+      "title": "Revisiting the chemistry of Anadenanthera peregrina (L.) Speg., a traditional source of psychedelic snuffs in South America.",
+      "url": "https://doi.org/10.1016/j.jep.2026.122765",
       "source": "Europe PMC",
-      "abstract": "",
-      "date": "2026-12-08",
+      "abstract": "<h4>Ethnopharmacological relevance</h4>South American indigenous ethnic groups have long utilized Anadenanthera peregrina (L.) Speg. in the preparation of psychoactive snuffs for ritualistic and medicinal practices. However, most chemical investigations in the literature are based on classical phytochemical studies from the mid-20th century.<h4>Aim of the study</h4>To update the current knowledge on the metabolic profile of A. peregrina seeds and bark using modern analytical approaches, revisiting and expanding upon previous chemical reports.<h4>Materials and methods</h4>Seed and bark extracts from four A. peregrina individuals, representing two varieties collected in Southeast Brazil, were analyzed by ultra-performance liquid chromatography coupled to high-resolution mass spectrometry (UPLC-HRMS) and Nuclear Magnetic Resonance (NMR) spectroscopy. Metabolic profiles were compared through complementary univariate and multivariate statistical analyses.<h4>Results</h4>Distinct metabolic profiles were observed between seed and bark extracts. Non-substituted tryptamine (TR), N-methyltryptamine (NMT), and N,N-dimethyltryptamine (DMT) were found mainly in bark samples. Conversely, 5-hydroxy-N,N-dimethyltryptamine (5-OH-DMT, bufotenine) and its putatively annotated glycosylated derivatives are concentrated in seeds, which may suggest that 5-OH-DMT is accumulated and stored in a specialized manner. Regarding methoxy-substituted derivatives, while 5-methoxy-N,N-dimethyltryptamine (5-MeO-DMT) was annotated in both seed and bark extracts, 5-methoxytryptamine (5-MeO-T) was only detected in bark samples.<h4>Conclusions</h4>This study represents the first report of 5-MeO-T in Anadenanthera spp. and improves the chemical knowledge of A. peregrina. It suggests the occurrence of tryptamine glycosides and the tissue-specific accumulation of 5-substituted tryptamines, providing new insights into their biosynthesis and potential functional roles.",
+      "date": "2026-12-11",
       "authors": [
-        "Nagamine T."
+        "Alves MF",
+        "Katchborian-Neto A",
+        "Gonçalves MM"
       ],
-      "doi": "10.1016/j.jad.2026.122853"
+      "doi": "10.1016/j.jep.2026.122765"
     },
     {
       "title": "CZ",
       "url": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2018-004480-31/CZ",
       "source": "EU Clinical Trials Register",
       "abstract": "",
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "authors": [],
       "doi": ""
     },
@@ -579,7 +580,7 @@
       "url": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2020-005037-32/CZ",
       "source": "EU Clinical Trials Register",
       "abstract": "",
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "authors": [],
       "doi": ""
     },
@@ -588,7 +589,7 @@
       "url": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2021-002909-10/NL",
       "source": "EU Clinical Trials Register",
       "abstract": "",
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "authors": [],
       "doi": ""
     },
@@ -597,7 +598,7 @@
       "url": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2015-000550-37/NL",
       "source": "EU Clinical Trials Register",
       "abstract": "",
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "authors": [],
       "doi": ""
     },
@@ -606,7 +607,7 @@
       "url": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2021-000041-40/NL",
       "source": "EU Clinical Trials Register",
       "abstract": "",
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "authors": [],
       "doi": ""
     },
@@ -615,7 +616,7 @@
       "url": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2020-000829-55/DK",
       "source": "EU Clinical Trials Register",
       "abstract": "",
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "authors": [],
       "doi": ""
     },
@@ -624,7 +625,7 @@
       "url": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2020-002790-94/SE",
       "source": "EU Clinical Trials Register",
       "abstract": "",
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "authors": [],
       "doi": ""
     },
@@ -633,7 +634,7 @@
       "url": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2021-006200-33/FI",
       "source": "EU Clinical Trials Register",
       "abstract": "",
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "authors": [],
       "doi": ""
     },
@@ -642,7 +643,7 @@
       "url": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2019-004812-73/NL",
       "source": "EU Clinical Trials Register",
       "abstract": "",
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "authors": [],
       "doi": ""
     },
@@ -651,7 +652,7 @@
       "url": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2022-002369-14/BE",
       "source": "EU Clinical Trials Register",
       "abstract": "",
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "authors": [],
       "doi": ""
     },

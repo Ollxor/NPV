@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T14:12:13.141682+00:00",
+  "generated_at": "2026-12-25T14:09:52.131338+00:00",
   "items": [
     {
       "title": "Attitudes of Dutch Addiction Care Professionals Towards Psychedelic-Assisted Therapy for Substance Use Disorders: A Mixed-Methods Study.",
@@ -96,6 +96,36 @@
         "other"
       ],
       "added_at": "2026-11-02T16:23:16.533919+00:00"
+    },
+    {
+      "title": "Affective instability and the pharmacology of neuronal self-regulation in bipolar disorder.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43240782/",
+      "source": "PubMed",
+      "date": "2026-12-24",
+      "authors": [
+        "Bourin Michel",
+        "Ballaz Santiago"
+      ],
+      "doi": "10.1016/j.pnpbp.2026.112074",
+      "summaries": {
+        "en": "Narrative review examining neuronal self-regulation mechanisms in bipolar affective instability. Discusses how neuronal excitability, synaptic plasticity, circadian regulation, and cellular bioenergetics relate to mood symptoms and treatment response. Reviews phase-specific profiles of lithium, valproate, lamotrigine, and antipsychotics, alongside combination strategies. Addresses ketamine and esketamine evidence, treatment resistance assessment, and electroconvulsive therapy. Proposes phase-sensitive framework for individualized treatment selection.",
+        "sv": "Narrativ översikt över neuronala självreguleringmekanismer vid bipolär affektiv instabilitet. Diskuterar hur neuronell excitabilitet, synaptisk plasticitet, cirkadian reglering och cellulär bioenergetik relaterar till stämningssymtom och behandlingssvar. Granskar fasspecifika profiler för litium, valproat, lamotrigin och antipsykotika, tillsammans med kombinationsstrategier. Adresserar ketamin- och eskétaminevidensoch bedömning av behandlingsresistans. Föreslår fasöljande ramverk för individualiserad behandlingsval.",
+        "no": "Narrativ oversikt over nevronale selvreguleringmekanismer ved bipolar affektiv ustabilitet. Diskuterer hvordan nevronell eksitabilitet, synaptisk plastisitet, sirkadiansk regulering og cellulær bioenergetikk relaterer til stemningsymptomer og behandlingsrespons. Gjennomgår fasespesifikke profiler for litium, valproat, lamotrigin og antipsykotika, sammen med kombinasjonsstrategier. Tar opp ketamin- og esketamin-evidens, vurdering av behandlingsmotstand og elektrokonvulsiv terapi.",
+        "da": "Narrativ oversigt over neuronale selvreguleringmekanismer ved bipolar affektiv ustabilitet. Diskuterer hvordan neuronal eksitabilitet, synaptisk plasticitet, cirkadian regulering og cellulær bioenergetik relaterer til stemningssymptomer og behandlingssvar. Gennemgår fasespeficikke profiler for lithium, valproat, lamotrigin og antipsykotika, sammen med kombinationsstrategier. Adresserer ketamin- og esketamin-evidens og behandlingsresistensvurdering.",
+        "fi": "Narratiivinen katsaus hermosolujen itseregulointimekanismeista kaksisuuntaisessa affektiivisessa epävakaudessa. Käsittelee, kuinka hermosolujen herkkyyden muutokset, synaptinen plastisuus, sirkaadiaalinen säätely ja solujen bioenergetiikka liittyvät mielialan oireisiin ja hoitoon vasteeseen. Tarkastelee litiumin, valproaatin, lamotrigiinin ja antipsykoottien vaihekohtaisia profiileja. Käsittelee ketamiini- ja esketamiini-evidenssia ja hoitoresistenssin arviointia.",
+        "is": "Yfirlitskafn á taugafrumum sjálfseftirliti við tvískiptu tilfinningaóstöðugleika. Fjallar um hvernig taugafrumur berskjótun, samtengingarflerbreytni, sólhringaeftirlit og frumubioorkuefni tengast þunglyndieinkennum og meðferðarsvari. Yfirlit á sérfasasniðnum forstillingum lítíums, valproats, lamotrígins og andgeislafars. Tekur til ketamín- og esketamín-sönnun og mat meðferðaróviðkvæmni.",
+        "et": "Narratiivne ülevaade neuraalsete eneseregulatsioonimehhanismide kohta bipolaarses afektiivses ebastabiilsuses. Käsitleb, kuidas neuraalne ergutavus, sünaptiline plastilisus, tsirkaadiaalse regulatsioon ja rakuenergetika seostuvad meeleolumuutuste ja ravi reaktiivsusega. Vaatleb liitiumit, valproaati, lamotrigiin ja antipsühhootikume faasiomaste profiilide osas. Käsitleb ketamiini ja eskeetamiini tõendeid ning ravi resistentsuse hindamist.",
+        "lv": "Naratīvs pārskats par neironu pašregulācijas mehānismiem bipolārajā afektīvajā nestabilitātē. Aplūko, kā neironu eksitējamība, sinaptiski plasticitāte, cirkadiālā regulācija un šūnu bioenerģētika saistītas ar garastāvokļa simptomiem un ārstēšanas atbildi. Pārskata litija, valproāta, lamotrigīna un antipsihotisku līdzekļu fāzei specifiskos profilus. Aplūko ketamīna un eskētamīna pierādījumus un ārstēšanas rezistences novērtēšanu.",
+        "lt": "Naratyvi apžvalga apie neuronų savęs reguliavimo mechanizmus bipolinėje afektyvios nestabilumoje. Aptaria, kaip neuronų sužadinimas, sinaptinė plastičnost, cirkadinis reguliavimas ir ląstelių bioenergetika susiję su nuotaikos simptomais ir gydymo atsaku. Peržiūri licio, valproato, lamotrigino ir antipsichozinių vaistų fazei specifikus profilius. Nagrinėja ketamino ir esketamino įrodymą bei gydymo rezistencijos vertinimą."
+      },
+      "notable": false,
+      "notable_reasons": null,
+      "relevance_score": 3,
+      "study_type": "review",
+      "substances": [
+        "ketamine"
+      ],
+      "added_at": "2026-12-25T14:09:02.112518+00:00"
     },
     {
       "title": "Small Trial, Big Effect? Sandeep Nayak on Psilocybin for Opioid Use Disorder",
@@ -222,6 +252,37 @@
         "ketamine"
       ],
       "added_at": "2026-12-23T14:09:59.086871+00:00"
+    },
+    {
+      "title": "Longitudinal behavioral responses to ketamine, methionine, and Lactobacillus rhamnosus GG in a zebrafish model of schizophrenia-relevant mechanisms.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43239667/",
+      "source": "PubMed",
+      "date": "2026-12-22",
+      "authors": [
+        "Nita Ilinca-Bianca",
+        "Ilie Ovidiu-Dumitru",
+        "Ciobica Alin"
+      ],
+      "doi": "10.1097/FBP.0000000000000907",
+      "summaries": {
+        "en": "Zebrafish study examining ketamine, methionine, and probiotic Lactobacillus rhamnosus GG effects on schizophrenia-relevant behaviors over 7 days. Mixed-effects analysis revealed time-dependent changes in social behavior and locomotion with ketamine and methionine; ketamine showed early locomotor effects. Probiotic coadministration did not significantly modify responses.",
+        "sv": "Zebrafiskestudie som undersökte ketamins, metioniners och probiotikan Lactobacillus rhamnosus GG:s effekter på schizofreni-relevanta beteenden under 7 dagar. Analys avslöjade tidsberoende förändringar i socialt beteende och lokomoktion; ketamin visade tidigaste effekter. Probiotika-sambehandling modifierade inte effekterna signifikant.",
+        "no": "Zebrafiskestudie som undersøkte ketamins, metioniners og probiotikumet Lactobacillus rhamnosus GG sine effekter på skizofreni-relevante atferdsmønster over 7 dagar. Analyse viste tidavhengige endringer i sosial atferd og lokomosjonsrespons; ketamin viste tidligste effekter. Probiotika-sambehandling modifiserte ikke responsene signifikant.",
+        "da": "Zebrafiskestudie, der ketamin, methionin og probiotikumet Lactobacillus rhamnosus GG blev undersøgt for effekter på skizofreni-relevante adfærdsmønstre over 7 dage. Analysen viste tidsafhængige ændringer i social adfærd og lokomotion; ketamin viste tidligste effekter. Probiotika-sambehandling modificerede ikke responserne signifikant.",
+        "fi": "Silakkatutkimus, jossa tutkittiin ketamiinin, metioniinin ja probioottisen Lactobacillus rhamnosus GG:n vaikutuksia skitsofrenian kannalta relevantteihin käyttäytymiseen 7 päivän ajan. Analyysi paljasti aikasidonnaisia muutoksia sosiaalisessa käyttäytymisessä ja lokomotoriikassa; ketamiini osoitti varhaisimpia vaikutuksia. Probioottien samanaikainen antaminen ei muuttanut vaikutuksia merkitsevästi.",
+        "is": "Silungrannsókn sem kannaði áhrif ketamíns, metjóníns og probiótikunsins Lactobacillus rhamnosus GG á hegðun sem skær við sýkótísku mörkum yfir 7 daga. Greining leiddi í ljós tíðaháða breytingar á félagslegri hegðun og hreyfingu; ketamín sýndi fyrstu áhrif. Samtímanotkun próbiónika breitti ekki svörum umtalsvert.",
+        "et": "Kalakatsetus, kus uuriti ketamiini, metiooniini ja probiootikumi Lactobacillus rhamnosus GG mõjusid skisofreniaga seotud käitumisele 7 päeva jooksul. Analüüs näitas ajast sõltuvaid muutusi sotsiaalses käitumises ja lokomotoorses reaktsioonis; ketamiinil olid varasemad mõjud. Probiootikumide samaaegne kasutamine muutis reaktsioone märkimisväärselt.",
+        "lv": "Zivju pētījums, kurā pētīja ketamīna, metionīna un probiotika Lactobacillus rhamnosus GG ietekmi uz ar šizofrēniju saistītu uzvedību 7 dienas. Analīze parādīja laika atkarīgus pārmaiņas sociālajā uzvedībā un lokomocijā; ketamīnam bija agrīnākā ietekme. Probiotika vienlaicīga lietošana nozīmīgi neietekmēja atbildes.",
+        "lt": "Žuvų tyrimas, kuriame tirtų ketamino, metionino ir probiotiko Lactobacillus rhamnosus GG poveikis į su šizofreniją susijusį elgesį per 7 dienas. Analizė parodė nuo laiko priklausomus pokyčius socialiniame elgesyje ir lokomocijoje; ketaminas parodė ankstyviausius poveikius. Probiotiko bendras naudojimas reikšmingai nepakeitė atsakų."
+      },
+      "notable": false,
+      "notable_reasons": null,
+      "relevance_score": 3,
+      "study_type": "preclinical",
+      "substances": [
+        "ketamine"
+      ],
+      "added_at": "2026-12-25T14:09:02.112518+00:00"
     },
     {
       "title": "Single-dose Intravenous Ketamine Following a Medically Serious Suicide Attempt.",
@@ -721,6 +782,37 @@
         "psilocybin"
       ],
       "added_at": "2026-12-12T22:33:18.238556+00:00"
+    },
+    {
+      "title": "Revisiting the chemistry of Anadenanthera peregrina (L.) Speg., a traditional source of psychedelic snuffs in South America.",
+      "url": "https://doi.org/10.1016/j.jep.2026.122765",
+      "source": "Europe PMC",
+      "date": "2026-12-11",
+      "authors": [
+        "Alves MF",
+        "Katchborian-Neto A",
+        "Gonçalves MM"
+      ],
+      "doi": "10.1016/j.jep.2026.122765",
+      "summaries": {
+        "en": "Revisiting the chemistry of Anadenanthera peregrina (L.) Speg., a traditional source of psychedelic snuffs in South America.",
+        "sv": "Revisiting the chemistry of Anadenanthera peregrina (L.) Speg., a traditional source of psychedelic snuffs in South America.",
+        "no": "Revisiting the chemistry of Anadenanthera peregrina (L.) Speg., a traditional source of psychedelic snuffs in South America.",
+        "da": "Revisiting the chemistry of Anadenanthera peregrina (L.) Speg., a traditional source of psychedelic snuffs in South America.",
+        "fi": "Revisiting the chemistry of Anadenanthera peregrina (L.) Speg., a traditional source of psychedelic snuffs in South America.",
+        "is": "Revisiting the chemistry of Anadenanthera peregrina (L.) Speg., a traditional source of psychedelic snuffs in South America.",
+        "et": "Revisiting the chemistry of Anadenanthera peregrina (L.) Speg., a traditional source of psychedelic snuffs in South America.",
+        "lv": "Revisiting the chemistry of Anadenanthera peregrina (L.) Speg., a traditional source of psychedelic snuffs in South America.",
+        "lt": "Revisiting the chemistry of Anadenanthera peregrina (L.) Speg., a traditional source of psychedelic snuffs in South America."
+      },
+      "notable": false,
+      "notable_reasons": null,
+      "relevance_score": 3,
+      "study_type": "preclinical",
+      "substances": [
+        "other"
+      ],
+      "added_at": "2026-12-25T14:09:02.112518+00:00"
     },
     {
       "title": "Clinical guidance on psilocybin-assisted psychotherapy for depression: A rapid review and thematic analysis.",
@@ -1849,108 +1941,6 @@
       "study_type": "observational",
       "substances": [
         "psilocybin"
-      ],
-      "added_at": "2026-11-30T19:35:37.968060+00:00"
-    },
-    {
-      "title": "The New Mexico Medical Psilocybin Act and current trends in the United States psychedelic policy",
-      "url": "https://doi.org/10.1016/j.psyche.2026.100043",
-      "source": "OpenAIRE",
-      "date": "2026-12-01",
-      "authors": [
-        "Borbón, Diego"
-      ],
-      "doi": "10.1016/j.psyche.2026.100043",
-      "summaries": {
-        "en": "New Mexico enacted the Medical Psilocybin Act in April 2025, establishing the first statewide regulated medical psilocybin program. Licensed clinicians will provide psilocybin to qualified patients for treatment-resistant depression, PTSD, substance use disorders, and end-of-life care. The program includes producer and clinician licensing, an advisory board, and equity and research funds, with implementation targeted for end of 2026. This policy is situated within broader U.S. psychedelic policy trends including decriminalization, regulated services, and medical programs.",
-        "sv": "New Mexico antog Medical Psilocybin Act i april 2025 och etablerade det första statliga reglerade medicinska psilo­cybin-programmet. Licensierade kliniker kommer att förskriva psilo­cybin till kvalificerade patienter för behandlingsresistent depression, PTSD, missbruks­störningar och palliativ vård. Programmet inkluderar licensering av producenter och kliniker, en rådgivande nämnd och medel för rättvisa och forskning, med implementering målsatt till slutet av 2026. Denna politik placeras inom bredare amerikanska psilo­cybin-politiska trender.",
-        "no": "New Mexico vedtok Medical Psilocybin Act i april 2025 og etablerte det første statlige regulerte medisinske psilosybin-programmet. Lisensierte kliniker vil ordinere psilosybin til kvalifiserte pasienter for behandlingsresistent depresjon, PTSD, rusmiddelbruk og palliativ omsorg. Programmet inkluderer lisensiering av produsenter og kliniker, et rådgivende styre og midler for rettferdighet og forskning, med implementering målsatt mot slutten av 2026. Denne politikken plasseres innenfor bredere amerikansk psilo­sybin-politikk.",
-        "da": "New Mexico vedtog Medical Psilocybin Act i april 2025 og etablerede det første statsligt regulerede medicinske psilocybin-program. Licenserede klinikere vil ordinere psilocybin til kvalificerede patienter til behandlingsresistent depression, PTSD, stofmisbrug og palliativ behandling. Programmet omfatter licensering af producenter og klinikere, et rådgivende råd og midler til retfærdighed og forskning med implementering målsat til udgangen af 2026. Denne politik placeres inden for bredere amerikansk psilocybin-politik.",
-        "fi": "New Mexico hyväksyi Medical Psilocybin Act -lain huhtikuussa 2025 ja perusti ensimmäisen valtion­laajuisen säädellyn lääketieteellisen psilokyyni-ohjelman. Lisensoidut kliinikot voivat määrätä psilokyyniä päteville potilaille hoitoon­vastustukselliseen masennukseen, PTSD:hen, päihteiden käyttöhäiriöihin ja palliatiiviseen hoitoon. Ohjelma sisältää tuottajien ja kliinikkojen lisensoinnin, neuvoa-antavan neuvoston sekä oikeudenmukaisuus- ja tutkimusrahastot, toteutus­tavoitteena vuoden 2026 loppu.",
-        "is": "New Mexico samþykkti Medical Psilocybin Act í apríl 2025 og stofnaði fyrsta opinbera eftirlitskerfið fyrir læknisfræðilega psilókýbín­notkun. Leystu klínískar fagaðilar munu ávísa psilókýbíni fyrir hæfum sjúklingum til þjáðra meðferðarandneitunar, sálarfljapora, efnaberandi erfiðleika og dánardagra umönnunar. Áætlunin felur í sér leyfisveitingu, ráðgjafarstjórn og sjóði fyrir réttlætið og rannsóknir, með framkvæmd sem stefnt er á árslok 2026.",
-        "et": "New Mexico võttis aprilli 2025 vastu Medical Psilocybin Act'i ja lõi esimese osariigi tasandi reguleeritud meditsiinilise psilotsübiini programmi. Litsentseeritud kliinikud saavad ordineerida psilotsübiini kvalifitseeritud patsientidele ravi­vastupanulise depressiooni, PTSD, ainete kuritarvitamise ja palliatiivsete hoolduse jaoks. Programm sisaldab tootjate ja kliinikute litsentsieerimist, nõuandevõrgu ja õiglust ning uurimistööd rahastavia vahendeid, rakendamise sihtajaga 2026. aasta lõpp.",
-        "lv": "New Mexico aprīlī 2025 pieņēma Medical Psilocybin Act un izveidoja pirmo valsts regulēto medicīnisko psilocibīna programmu. Licencēti klīnicisti varēs nozīmēt psilocibīnu kvalificētiem pacientiem terapijai pret depresiju, PTSD, vielu lietošanas traucējumiem un palliatīvai aprūpei. Programma ietver ražotāju un klīnicistu licencēšanu, padomdevēju padomi un vienlīdzības un pētniecības fondus, ieviešanas mērķis gads 2026. gada beigās.",
-        "lt": "New Mexico balandžio 2025 m. priėmė Medical Psilocybin Act ir sukūrė pirmą valstybės mastu reguliuojamą medicininę psilocinės programą. Licencijuoti klinicistai galės skirti psilocinę kvalifikuotiems pacientams, skiriant atsparioms depresijos formoms, PTSD, medžiagų vartojimo sutrikimams ir paliatyviajam priežiūrai. Programa apima atsiskaitomųjų ir klinikininkų licencijimą, patariamąją tarybą ir lygybės bei mokslinių tyrimų fondus, iegyvendinti iki 2026 m. pabaigos."
-      },
-      "notable": true,
-      "notable_reasons": {
-        "en": "First legislated statewide medical psilocybin program in the U.S., representing a major national-level policy milestone beyond decriminalization or unregulated services.",
-        "sv": "Första lagstadgade statliga medicinska psilocybin-programmet i USA, vilket representerar en stor politisk milstolpe på nationell nivå bortom dekriminalisering eller oreglerade tjänster.",
-        "no": "Første lovfestet statlig medisinsk psilocybin-program i USA, som representerer en stor politisk milepæl på nasjonalt nivå utover dekriminalisering eller uregulerte tjenester.",
-        "da": "Første lovfæstet statsligt medicinalsk psilocybin-program i USA, der repræsenterer en stor politisk milepæl på nationalt niveau ud over dekriminalisering eller uregulerede services.",
-        "fi": "Ensimmäinen lainsäädännöllisesti perustettu osavaltiotason lääketieteellinen psilocybin-ohjelma Yhdysvalloissa, joka edustaa merkittävää kansallisen tason politiikan virstanpylvästä dekriminalisaation tai sääntelemättömien palvelujen yli.",
-        "is": "Fyrsti lögbundinn psilocybin-lyfjaáætlun á ríkisstigi í Bandaríkjunum, sem táknar stórkostlega stefnumótun á landsvísu umfram afglæpavæðingu eða óreglustýrðar þjónustur.",
-        "et": "Esimene seadusega kinnitatud osariiklik meditsiiniline psilocybin-programm USA-s, mis esindab suurt riikliku tasandi poliitika verstapost väljaspool dekriminaliseerimist või reguleerimata teenuseid.",
-        "lv": "Pirmā likumā noteiktā štata līmeņa medicīniskā psilocīna programma ASV, kas atspoguļo lielu nacionālas politikas etapi ārpus dekriminalizācijas vai nereglamentētu pakalpojumu.",
-        "lt": "Pirmoji įstatyme nustatyta valstybės lygmens medicininė psilocibino programa JAV, vaizduojanti svarbią nacionalinio lygio politikos verstaklį, viršijant dekriminalizaciją ar nereguliaraus paslaugas."
-      },
-      "relevance_score": 4,
-      "study_type": "other",
-      "substances": [
-        "psilocybin",
-        "mdma"
-      ],
-      "added_at": "2026-11-30T19:35:37.968060+00:00"
-    },
-    {
-      "title": "Repeated intravenous ketamine treatment and paired associative stimulation-related changes in TMS-evoked activity of the dorsolateral prefrontal cortex in treatment-resistant depression: A TMS-EEG study.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43131784/",
-      "source": "PubMed",
-      "date": "2026-11-30",
-      "authors": [
-        "Taniguchi Keita",
-        "Kaneko Naotsugu",
-        "Wada Masataka"
-      ],
-      "doi": "10.1016/j.psychres.2026.117663",
-      "summaries": {
-        "en": "Double-blind RCT (n=29) using TMS-EEG to measure brain activity changes in treatment-resistant depression patients. Repeated ketamine (n=13) versus placebo (n=16) followed by paired associative stimulation. Ketamine increased beta-band oscillations (23-28 Hz) at 15 min post-stimulation in dorsolateral prefrontal cortex, while placebo decreased them. No significant correlation with symptom improvement observed.",
-        "sv": "Dubbelblind RCT (n=29) med TMS-EEG för att mäta hjärnaktivitet hos patienter med behandlingsresistent depression. Upprepad ketamin (n=13) mot placebo (n=16) följt av parad associativ stimulering. Ketamin ökade beta-bandoscillationer (23-28 Hz) 15 min efter stimulering i dorsolateral prefrontal cortex, medan placebo minskade dem. Ingen signifikant korrelation med symptomförbättring observerades.",
-        "no": "Dobbeltblindet RCT (n=29) med TMS-EEG for å måle hjerneaktivitet hos pasienter med behandlingsresistent depresjon. Gjentatt ketamin (n=13) versus placebo (n=16) fulgt av sammenkoblet assosativ stimulering. Ketamin økte beta-båndoscillasjoner (23-28 Hz) 15 min etter stimulering i dorsolateral prefrontal cortex, mens placebo reduserte dem. Ingen signifikant korrelasjon med symptomforbedring ble observert.",
-        "da": "Dobbeltblindet RCT (n=29) med TMS-EEG til måling af hjerneaktivitet hos patienter med behandlingsresistent depression. Gentagen ketamin (n=13) versus placebo (n=16) efterfulgt af paaret associativ stimulation. Ketamin øgede beta-båndoscillationer (23-28 Hz) 15 min efter stimulation i dorsolateral prefrontal cortex, mens placebo reducerede dem. Ingen signifikant korrelation med symptomforbedring blev observeret.",
-        "fi": "Kaksoissokkoutettu satunnaistettu kontrolloitu tutkimus (n=29) TMS-EEG:llä mitattiin aivoaktiivisuutta hoitoresistenteillä masennuspotilailla. Toistuva ketamiini (n=13) versus placebo (n=16) seurattuna pareittain assosoidulla stimulaatiolla. Ketamiini lisäsi beta-kaistojen värähtelyä (23-28 Hz) 15 minuuttia stimulaation jälkeen dorsolateraalisessa prefrontaalikorteksissa, kun taas placebo vähensi sitä. Merkittävää korrelaatiota oireiston paranemisen kanssa ei havaittu.",
-        "is": "Tvöfalt blindað slembiraðað samanburðarrannsókn (n=29) með TMS-EEG til að mæla heilastarfsemi hjá sjúklingum með meðferðarþolna þunglyndi. Endurtekin ketamín (n=13) á móti lyfleysu (n=16) og pöruð samtenging stimúlunar. Ketamín jók beta-benda sveiflur (23-28 Hz) 15 mínútum eftir stimúlun í dorsolateral prefrontal cortex, en lyfleysa minnkaði þær. Engin marktæk fylgni við bata einkennafléttu kom fram.",
-        "et": "Topeltpime randomiseeritud kontrollitud uuring (n=29) kasutades TMS-EEG-d aju aktiivsuse mõõtmiseks ravi-resistentse depressiooni patsientidel. Korduv ketamiin (n=13) versus platseebo (n=16) millele järgnes paariline assotsiatiivne stimulatsioon. Ketamiin suurendas beeta-ribade võnkumisi (23-28 Hz) stimulatsiooni järel 15 minutiga dorsolaateraalses prefrontaalkorteksis, samas kui platseebo neid vähendas. Märkimisväärseid korrelatsioone sümptomite paranemisega ei tuvastatud.",
-        "lv": "Dubultslēpts randomizēts kontrolēts pētījums (n=29), izmantojot TMS-EEG smadzeņu aktivitātes mērīšanai pacientiem ar ārstēšanai resistentu depresiju. Atkārtota ketamīna (n=13) salīdzinājums ar placebō (n=16), kam sekoja pāru asociatīvā stimulācija. Ketamīns palielināja beta-joslas svārstības (23-28 Hz) 15 minūtes pēc stimulācijas dorsolaterālajā prefrontālajā garozā, savukārt placebō tās samazināja. Nozīmīgas korelācijas ar simptomiem uzlabošanos netika konstatētas.",
-        "lt": "Dvigubai aklas randomizuota kontroliuojama studija (n=29), naudojant TMS-EEG smegenų aktyvumui matuoti ligonių, kurie atspario gydymui depresija. Pakartota ketaminas (n=13) vs placebo (n=16) po to sekė porinė asociacinė stimuliacija. Ketaminas padidino beta juostos svyravimus (23-28 Hz) 15 minučių po stimuliavimo dorsolateraliame priekinės žievės regione, tuo tarpu placebo juos sumažino. Reikšmingos koreliacijos su simptomų pagejimu nenustatyta."
-      },
-      "notable": false,
-      "notable_reasons": null,
-      "relevance_score": 4,
-      "study_type": "rct",
-      "substances": [
-        "ketamine"
-      ],
-      "added_at": "2026-12-04T15:11:26.924658+00:00"
-    },
-    {
-      "title": "Ultrasonic potentiation of ketamine neuromodulation.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43110117/",
-      "source": "PubMed",
-      "date": "2026-11-30",
-      "authors": [
-        "Roy Kanchan Sinha",
-        "Martinez Payton",
-        "Ewbank Sedona N"
-      ],
-      "doi": "10.1016/j.brs.2026.103272",
-      "summaries": {
-        "en": "Researchers developed SonoKet, ketamine-loaded liposomes activated by focused ultrasound to deliver the anesthetic to specific brain regions in rats. Using advanced chemical analysis, they found that ultrasound-triggered ketamine release produced greater neurotransmitter changes (glutamate, GABA, serotonin, dopamine) than equivalent free ketamine doses, with regional selectivity. This targeted approach may reduce systemic side effects while enhancing ketamine's neuromodulatory effects.",
-        "sv": "Forskare utvecklade SonoKet, ketiminladdade liposomer aktiverade av fokuserad ultraljud för att leverera anestesiet till specifika hjärnregioner hos råttor. Med kemisk analys fann de att ultraljudsutlöst ketaminfreisättning producerade större neurotransmittörförändringar (glutamat, GABA, serotonin, dopamin) än motsvarande fria ketiamindoser, med regional selektivitet. Denna riktad metod kan minska systemiska biverkningar samtidigt som ketiamins neuromodulerande effekter förstärks.",
-        "no": "Forskere utviklet SonoKet, ketaminlastede liposomer aktivert av fokusert ultralyd for å levere anestesimidlet til spesifikke hjerneregionder hos rotter. Ved bruk av kjemisk analyse fant de at ultralydutløst ketaminutslipp produserte større nevrotransmitterendringer (glutamat, GABA, serotonin, dopamin) enn tilsvarende frie ketamindoser, med regional selektivitet. Denne målrettede tilnærmingen kan redusere systemiske bivirkninger samtidig som ketamins neuromodulerande effekter styrkes.",
-        "da": "Forskere udviklede SonoKet, ketaminlastede liposomer aktiveret af fokuseret ultralyd til at levere anæstetikummet til specifikke hjernebereninger hos rotter. Gennem kemisk analyse fandt de, at ultralydudløst ketaminafgivelse producerede større neurotransmitterændringer (glutamat, GABA, serotonin, dopamin) end tilsvarende frie ketamindoser med regional selektivitet. Denne målrettet metode kan reducere systemiske bivirkninger, mens ketamins neuromodulerende effekter forøges.",
-        "fi": "Tutkijat kehittivät SonoKetin, ultäänellä aktivoitavaksi suunnitellut ketamiinia sisältävät liposomit, joilla anesteettiainetta voidaan toimittaa rotilta tarkasti määriteltyihin aivoalueisiin. Kemiallisin analyysein havaittiin, että ultraääni-laukaisema ketaminin vapautuminen tuotti suurempia neurotransmitteerimuutoksia (glutamaatti, GABA, serotoniini, dopamiini) kuin vastaavat vapaat ketamiinitipat, alueellisella valikoivuudella. Tämä kohdistettu lähestymistapa voi vähentää systeemisiä sivuvaikutuksia samalla vahvistamalla ketaminin neuromodulaattorivaikutuksia.",
-        "is": "Vísindamenn þróuðu SonoKet, ketamín-fullar liposomur virkjuð með beinum ofurtónum til að afhenda svæfingamidilinn til ákveðinna heila svæða hjá rótum. Með efnafræðilegri greiningu fundu þeir að ofurtóna-kveikt ketamín losun framleiddi stærri taugaflutningsefnabreytingar (glútamata, GABA, serótónín, dópamín) en sambærileg frjáls ketamín skammtar með svæðisbundu vali. Þessi markviss nálgun getur dregið úr almennum aukaverkunum á meðan hún eykur taugabreytandi áhrif ketamíns.",
-        "et": "Teadlased arendasid SonoKeti – ketamiiniga koormatud liposoomid, mida aktiveeritakse fokusseeritud ultraheligega, et toimetada anesteetikumi rotil konkreetsetesse ajupiirkondadesse. Keemilise analüüsiga leidsid nad, et ultraheligel aktiveeritud ketamiini vabaneminen tekitas suuremaid neurotransmitterite muutusi (glutamaat, GABA, serototoniin, dopamiin) kui vastavad vabad ketamiini doosid piirkonna selektiivsusega. See sihtotstarbelne lähenemisviis võib vähendada süsteemset kõrvaltoimeid, samal ajal tugevdades ketamiini neuromodulatoorset toimet.",
-        "lv": "Pētnieki izstrādāja SonoKet – ketamīnu noslodzētas liposomas, kuras aktivizē fokusēts ultraskans, lai nogādātu anestēziju peles smadzeņu noteiktiem reģioniem. Izmantojot ķīmisko analīzi, viņi atklāja, ka ultraskaņa aktivizēts ketamīna atbrīvošanās izraisīja lielākas neirotransmiteru izmaiņas (glutamāts, GABA, serotonīns, dopamīns) nekā salīdzināmas brīvas ketamīna devas ar reģionālu selektivitāti. Šī mērķtiecīgā pieeja var samazināt sistēmiskas blakusparādības, vienlaikus pastiprinot ketamīna neirommodulējošo iedarbību.",
-        "lt": "Mokslininkiai sukūrė SonoKet – ketaminu pakrautus liposomas, suaktyvintus sutelktomis ultragarsais, kad galima betarpiškai pristatyti anestetiką specifiniams žiurkių smegenų regionams. Naudojant cheminę analizę, jie nustatė, kad ultragarsu išskaidytas ketamino išsilaisvinimas sukėlė didesnius neurotransmiterių pokyčius (glutamatas, GABA, serotoninas, dopaminas) nei atitinkamos laisvos ketamino dozės su regionine selektyvumu. Šis tikslingas metodas gali sumažinti sisteminius šalutinius efektus, tuo pačiu sustiprinant ketamino neuromoduliaciją."
-      },
-      "notable": false,
-      "notable_reasons": null,
-      "relevance_score": 4,
-      "study_type": "preclinical",
-      "substances": [
-        "ketamine"
       ],
       "added_at": "2026-11-30T19:35:37.968060+00:00"
     }

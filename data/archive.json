@@ -1,6 +1,65 @@
 {
   "items": [
     {
+      "title": "Affective instability and the pharmacology of neuronal self-regulation in bipolar disorder.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43240782/",
+      "source": "PubMed",
+      "date": "2026-12-24",
+      "authors": [
+        "Bourin Michel",
+        "Ballaz Santiago"
+      ],
+      "doi": "10.1016/j.pnpbp.2026.112074",
+      "summary_en": "Narrative review examining neuronal self-regulation mechanisms in bipolar affective instability. Discusses how neuronal excitability, synaptic plasticity, circadian regulation, and cellular bioenergetics relate to mood symptoms and treatment response. Reviews phase-specific profiles of lithium, valproate, lamotrigine, and antipsychotics, alongside combination strategies. Addresses ketamine and esketamine evidence, treatment resistance assessment, and electroconvulsive therapy. Proposes phase-sensitive framework for individualized treatment selection.",
+      "notable": false,
+      "notable_reason": null,
+      "study_type": "review",
+      "substances": [
+        "ketamine"
+      ],
+      "added_at": "2026-12-25T14:09:02.112518+00:00"
+    },
+    {
+      "title": "Longitudinal behavioral responses to ketamine, methionine, and Lactobacillus rhamnosus GG in a zebrafish model of schizophrenia-relevant mechanisms.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43239667/",
+      "source": "PubMed",
+      "date": "2026-12-22",
+      "authors": [
+        "Nita Ilinca-Bianca",
+        "Ilie Ovidiu-Dumitru",
+        "Ciobica Alin"
+      ],
+      "doi": "10.1097/FBP.0000000000000907",
+      "summary_en": "Zebrafish study examining ketamine, methionine, and probiotic Lactobacillus rhamnosus GG effects on schizophrenia-relevant behaviors over 7 days. Mixed-effects analysis revealed time-dependent changes in social behavior and locomotion with ketamine and methionine; ketamine showed early locomotor effects. Probiotic coadministration did not significantly modify responses.",
+      "notable": false,
+      "notable_reason": null,
+      "study_type": "preclinical",
+      "substances": [
+        "ketamine"
+      ],
+      "added_at": "2026-12-25T14:09:02.112518+00:00"
+    },
+    {
+      "title": "Revisiting the chemistry of Anadenanthera peregrina (L.) Speg., a traditional source of psychedelic snuffs in South America.",
+      "url": "https://doi.org/10.1016/j.jep.2026.122765",
+      "source": "Europe PMC",
+      "date": "2026-12-11",
+      "authors": [
+        "Alves MF",
+        "Katchborian-Neto A",
+        "Gonçalves MM"
+      ],
+      "doi": "10.1016/j.jep.2026.122765",
+      "summary_en": "Revisiting the chemistry of Anadenanthera peregrina (L.) Speg., a traditional source of psychedelic snuffs in South America.",
+      "notable": false,
+      "notable_reason": null,
+      "study_type": "preclinical",
+      "substances": [
+        "other"
+      ],
+      "added_at": "2026-12-25T14:09:02.112518+00:00"
+    },
+    {
       "title": "Breaking: FDA Accepts Compass’ Psilocybin NDA, Says It Plans to Act Early",
       "url": "https://psychedelicalpha.com/news/breaking-fda-accepts-compass-psilocybin-nda-says-it-plans-to-act-early/",
       "source": "Psychedelic Alpha",

@@ -3,13 +3,13 @@
     "PubMed": {
       "error_streak": 0,
       "zero_streak": 0,
-      "last_ok": "2026-12-26",
+      "last_ok": "2026-12-27",
       "alerted": false,
       "last_error": ""
     },
     "Semantic Scholar": {
       "error_streak": 0,
-      "zero_streak": 174,
+      "zero_streak": 175,
       "last_ok": "",
       "alerted": false,
       "last_error": ""
@@ -17,38 +17,38 @@
     "Psychedelic Alpha": {
       "error_streak": 0,
       "zero_streak": 0,
-      "last_ok": "2026-12-26",
+      "last_ok": "2026-12-27",
       "alerted": false,
       "last_error": ""
     },
     "DiVA": {
-      "error_streak": 0,
-      "zero_streak": 0,
+      "error_streak": 1,
+      "zero_streak": 1,
       "last_ok": "2026-12-26",
       "alerted": false,
-      "last_error": ""
+      "last_error": "403 Client Error: Forbidden for url: https://www.diva-portal.org/smash/export.jsf?format=atom&query=psilocybin+OR+psykedelika&aq=%5B%5B%5D%5D&aq2=%5B%5B%5D%5D&aqe=%5B%5D&noOfRows=10&sortOrder=dateSort_sort_desc&onlyFullText=false&sf=all"
     },
     "Europe PMC": {
       "error_streak": 0,
       "zero_streak": 0,
-      "last_ok": "2026-12-26",
+      "last_ok": "2026-12-27",
       "alerted": false,
       "last_error": ""
     },
     "EU Clinical Trials Register": {
       "error_streak": 0,
       "zero_streak": 0,
-      "last_ok": "2026-12-26",
+      "last_ok": "2026-12-27",
       "alerted": false,
       "last_error": ""
     },
     "OpenAIRE": {
       "error_streak": 0,
       "zero_streak": 0,
-      "last_ok": "2026-12-26",
+      "last_ok": "2026-12-27",
       "alerted": false,
       "last_error": ""
     }
   },
-  "last_updated": "2026-12-26T12:24:16.319141+00:00"
+  "last_updated": "2026-12-27T12:38:59.877417+00:00"
 }

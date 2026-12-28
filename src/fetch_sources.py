@@ -5,12 +5,14 @@ import os
 import time
 import xml.etree.ElementTree as ET
 from dataclasses import asdict, dataclass, field
-from datetime import datetime
+from datetime import datetime, timedelta
 
 import feedparser
 import requests
 from bs4 import BeautifulSoup
 from dateutil import parser as date_parser
+
+import kb_xsearch
 
 
 HEADERS = {
@@ -45,9 +47,13 @@ FETCH_CACHE_FILE = os.path.join(_DATA_DIR, "fetch_cache.json")
 # into data/source_health.json so a source that silently dies (as
 # DART-Europe, OpenAIRE and EMCDDA all did) becomes visible. Distinguishing
 # an *error* from a legitimately-empty result is deliberate: sparse sources
-# like EUCTR or DiVA often return 0 with no problem, and shouldn't alarm.
+# like EUCTR or SwePub often return 0 with no problem, and shouldn't alarm.
 SOURCE_HEALTH_FILE = os.path.join(_DATA_DIR, "source_health.json")
 HEALTH_ALERT_THRESHOLD = 2  # consecutive error-runs before a source is flagged
+# Every source returns its latest items, so a long run of empty answers means
+# the query is broken even without an error (Semantic Scholar returned 0 for
+# 176 runs unnoticed). Working sources have never been empty more than 3 runs.
+ZERO_ALERT_THRESHOLD = 5
 _run_errors: dict[str, str] = {}
 
 
@@ -64,20 +70,19 @@ PUBMED_FETCH = (
     "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi"
     "?db=pubmed&rettype=abstract&retmode=xml"
 )
-SEMANTIC_SCHOLAR_API = (
-    "https://api.semanticscholar.org/graph/v1/paper/search"
-    "?query=psilocybin+OR+psychedelic+OR+mdma+OR+ayahuasca"
-    "&fields=title,abstract,year,authors,externalIds,publicationDate"
-    "&limit=10&sort=publicationDate"
-)
+# The bulk endpoint supports boolean queries ("|" = OR) and sorting. The plain
+# /paper/search does neither: it treated "OR" as a word and matched nothing.
+SEMANTIC_SCHOLAR_API = "https://api.semanticscholar.org/graph/v1/paper/search/bulk"
+SEMANTIC_SCHOLAR_QUERY = "psilocybin | psychedelic | mdma | ayahuasca"
+SEMANTIC_SCHOLAR_MAX = 10
 PSYCHEDELIC_ALPHA_RSS = "https://psychedelicalpha.com/feed/"
 PSYCHEDELIC_ALPHA_NEWS = "https://psychedelicalpha.com/news/"
-DIVA_ATOM = (
-    "https://www.diva-portal.org/smash/export.jsf"
-    "?format=atom&query=psilocybin+OR+psykedelika"
-    "&aq=%5B%5B%5D%5D&aq2=%5B%5B%5D%5D&aqe=%5B%5D"
-    "&noOfRows=10&sortOrder=dateSort_sort_desc&onlyFullText=false&sf=all"
+# Swepub harvests DiVA and the universities' own repositories.
+SWEPUB_TERMS = (
+    "psilocybin OR psilocin OR psykedelika OR psychedelic OR hallucinogen"
+    " OR mdma OR ayahuasca"
 )
+SWEPUB_MAX = 10
 
 # European sources
 EUROPE_PMC_API = (
@@ -232,7 +237,7 @@ def _save_health(data: dict) -> None:
 def _update_source_health(counts: dict[str, int]) -> None:
     """Record this run's per-source outcome. Tracks consecutive *error*-runs
     (hard failures — the real breakage signal) separately from zero-result
-    runs (which are normal for sparse sources like EUCTR/DiVA). Skipped on
+    runs (which are normal for sparse sources like EUCTR/SwePub). Skipped on
     dry runs so they don't perturb the persisted state."""
     if _cache_disabled():
         return
@@ -260,22 +265,26 @@ def _update_source_health(counts: dict[str, int]) -> None:
 
 def check_source_health() -> list[dict]:
     """Called by the alerter (the daily scan) after fetch_all(). Returns
-    sources that have newly crossed the error threshold, managing an
+    sources that have newly crossed the error or empty-result threshold, managing an
     'alerted' flag so each outage is reported once and re-armed on recovery.
-    Returns a list of {source, error_streak, last_error}."""
+    Returns a list of {source, error_streak, zero_streak, last_error}."""
     if _cache_disabled():
         return []
     data = _load_health()
     newly: list[dict] = []
     changed = False
     for name, st in data.get("sources", {}).items():
-        if st.get("error_streak", 0) >= HEALTH_ALERT_THRESHOLD:
+        if (
+            st.get("error_streak", 0) >= HEALTH_ALERT_THRESHOLD
+            or st.get("zero_streak", 0) >= ZERO_ALERT_THRESHOLD
+        ):
             if not st.get("alerted"):
                 st["alerted"] = True
                 changed = True
                 newly.append({
                     "source": name,
                     "error_streak": st.get("error_streak", 0),
+                    "zero_streak": st.get("zero_streak", 0),
                     "last_error": st.get("last_error", ""),
                 })
         elif st.get("alerted"):
@@ -377,47 +386,62 @@ def fetch_pubmed() -> list[Article]:
 # ── Semantic Scholar ────────────────────────────────────────────────────────
 
 
-def fetch_semantic_scholar() -> list[Article]:
+def search_semantic_scholar(date_from: str, date_to: str, limit: int) -> list[Article]:
+    """Newest papers in a date range (YYYY-MM-DD). Raises on failure."""
+    params = {
+        "query": SEMANTIC_SCHOLAR_QUERY,
+        "fields": "title,abstract,year,authors,externalIds,publicationDate",
+        "sort": "publicationDate:desc",
+        "publicationDateOrYear": f"{date_from}:{date_to}",
+    }
+    # 429s still happen now and then despite the API key, so back off and retry.
+    for wait in (3, 6, 12, 24, 0):
+        r = requests.get(
+            SEMANTIC_SCHOLAR_API,
+            params=params,
+            headers=_semantic_scholar_headers(),
+            timeout=30,
+        )
+        if r.status_code != 429 or not wait:
+            break
+        print(f"[Semantic Scholar] 429 rate-limited, retrying in {wait}s...")
+        time.sleep(wait)
+    r.raise_for_status()
+
     articles: list[Article] = []
+    for paper in (r.json().get("data") or [])[:limit]:
+        doi = (paper.get("externalIds") or {}).get("DOI", "")
+        articles.append(
+            Article(
+                title=(paper.get("title") or "").strip(),
+                url=(
+                    f"https://doi.org/{doi}"
+                    if doi
+                    else f"https://www.semanticscholar.org/paper/{paper.get('paperId', '')}"
+                ),
+                source="Semantic Scholar",
+                abstract=(paper.get("abstract") or "").strip(),
+                date=paper.get("publicationDate") or str(paper.get("year") or ""),
+                authors=[a.get("name", "") for a in (paper.get("authors") or [])[:3]],
+                doi=doi,
+            )
+        )
+    return articles
+
+
+def fetch_semantic_scholar() -> list[Article]:
     try:
-        # Semantic Scholar's free tier aggressively rate-limits (HTTP 429).
-        # Retry a few times with exponential backoff before giving up.
-        r = None
-        for attempt in range(4):
-            r = requests.get(SEMANTIC_SCHOLAR_API, headers=_semantic_scholar_headers(), timeout=20)
-            if r.status_code != 429:
-                break
-            wait = 2 ** attempt + 1  # 2, 3, 5, 9 seconds
-            print(f"[Semantic Scholar] 429 rate-limited, retrying in {wait}s...")
-            time.sleep(wait)
-        r.raise_for_status()
-        data = r.json().get("data", [])
-        for paper in data:
-            ext = paper.get("externalIds") or {}
-            doi = ext.get("DOI", "")
-            url = (
-                f"https://doi.org/{doi}"
-                if doi
-                else f"https://www.semanticscholar.org/paper/{paper.get('paperId', '')}"
-            )
-            authors = [
-                a.get("name", "") for a in (paper.get("authors") or [])[:3]
-            ]
-            articles.append(
-                Article(
-                    title=paper.get("title", "").strip(),
-                    url=url,
-                    source="Semantic Scholar",
-                    abstract=(paper.get("abstract") or "").strip(),
-                    date=paper.get("publicationDate") or str(paper.get("year", "")),
-                    authors=authors,
-                    doi=doi,
-                )
-            )
+        # Ending today keeps out papers with a future issue date.
+        today = datetime.utcnow()
+        return search_semantic_scholar(
+            (today - timedelta(days=60)).strftime("%Y-%m-%d"),
+            today.strftime("%Y-%m-%d"),
+            SEMANTIC_SCHOLAR_MAX,
+        )
     except Exception as e:
         print(f"[Semantic Scholar] Error: {e}")
         _record_error("Semantic Scholar", e)
-    return articles
+        return []
 
 
 # ── Psychedelic Alpha ───────────────────────────────────────────────────────
@@ -477,30 +501,38 @@ def fetch_psychedelic_alpha() -> list[Article]:
     return articles
 
 
-# ── DiVA ───────────────────────────────────────────────────────────────────
+# ── Swepub ─────────────────────────────────────────────────────────────────
 
 
-def fetch_diva() -> list[Article]:
+def fetch_swepub() -> list[Article]:
     articles: list[Article] = []
     try:
-        r = requests.get(DIVA_ATOM, headers=HEADERS, timeout=20)
-        r.raise_for_status()
-        feed = feedparser.parse(r.content)
-        for entry in feed.entries[:10]:
+        now = datetime.utcnow()
+        # Universities register publications late, so keep last year's in
+        # view during the first quarter.
+        years = f"{now.year - 1} OR {now.year}" if now.month <= 3 else str(now.year)
+        records = kb_xsearch.search(
+            f"({SWEPUB_TERMS}) AND år:({years})", HEADERS, database="swepub"
+        )
+        records.sort(key=lambda rec: rec.added, reverse=True)
+        for rec in records[:SWEPUB_MAX]:
+            # Swepub only gives a publication year. The date the record was
+            # added is day-precise; use it when it falls in that same year.
+            same_year = rec.added and rec.added[:4] == rec.year
             articles.append(
                 Article(
-                    title=entry.get("title", "").strip(),
-                    url=entry.get("link", entry.get("id", "")),
-                    source="DiVA",
-                    abstract=BeautifulSoup(
-                        entry.get("summary", ""), "lxml"
-                    ).get_text()[:500],
-                    date=_entry_date(entry),
+                    title=rec.title,
+                    url=rec.url,
+                    source="SwePub",
+                    abstract=rec.abstract,
+                    date=rec.added if same_year else rec.year,
+                    authors=rec.authors,
+                    doi=rec.doi,
                 )
             )
     except Exception as e:
-        print(f"[DiVA] Error: {e}")
-        _record_error("DiVA", e)
+        print(f"[SwePub] Error: {e}")
+        _record_error("SwePub", e)
     return articles
 
 
@@ -707,9 +739,9 @@ def fetch_all() -> list[Article]:
     print(f"  → {len(pa)} articles")
 
     time.sleep(1)
-    print("[fetch] DiVA...")
-    diva = fetch_diva()
-    print(f"  → {len(diva)} articles")
+    print("[fetch] SwePub...")
+    swepub = fetch_swepub()
+    print(f"  → {len(swepub)} articles")
 
     time.sleep(2)
     print("[fetch] Europe PMC...")
@@ -730,7 +762,7 @@ def fetch_all() -> list[Article]:
         "PubMed": pubmed,
         "Semantic Scholar": ss,
         "Psychedelic Alpha": pa,
-        "DiVA": diva,
+        "SwePub": swepub,
         "Europe PMC": epmc,
         "EU Clinical Trials Register": euctr,
         "OpenAIRE": openaire,

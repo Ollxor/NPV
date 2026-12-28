@@ -35,9 +35,9 @@ Kör **1:a i januari, april, juli och oktober kl 08:00 UTC** — analyserar kvar
 
 ## Veckovis uppsatsprisbevakning (Slack)
 
-Kör **varje måndag kl 07:00 CET**. Söker igenom DiVA och SwePub efter nya kandidat- och masteruppsatser inom psykedelisk vetenskap.
+Kör **varje måndag kl 07:00 CET**. Söker igenom Libris (KB) efter nya kandidat- och masteruppsatser inom psykedelisk vetenskap.
 
-**Sökperiod:** Endast uppsatser publicerade under **innevarande kalenderår** inkluderas. Priset för 2026 års uppsatser delas ut under våren 2027 — sökningen körs löpande under hela 2026 och fångar upp nya uppsatser allteftersom de publiceras. Nästa prisår (2027) börjar systemet automatiskt söka efter 2027 års uppsatser utan att något behöver ändras.
+**Sökperiod:** Uppsatser publicerade under **innevarande kalenderår** inkluderas, och **till och med juni även föregående års** — priset delas ut på våren och uppsatser registreras ofta i efterhand. Priset för 2026 års uppsatser delas ut under våren 2027 — sökningen körs löpande under hela 2026 och fångar upp nya uppsatser allteftersom de publiceras. Nästa prisår (2027) börjar systemet automatiskt söka efter 2027 års uppsatser utan att något behöver ändras.
 
 **Reaktioner i Slack:**
 - 👍 Intressant kandidat · 👎 Ej relevant · 📬 Kandidat kontaktad · 📝 Ansökan inkommen
@@ -46,10 +46,12 @@ Kör **varje måndag kl 07:00 CET**. Söker igenom DiVA och SwePub efter nya kan
 
 **Global/nordiskt:**
 - **PubMed** — via NCBI E-utilities API
-- **Semantic Scholar** — autentiserat med `SEMANTIC_SCHOLAR_API_KEY` (gratis nyckel via [semanticscholar.org/product/api](https://www.semanticscholar.org/product/api#api-key-form)), ger en egen 1 req/s-gräns istället för en delad pool. Innan nyckeln lades till (aug 2026) fick den ihållande 429-fel, se "Källhälsa"
+- **Semantic Scholar** — autentiserat med `SEMANTIC_SCHOLAR_API_KEY` (gratis nyckel via [semanticscholar.org/product/api](https://www.semanticscholar.org/product/api#api-key-form)), ger en egen 1 req/s-gräns istället för en delad pool. Använder `/paper/search/bulk`, som förstår `|` (ELLER) och datumsortering. Fram till 2026-12 användes `/paper/search`, som tolkade `OR` som ett vanligt ord och alltid gav 0 träffar
 - **Psychedelic Alpha** — via RSS
-- **DiVA** — svenska uppsatser och examensarbeten
-- **SwePub** — svensk akademisk publicering (KB)
+- **SwePub** — svensk akademisk publicering, inklusive forskningen i DiVA (daglig sökning)
+- **Libris** — svenska studentuppsatser (veckovis uppsatssökning)
+
+Båda hämtas via KB:s öppna API Xsearch, se `src/kb_xsearch.py`. Det ersatte 2026-12 DiVA:s exportflöde (svarar 403 till botar) och `swepub.kb.se/api` (ligger bakom en botkontroll).
 
 **Europeiskt (tillagt 2026):**
 - **Europe PMC** — europeiska tidskrifter, kompletterar PubMed
@@ -62,7 +64,7 @@ Artiklar dedupliceras både på DOI (fångar samma artikel från flera källor) 
 
 ## Källhälsa
 
-Varje källa kan tystna utan att systemet märker det (varje hämtare fångar sina egna fel och returnerar en tom lista). `fetch_all()` registrerar därför per källa om hämtningen gav ett *hårt fel* (HTTP-fel, parse-fel) i `data/source_health.json`. Om en källa felar två körningar i rad postar den dagliga bevakningen en ⚠️-varning i Slack — en gång per avbrott, återställs när källan fungerar igen. Källor som lagligen returnerar noll träffar (t.ex. EUCTR en lugn dag) räknas *inte* som fel och larmar inte.
+Varje källa kan tystna utan att systemet märker det (varje hämtare fångar sina egna fel och returnerar en tom lista). `fetch_all()` registrerar därför per källa om hämtningen gav ett *hårt fel* (HTTP-fel, parse-fel) i `data/source_health.json`. Om en källa felar två körningar i rad postar den dagliga bevakningen en ⚠️-varning i Slack — en gång per avbrott, återställs när källan fungerar igen. Enstaka tomma svar (t.ex. EUCTR en lugn dag) larmar inte, men **fem tomma körningar i rad** gör det: då är sökfrågan troligen trasig även om källan svarar utan fel. Den veckovisa uppsatssökningen varnar direkt i Slack om Libris inte går att söka i.
 
 ## Delad hämtningscache
 
@@ -87,7 +89,7 @@ src/
   backfill_archive.py       # Engångsskript: fyll arkivet med historisk data
   thesis_main.py            # Entry point: uppsatsprisbevakning
   fetch_sources.py          # Hämtar forskningsartiklar (alla 7 källor + cache + källhälsa)
-  fetch_theses.py           # Hämtar uppsatser (filtrerat på innevarande år)
+  fetch_theses.py           # Hämtar uppsatser (filtrerat på prisår)
   filter_and_summarize.py   # Relevansbedömning + FB-text (svenska)
   filter_theses.py          # Relevansbedömning för uppsatspris
   post_to_slack.py          # Slack-integration

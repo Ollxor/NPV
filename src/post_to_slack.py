@@ -91,7 +91,7 @@ def post_summary(
     skipped: int,
     dry_run: bool = False,
 ) -> None:
-    sources = "PubMed · Europe PMC · Semantic Scholar · EUCTR · OpenAIRE · Psychedelic Alpha · DiVA"
+    sources = "PubMed · Europe PMC · Semantic Scholar · EUCTR · OpenAIRE · Psychedelic Alpha · SwePub"
     if relevant > 0:
         text = (
             f"📰 *Dagens genomsökning klar*\n"
@@ -118,13 +118,20 @@ def post_summary(
 
 def post_source_health(unhealthy: list[dict], dry_run: bool = False) -> None:
     """Alert that one or more sources have stopped returning data (repeated
-    hard failures). Fired once per outage by the daily scan."""
+    hard failures, or suspiciously many empty answers in a row). Fired once per outage by the daily scan."""
     lines = []
     for s in unhealthy:
         err = (s.get("last_error") or "")[:120]
-        lines.append(f"• *{s['source']}* — {s.get('error_streak', 0)} körningar i rad: `{err}`")
+        if err:
+            runs = max(s.get("error_streak", 0), s.get("zero_streak", 0))
+            lines.append(f"• *{s['source']}* — inga resultat {runs} körningar i rad: `{err}`")
+        else:
+            lines.append(
+                f"• *{s['source']}* — svarar utan fel men har gett 0 träffar "
+                f"{s.get('zero_streak', 0)} körningar i rad, sökfrågan kan vara trasig"
+            )
     text = (
-        "⚠️ *Källa(or) har slutat svara*\n"
+        "⚠️ *Källa(or) har slutat leverera*\n"
         + "\n".join(lines)
         + "\n_Kontrollera fetch_sources.py — kan behöva uppdaterad URL/API._"
     )

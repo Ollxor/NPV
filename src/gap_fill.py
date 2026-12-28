@@ -35,10 +35,10 @@ import web_feed as web_pipeline
 from backfill_archive import _europe_pmc_date_range, _pubmed_date_range
 from fetch_sources import (
     Article,
-    fetch_diva,
     fetch_openaire,
     fetch_psychedelic_alpha,
     fetch_semantic_scholar,
+    fetch_swepub,
 )
 
 GAP_FROM = os.environ.get("GAP_FROM", "2026-07-30")
@@ -123,7 +123,7 @@ def _fetch_candidates() -> list[Article]:
     for name, fn in [
         ("Semantic Scholar", fetch_semantic_scholar),
         ("Psychedelic Alpha", fetch_psychedelic_alpha),
-        ("DiVA", fetch_diva),
+        ("SwePub", fetch_swepub),
         ("OpenAIRE", fetch_openaire),
     ]:
         try:

@@ -9,6 +9,7 @@ import json
 import os
 import time
 import xml.etree.ElementTree as ET
+from dataclasses import asdict
 from datetime import datetime, timezone
 
 import anthropic
@@ -16,7 +17,7 @@ import feedparser
 import requests
 from bs4 import BeautifulSoup
 
-from fetch_sources import _entry_date, _semantic_scholar_headers
+from fetch_sources import _entry_date, search_semantic_scholar
 
 # Default range: Q2 of current year  (override via env)
 _YEAR = datetime.utcnow().year
@@ -185,29 +186,9 @@ def _fetch_rolling_sources() -> list[dict]:
 
     # Semantic Scholar
     try:
-        r = requests.get(
-            "https://api.semanticscholar.org/graph/v1/paper/search"
-            "?query=psilocybin+OR+psychedelic+OR+mdma+OR+ayahuasca"
-            "&fields=title,abstract,year,authors,externalIds,publicationDate"
-            "&limit=20&sort=publicationDate",
-            headers=_semantic_scholar_headers(), timeout=20,
-        )
-        r.raise_for_status()
-        for paper in r.json().get("data", []):
-            ext = paper.get("externalIds") or {}
-            doi = ext.get("DOI", "")
-            url = (
-                f"https://doi.org/{doi}" if doi
-                else f"https://www.semanticscholar.org/paper/{paper.get('paperId','')}"
-            )
-            authors = [a.get("name","") for a in (paper.get("authors") or [])[:3]]
-            articles.append({
-                "title": paper.get("title","").strip(), "url": url,
-                "source": "Semantic Scholar",
-                "abstract": (paper.get("abstract") or "").strip(),
-                "date": paper.get("publicationDate") or str(paper.get("year","")),
-                "authors": authors, "doi": doi,
-            })
+        articles += [
+            asdict(a) for a in search_semantic_scholar(BACKFILL_FROM, BACKFILL_TO, 20)
+        ]
     except Exception as e:
         print(f"[Semantic Scholar backfill] Error: {e}")
 

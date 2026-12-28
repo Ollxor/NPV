@@ -113,13 +113,24 @@ def post_thesis_summary(
         text = (
             f"🎓 *Veckans uppsatssökning klar*\n"
             f"Hittade {total} uppsatser · {relevant} potentiella kandidater · {skipped} redan sedda\n"
-            f"Källor: DiVA, SwePub"
+            f"Källa: Libris"
         )
     else:
         text = (
             f"🎓 Veckans uppsatssökning klar — inga nya kandidater hittades.\n"
-            f"Granskade: {total} · Redan sedda: {skipped} · Källor: DiVA, SwePub"
+            f"Granskade: {total} · Redan sedda: {skipped} · Källa: Libris"
         )
+    _post(
+        {"blocks": [{"type": "section", "text": {"type": "mrkdwn", "text": text}}]},
+        dry_run=dry_run,
+    )
+
+
+def post_fetch_failure(err: Exception, dry_run: bool = False) -> None:
+    text = (
+        "⚠️ *Veckans uppsatssökning kunde inte genomföras* — Libris svarade inte som väntat.\n"
+        f"`{str(err)[:300]}`\nKontrollera src/kb_xsearch.py."
+    )
     _post(
         {"blocks": [{"type": "section", "text": {"type": "mrkdwn", "text": text}}]},
         dry_run=dry_run,
@@ -138,6 +149,7 @@ def main() -> None:
         all_theses = fetch_all_theses()
     except Exception as e:
         print(f"Kritiskt fel vid hämtning: {e}")
+        post_fetch_failure(e, dry_run=dry_run)
         sys.exit(1)
 
     print(f"Totalt hämtade: {len(all_theses)}")

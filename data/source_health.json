@@ -21,13 +21,6 @@
       "alerted": false,
       "last_error": ""
     },
-    "DiVA": {
-      "error_streak": 2,
-      "zero_streak": 2,
-      "last_ok": "2026-12-26",
-      "alerted": true,
-      "last_error": "403 Client Error: Forbidden for url: https://www.diva-portal.org/smash/export.jsf?format=atom&query=psilocybin+OR+psykedelika&aq=%5B%5B%5D%5D&aq2=%5B%5B%5D%5D&aqe=%5B%5D&noOfRows=10&sortOrder=dateSort_sort_desc&onlyFullText=false&sf=all"
-    },
     "Europe PMC": {
       "error_streak": 0,
       "zero_streak": 0,

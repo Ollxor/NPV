@@ -1,6 +1,159 @@
 {
   "items": [
     {
+      "title": "One dose of intranasal mebufotenin safe and effective for treatment‐resistant depression",
+      "url": "https://doi.org/10.1002/pu.31540",
+      "source": "Semantic Scholar",
+      "date": "2026-12-24",
+      "authors": [],
+      "doi": "10.1002/pu.31540",
+      "summary_en": "A randomized controlled trial found that a single intranasal dose of mebufotenin benzoate, a synthetic 5-MeO-DMT formulation, was safe and effective for treatment-resistant depression. Participants showed significantly reduced depressive symptoms at 29 and 57 days post-administration. Published in JAMA, October 2026.",
+      "notable": true,
+      "notable_reason": "Phase 2b/3 RCT published in JAMA (top-tier journal) for a first-in-human intranasal psychedelic formulation in treatment-resistant depression",
+      "study_type": "rct",
+      "substances": [
+        "other"
+      ],
+      "added_at": "2026-12-29T15:18:18.742003+00:00"
+    },
+    {
+      "title": "Confronting mortality: A meta-analysis and systematic review of psychedelic experiences and death anxiety",
+      "url": "https://doi.org/10.1177/02698811261424199",
+      "source": "SwePub",
+      "date": "2026-12-11",
+      "authors": [
+        "Cohorst, Alicia",
+        "Kajonius, Petri J."
+      ],
+      "doi": "10.1177/02698811261424199",
+      "summary_en": "Meta-analysis of 8 studies (18 total reviewed) found psychedelics significantly reduce death anxiety (Cohen's d=0.70, 95% CI [0.42, 0.97]), with stronger effects in clinical settings. Mystical experiences particularly associated with anxiety reduction. Qualitative themes included ego dissolution and present-moment awareness. Psychedelic-assisted interventions show promise for end-of-life care, though methodological limitations and measurement heterogeneity warrant further rigorous research.",
+      "notable": true,
+      "notable_reason": "Meta-analysis across multiple psychedelic studies showing moderate-to-large effect on death anxiety (d=0.70) with subgroup analysis demonstrating stronger effects in controlled clinical settings.",
+      "study_type": "review",
+      "substances": [
+        "other"
+      ],
+      "added_at": "2026-12-29T15:18:18.742003+00:00"
+    },
+    {
+      "title": "Meditation as training: a 21-day digital loving-kindness curriculum for independent practice, developed for psychedelic preparation.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43248483/",
+      "source": "PubMed",
+      "date": "2026-12-11",
+      "authors": [
+        "McAlpine Rosalind G",
+        "Major Abbi",
+        "Kraft Doug"
+      ],
+      "doi": "10.3389/fpsyg.2026.2022505",
+      "summary_en": "DIPP-MEDITATE is a 21-day self-guided loving-kindness meditation curriculum designed to prepare healthy volunteers for psilocybin sessions. This randomized feasibility trial describes the structured course teaching loving-kindness meditation, a distraction-management technique (the 6Rs), and awareness vocabulary, with warmth directed progressively inward, interpersonally, and universally. Analysis of 21 recorded sessions confirmed curriculum objectives were met weekly, though sessions lacked silent practice periods and Week 3 included extra material.",
+      "notable": false,
+      "notable_reason": null,
+      "study_type": "other",
+      "substances": [
+        "psilocybin"
+      ],
+      "added_at": "2026-12-29T15:18:18.742003+00:00"
+    },
+    {
+      "title": "Bidirectional Pharmacology in Psilocybin-Assisted Therapy for Glioblastoma: Weighing 5-HT2A-Mediated Proliferative Risk Against 5-HT2A-Mediated Immunomodulation of the Tumor Microenvironment.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43245402/",
+      "source": "PubMed",
+      "date": "2026-12-23",
+      "authors": [
+        "Omene Egiroh",
+        "Shore Ron",
+        "Albertyn Christopher P"
+      ],
+      "doi": "10.1177/28314425261517746",
+      "summary_en": "Bidirectional Pharmacology in Psilocybin-Assisted Therapy for Glioblastoma: Weighing 5-HT2A-Mediated Proliferative Risk Against 5-HT2A-Mediated Immunomodulation of the Tumor Microenvironment.",
+      "notable": false,
+      "notable_reason": null,
+      "study_type": "review",
+      "substances": [
+        "psilocybin"
+      ],
+      "added_at": "2026-12-29T15:18:18.742003+00:00"
+    },
+    {
+      "title": "Treatment in quotation marks: Ketamine, psychedelics and the bypass of psychopathology in the contemporary treatment of depression",
+      "url": "https://doi.org/10.33448/rsd-v15i12.52448",
+      "source": "Semantic Scholar",
+      "date": "2026-12-24",
+      "authors": [
+        "Giovanna Azevedo Rodrigues",
+        "M. Caixeta"
+      ],
+      "doi": "10.33448/rsd-v15i12.52448",
+      "summary_en": "Treatment in quotation marks: Ketamine, psychedelics and the bypass of psychopathology in the contemporary treatment of depression",
+      "notable": false,
+      "notable_reason": null,
+      "study_type": "review",
+      "substances": [
+        "ketamine",
+        "psilocybin"
+      ],
+      "added_at": "2026-12-29T15:18:18.742003+00:00"
+    },
+    {
+      "title": "Nursing Monitoring and Safety in Psychedelic-Assisted Therapy for Treatment-Resistant Depression",
+      "url": "https://doi.org/10.17762/jidmis.v2.7297",
+      "source": "Semantic Scholar",
+      "date": "2026-12-23",
+      "authors": [
+        "Hussain Hmdan Zubaid"
+      ],
+      "doi": "10.17762/jidmis.v2.7297",
+      "summary_en": "Clinical trial research shows psilocybin-assisted therapy effectively treats resistant depression, but requires specialized nursing care. Monitoring must address acute psychological distress, cardiovascular changes, suicidality risk, and drug interactions throughout preparation, administration, integration, and follow-up phases. Nursing professionals play a critical role in patient assessment, safety observation, and care coordination.",
+      "notable": false,
+      "notable_reason": null,
+      "study_type": "other",
+      "substances": [
+        "psilocybin"
+      ],
+      "added_at": "2026-12-29T15:18:18.742003+00:00"
+    },
+    {
+      "title": "Clinical implementation of psychedelic-assisted therapies: a systematic review and roadmap for future implementation research",
+      "url": "https://doi.org/10.3389/frhs.2026.2055415",
+      "source": "Semantic Scholar",
+      "date": "2026-12-23",
+      "authors": [
+        "Stephanie R. Rodriguez",
+        "E. Almklov",
+        "John D. Gault"
+      ],
+      "doi": "10.3389/frhs.2026.2055415",
+      "summary_en": "Systematic review of 94 articles examined implementation of psychedelic-assisted therapy (PAT) in clinical settings using PRISM framework. Despite growing efficacy evidence, little research addresses real-world implementation. Study analyzed organizational perspectives (n=47), infrastructure (n=37), and patient factors (n=54), identifying key gaps in implementation science to guide future PAT integration into mental health care.",
+      "notable": true,
+      "notable_reason": "Systematic review (PRISMA 2020) synthesizing 94 articles on PAT implementation across organizational, infrastructure, and patient domains—addresses critical gap between efficacy data and real-world clinical deployment.",
+      "study_type": "review",
+      "substances": [
+        "other"
+      ],
+      "added_at": "2026-12-29T15:18:18.742003+00:00"
+    },
+    {
+      "title": "A large-scale computer-vision mapping of the geometric structures of stroboscopically-induced visual hallucinations",
+      "url": "https://doi.org/10.1371/journal.pone.0343853",
+      "source": "Semantic Scholar",
+      "date": "2026-12-23",
+      "authors": [
+        "Ethan J. Grove",
+        "T. Hewitt",
+        "A. K. Seth"
+      ],
+      "doi": "10.1371/journal.pone.0343853",
+      "summary_en": "Large-scale study using computer vision to map geometric patterns in stroboscopically-induced visual hallucinations. Researchers analyzed 9,700 drawings from Dreamachine installations using deep learning (DINOv2) and clustering algorithms. Most drawings featured geometric forms, with novel patterns like concentric squares and crosses identified. SLS-induced hallucinations show similarities to psychedelic and clinical visual phenomena, suggesting overlapping neural mechanisms.",
+      "notable": false,
+      "notable_reason": null,
+      "study_type": "observational",
+      "substances": [
+        "other"
+      ],
+      "added_at": "2026-12-29T15:18:18.742003+00:00"
+    },
+    {
       "title": "Affective instability and the pharmacology of neuronal self-regulation in bipolar disorder.",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43240782/",
       "source": "PubMed",

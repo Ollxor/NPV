@@ -1,7 +1,33 @@
 {
-  "date": "2026-12-28",
-  "cached_at": "2026-12-28T15:32:54.295587+00:00",
+  "date": "2026-12-29",
+  "cached_at": "2026-12-29T14:31:29.236250+00:00",
   "articles": [
+    {
+      "title": "Meditation as training: a 21-day digital loving-kindness curriculum for independent practice, developed for psychedelic preparation.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43248483/",
+      "source": "PubMed",
+      "abstract": "Meditation is often described as mental training, but trials of digital meditation programmes mostly report symptom outcomes and say little about what was taught. When the aim is a skill that a person can use without the recording, the programme needs to be described as a curriculum: what it teaches, in what order, and whether the sessions deliver it. We describe DIPP-MEDITATE, a 21-day self-guided loving-kindness course that was developed to prepare healthy volunteers for a supervised psilocybin session and delivered as one arm of a randomised feasibility trial (NCT06815653). The course teaches three things: loving-kindness meditation, in which the learner generates a feeling of warmth and takes it as the object of attention; the 6Rs, a fixed sequence of steps for returning from distraction; and the Spectrum of Awareness, a short vocabulary for describing experience. Warmth is directed to oneself in Week 1, extended to other people in Week 2 and radiated in all directions in Week 3. We set out the course's aim, design principles and weekly learning objectives, describe its setting and safety procedures, and then check the 21 delivered recordings against the objectives. The recordings taught each objective in the planned week, but no session asked learners to practise without narration or music, and the last 4 days added material beyond the objectives. Sessions averaged 29.4, 30.3 and 44.3 min in Weeks 1, 2 and 3. Narration took about 15% of session time, and its amount did not fall across the weeks. The trial was designed to assess feasibility and did not test whether participants could practise without the recordings. From delivering the course we recommend sessions of about 30 min throughout, a way to make up missed sessions, some practice without the recording, teaching when to stay with a difficulty, and moving the more abstract material of the final days away from the dosing day. The 6Rs and the Spectrum of Awareness have not been independently evaluated, and authors of this article developed or teach them. No participant data are reported.",
+      "date": "2026-12-11",
+      "authors": [
+        "McAlpine Rosalind G",
+        "Major Abbi",
+        "Kraft Doug"
+      ],
+      "doi": "10.3389/fpsyg.2026.2022505"
+    },
+    {
+      "title": "Bidirectional Pharmacology in Psilocybin-Assisted Therapy for Glioblastoma: Weighing 5-HT2A-Mediated Proliferative Risk Against 5-HT2A-Mediated Immunomodulation of the Tumor Microenvironment.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43245402/",
+      "source": "PubMed",
+      "abstract": "Glioblastoma (GBM) carries a median overall survival of 14-16 months, and existential distress is prevalent yet inadequately addressed. Psilocybin-assisted therapy has demonstrated sustained reductions in these symptoms in cancer patients. A 2025 preclinical report found that psilocybin elevated glioma proliferation markers in xenograft models via 5-HT2A receptors, raising oncological safety questions. To evaluate the 5-HT2A proliferative signal in its full pharmacological context and determine whether the current evidence supports equipoise regarding psilocybin's net effect on GBM tumor biology. Narrative review and mechanistic synthesis of preclinical, translational, and clinical literature addressing serotonergic neuron-glioma interactions, psilocin's reported anti-inflammatory effects in microglia and tumor-associated macrophages (TAMs), the limitations of the xenograft evidence base, and the clinical context of GBM prognosis and unmet supportive care needs. Psilocin activates 5-HT2A on both GBM tumor cells and TAMs/microglia, producing simultaneous pro-proliferative signaling in tumor cells and anti-inflammatory cytokine suppression in immune cells. The xenograft models employed immunodeficient hosts, incompletely representing the human GBM immune microenvironment. Ki67 lacks validated prognostic value in grade IV GBM, and no study has demonstrated shortened survival following psilocybin in glioma-bearing animals. The evidence is consistent with genuine biological equipoise regarding psilocybin's net effect on GBM tumor biology. The pro-proliferative and anti-inflammatory arms have not been characterized in the same experimental system. This uncertainty, alongside the severity of the prognosis and limited timely interventions for existential distress, supports prospective clinical investigation with robust tumor surveillance rather than categorical exclusion.",
+      "date": "2026-12-23",
+      "authors": [
+        "Omene Egiroh",
+        "Shore Ron",
+        "Albertyn Christopher P"
+      ],
+      "doi": "10.1177/28314425261517746"
+    },
     {
       "title": "Affective instability and the pharmacology of neuronal self-regulation in bipolar disorder.",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43240782/",
@@ -233,28 +259,112 @@
       "doi": "10.1038/s41398-026-04480-x"
     },
     {
-      "title": "The Italian paradox: intranasal esketamine for treatment-resistant depression as a marker of territorial inequity in mental‑health innovation across health systems.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43197092/",
-      "source": "PubMed",
-      "abstract": "",
-      "date": "2026-12-16",
+      "title": "Neurochemical Foundations of Psychoactive Drug Action: Receptor Signaling, GABAergic Modulation and Behavioral Effects",
+      "url": "https://doi.org/10.3390/ijms0004750020",
+      "source": "Semantic Scholar",
+      "abstract": "Psychoactive substances play an important role in modulating central nervous system (CNS) functions and influencing human mental states and behavior. This review provides an overview of the pharmacological classification of psychoactive compounds, grouping them into stimulants, depressants, and psychedelics according to their primary psychological effects. Particular attention is given to the neurochemical foundations of CNS activity, especially the interplay between inhibitory and excitatory neurotransmission, with an emphasis on GABAergic signaling and the effects of psychoactive compounds on neurotransmitter systems and their receptors. The review further explores the anatomy and function of the brain’s reward system, including the nucleus accumbens, ventral tegmental area, prefrontal cortex, and amygdala, highlighting its role in motivation, reinforcement, and the development of addiction. The molecular mechanisms underlying the actions of selected psychoactive substances are discussed, with particular focus on their interactions with multiple neural systems. The potential adverse effects of substances such as alcohol, benzodiazepines, and psychedelics are also examined, alongside emerging evidence supporting the therapeutic applications of selected psychoactive agents in the treatment of mental disorders. Particular consideration is given to opioids, benzodiazepines, and psilocybin, the latter of which has shown promise in the treatment of depression, including treatment-resistant forms. Overall, this review highlights the complex neurochemical mechanisms underlying psychoactive drug action and emphasizes the importance of a balanced understanding of their potential risks and therapeutic benefits.",
+      "date": "2026-12-24",
       "authors": [
-        "Martiadis Vassilis"
+        "Antoni Kurylak",
+        "Paweł Kozyra",
+        "I. Niewiadomska"
       ],
-      "doi": "10.1007/s00127-026-03268-0"
+      "doi": "10.3390/ijms0004750020"
     },
     {
-      "title": "Correlation of hydroxynorketamine levels with depressive symptom improvement during repeated ketamine infusions: An exploratory secondary analysis of an open-label trial.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43195361/",
-      "source": "PubMed",
-      "abstract": "Hydroxynorketamine (HNK), a major metabolite of ketamine, has been proposed as a mediator of ketamine's antidepressant effects in preclinical research. We investigated whether plasma total HNK concentrations following repeated ketamine administration are associated with treatment response in treatment-resistant depression (TRD). In this exploratory secondary analysis, 30 outpatients with TRD received four open-label intravenous ketamine infusions (0.5 mg/kg, twice weekly for 2 weeks). Depressive symptoms were assessed using the Quick Inventory of Depressive Symptomatology-Self-Report (QIDS-SR) at baseline and 1-2 h after each infusion. Plasma total HNK concentrations were measured at baseline and after each infusion. Associations between plasma HNK concentrations and the improvement in QIDS-SR scores post-infusion were evaluated using Spearman's rank correlation. All participants completed the infusion protocol. Plasma total HNK concentrations remained relatively stable across infusions. QIDS-SR total and individual item scores showed significant improvement following repeated infusions, except for middle insomnia and weight loss. While plasma HNK concentrations were not significantly associated with overall depressive symptom improvement ( Plasma total HNK concentrations were not significantly correlated with overall depressive symptom improvement after repeated ketamine infusions. Their predictive value remains uncertain given the small sample and correlational analyses. Negative correlations with improvements in initial insomnia and early morning awakening were exploratory, with no adjustment for multiple comparisons, and warrant independent confirmation.",
-      "date": "2026-12-14",
+      "title": "One dose of intranasal mebufotenin safe and effective for treatment‐resistant depression",
+      "url": "https://doi.org/10.1002/pu.31540",
+      "source": "Semantic Scholar",
+      "abstract": "One dose of mebufotenin benzoate, a synthetic formulation of the psychedelic 5‐methoxy‐N,N‐dimethyltryptamine (5‐MeO‐DMT), was administered intranasally to subjects with treatment‐resistant depression in a randomized controlled trial designed to evaluate the safety and efficacy of the treatment. Depressive symptoms were significantly reduced 29 and 57 days later. The study was published October 26, 2026 in the\n Journal of the American Medical Association\n .",
+      "date": "2026-12-24",
+      "authors": [],
+      "doi": "10.1002/pu.31540"
+    },
+    {
+      "title": "Treatment in quotation marks: Ketamine, psychedelics and the bypass of psychopathology in the contemporary treatment of depression",
+      "url": "https://doi.org/10.33448/rsd-v15i12.52448",
+      "source": "Semantic Scholar",
+      "abstract": "Ketamine, esketamine, psilocybin and other psychoactive substances have been presented as an evolution of psychiatry in the treatment of depression. This article aims to propose a psychopathological critique of the use of these agents when prescribed without diagnostic criteria, without a formulation of the underlying psychopathology and without psychotherapy, a practice the authors call treatment in quotation marks. A narrative review was carried out, articulating 25 studies published between 2021 and 2026 with previous work by the authors. The efficacy of psychedelics rests on small trials with pervasive functional unblinding and expectancy effects. Supervised ketamine studies report little dependence, but short follow-ups, fixed doses and the exclusion of vulnerable patients prevent the expression of a reinforcing potential that pharmacovigilance and recreational data reveal; misuse grows in unsupervised settings and in patients with a history of substance use. Psychedelics may precipitate mania, and much of what is treated as depression conceals bipolarity, toxicomania, a personality organization or a family nucleus that sustains the disorder. The decline of psychotherapy in psychiatric practice favors this shortcut. A five-step framework is proposed: formulation, formal indication, supervised setting, systematic monitoring and reassessment. It is concluded that depression must be understood before it is medicated. Psychopathology and psychotherapy conducted by the psychiatrist remain the axis of treatment, and rapid-acting agents can only have a limited place within an integral, psychopathologically guided psychiatry.",
+      "date": "2026-12-24",
       "authors": [
-        "Kitada Shinto",
-        "Setoyama Daiki",
-        "Kato Takahiro A"
+        "Giovanna Azevedo Rodrigues",
+        "M. Caixeta"
       ],
-      "doi": "10.1002/pcn5.70466"
+      "doi": "10.33448/rsd-v15i12.52448"
+    },
+    {
+      "title": "Real-Time Detection of Drug-Contaminated Dust Particles Using Single-Particle Mass Spectrometry.",
+      "url": "https://doi.org/10.1021/jasms.6c00464",
+      "source": "Semantic Scholar",
+      "abstract": "The worldwide distribution of illicit drugs via postal and courier services presents significant detection challenges and potential exposure risks for customs officers and personnel handling shipments, particularly because of the growing prevalence of highly potent synthetic opioids. Here, we present a detection approach based on single-particle mass spectrometry (SPMS) for continuous monitoring of airborne drug-containing particles released during routine package inspections. The method combines high-flow particle sampling, aerosol concentration, an inlet optimized for coarse particles, and laser desorption/ionization at 248 nm, exploiting resonant absorption by aromatic structures to facilitate the detection of characteristic molecular ions and fragments. Laboratory experiments with four representative drugs from different chemical classes (cocaine, ketamine, MDMA, and benzylone) demonstrate the ability of SPMS to distinguish chemically diverse substances on the basis of their single-particle mass spectra. Field deployment during customs inspections at the Leipzig/Halle air freight logistics hub enabled the detection of ketamine- and cocaine-containing particles released during package handling and opening, with no false-positive detection events observed in the investigated data set. The results demonstrate the feasibility of continuous, automated single-particle mass spectral acquisition under operational conditions and provide a basis for future real-time drug identification and early warning of potentially hazardous airborne releases.",
+      "date": "2026-12-24",
+      "authors": [
+        "H. Hakkim",
+        "Petra Hehet",
+        "Marco Schmidt"
+      ],
+      "doi": "10.1021/jasms.6c00464"
+    },
+    {
+      "title": "Nursing Monitoring and Safety in Psychedelic-Assisted Therapy for Treatment-Resistant Depression",
+      "url": "https://doi.org/10.17762/jidmis.v2.7297",
+      "source": "Semantic Scholar",
+      "abstract": "Psychedelic-assisted therapy has emerged as a promising investigational intervention for treatment-resistant depression, particularly through the administration of psilocybin in combination with structured psychological support. Unlike conventional pharmacological antidepressant treatments, psychedelic-assisted interventions involve profound alterations in perception, cognition, emotional processing, and consciousness, creating distinctive clinical monitoring requirements. Although emerging clinical trials have demonstrated encouraging antidepressant effects, concerns remain regarding acute psychological distress, cardiovascular responses, suicidality, medication interactions, psychological destabilization, and the possibility of delayed adverse events. Consequently, patient safety requires a comprehensive, multidisciplinary approach extending from initial assessment and preparation through medication administration, acute monitoring, psychological integration, and longitudinal follow-up. Nursing professionals have an important role in maintaining clinical stability, identifying emerging complications, supporting therapeutic engagement, and ensuring continuity of care throughout the treatment process. Their responsibilities include comprehensive physical and psychiatric assessment, medication reconciliation, informed-consent support, cardiovascular and neurological observation, recognition of psychological emergencies, accurate adverse-event documentation, and coordination of post-treatment care. Particular attention is required when treating individuals with severe depressive symptoms, previous suicidal behavior, psychiatric comorbidities, or complex medication histories. Integrating evidence-based nursing protocols with appropriately trained psychological and medical supervision may improve treatment safety, patient experience, and clinical accountability. Nevertheless, the limited number of large-scale trials, inconsistent safety-reporting practices, and evolving regulatory frameworks emphasize the need for standardized nursing competencies and further investigation before widespread clinical implementation.",
+      "date": "2026-12-23",
+      "authors": [
+        "Hussain Hmdan Zubaid"
+      ],
+      "doi": "10.17762/jidmis.v2.7297"
+    },
+    {
+      "title": "Clinical implementation of psychedelic-assisted therapies: a systematic review and roadmap for future implementation research",
+      "url": "https://doi.org/10.3389/frhs.2026.2055415",
+      "source": "Semantic Scholar",
+      "abstract": "Mental health disorders are prevalent and can lead to profound functional impairment of affected individuals and society each year. Psychedelic-assisted therapy (PAT) is an emerging integrated treatment paradigm in mental health that combines medication with psychosocial therapy. Despite rapidly growing efficacy data and political and public support for PAT, little is known about how to effectively implement it in real-world clinical settings. To help bridge this gap, we conducted an update to our 2026 systematic review of the implementation related research for PAT to develop a roadmap for the future of PAT implementation science.\n \n \n \n We conducted a systematic review of articles on PAT implementation following the extended version of the Preferred Reporting Items for Systematic Reviews and Meta-Analyses (PRISMA) 2020 procedures. A deductive thematic analysis guided by the Practical, Robust Implementation and Sustainability Model (PRISM), categorizing themes, patterns, and trends across its domains.\n \n \n \n \n 3,510 articles were identified. 2,244 were screened after duplicates were removed. Of the articles screened, full text review was conducted on 237 articles, leading to the inclusion of 94 for abstraction. Articles were organized by PRISM domains and most frequently addressed organizational perspectives (\n n\n  = 47), implementation and sustainability infrastructure (\n n\n  = 37), patient perspectives (\n n\n  = 34), patient characteristics (\n n\n  = 20), external environment (\n n\n  = 19), and organizational characteristics (\n n\n  = 15); articles could address multiple domains. We used these learnings to propose a futures roadmap for PAT implementation science.\n \n \n \n \n The findings highlight growing research relevant to PAT implementation along with ample need for PAT related implementation science.",
+      "date": "2026-12-23",
+      "authors": [
+        "Stephanie R. Rodriguez",
+        "E. Almklov",
+        "John D. Gault"
+      ],
+      "doi": "10.3389/frhs.2026.2055415"
+    },
+    {
+      "title": "Pharmacokinetic disposition in oral fluid, excretion profile, and subjective and physiological responses following oral and intranasal administration of Clophedrone (3-CMC)",
+      "url": "https://doi.org/10.3389/fphar.2026.2037966",
+      "source": "Semantic Scholar",
+      "abstract": "Clophedrone (3-chloromethcathinone, 3-CMC) belongs to the methcathinone subclass of ring-substituted cathinones, a prominent group of new psychoactive substances (NPS) present in the illicit drug market. To date no studies have assessed concentrations and acute effects of 3-CMC in humans after self-administration.\n \n \n \n In this exploratory, non-controlled naturalistic study, 16 psychostimulant users self-administered 3-CMC by oral (OR, 100–150 mg, N = 8) or intranasal route (IN, 60–80 mg, N = 8). Physiological and subjective effects were assessed alongside collection of oral fluid, urine, and sweat samples for 3-CMC quantification at predetermined time points over 5 h. Subjective effects were evaluated using Visual Analog Scales, Addiction Research Center Inventory and the Evaluation of Subjective Effects of Substances with Abuse Potential questionnaire Cortisol concentrations were additionally measured in oral fluid.\n \n \n \n Intranasal administration produced earlier peak oral fluid concentrations (40–60 min) and a shorter concentration-time profile than oral administration, which reached peak concentrations at 1–3 h and remained quantifiable at the last sampling time point 5 h. Route-dependent differences in urinary excretion were observed, with greater glucuronide formation following oral administration. 3-CMC was detected in nearly all sweat samples and showed higher concentrations after intranasal use. 3-CMC increased blood pressure, heart rate, and cortisol concentrations, and induced marked stimulant, drug-liking and prosocial effects, which appeared earlier with the IN route than with the OR route. Desire for redosing was greater following IN administration.\n \n \n \n 3-CMC produces a mixed psychostimulant and empathogen profile similar to that of other ring-substituted cathinones and MDMA. Intranasal administration may be associated with greater abuse liability than oral use. Oral fluid concentrations could be a useful biomarker of recent 3-CMC exposure, while the N-glucuronide metabolite may help identify oral administration. These findings provide novel insights into human pharmacology, disposition, and excretion of 3-CMC and may support clinical, forensic, and toxicological assessments. However given the exploratory naturalistic design, limited sample size, self-selected doses, and absence of a placebo control group, these findings should be interpreted preliminary.",
+      "date": "2026-12-23",
+      "authors": [
+        "N. La Maida",
+        "Lourdes Poyatos",
+        "A. Di Trana"
+      ],
+      "doi": "10.3389/fphar.2026.2037966"
+    },
+    {
+      "title": "Chasing the Herbal Dream: Breathing, Dreaming, Vegetating Toward Cosmodelia",
+      "url": "https://doi.org/10.1111/anoc.70058",
+      "source": "Semantic Scholar",
+      "abstract": "Within Western herbalist practice, dreaming, or associated states of intuitive and plant‐attuned practice, can serve as important sites of connection and information about medicinal plants. Engaging here with herbs not considered psychedelic, but understood more mundanely as medicinal, I explore herbal dreams and dream states encountered through my own ethnographic/autoethnographic engagement with Western Herbalism. In taking such experiences seriously, herbalists offer a counterpoint to extractive trends within the psychedelic renaissance. Ultimately I propose that the dream experiences and dream‐like trance states (of those who engage with plants medicinally) offer themselves up as gifts that provide herbalists with intuitive medicine “to think with”. Through attuned play and metacommunicative, or “playful” engagement with plants, herbalists comprise part and parcel of a breathing “cosmodelia”. Taking medicinal plant dreams seriously, I seek to make sense of this phenomena through applicable academic literature from the vegetal turn and vitalist thinking concerning dreams, illness, and intuition. I propose ultimately that such herbal dreams and associated states of consciousness might integrate and expand on a more narrow or individualistic experience of psychedelia; one which integrates vitally immersed and intuitive experience into everyday life. This work then corroborates the herbalist view that plants engage affectively through the intuitive and the unconscious process of dreaming to generate both novel experiences and the world itself.",
+      "date": "2026-12-23",
+      "authors": [
+        "Emma Slaney Gose"
+      ],
+      "doi": "10.1111/anoc.70058"
+    },
+    {
+      "title": "A large-scale computer-vision mapping of the geometric structures of stroboscopically-induced visual hallucinations",
+      "url": "https://doi.org/10.1371/journal.pone.0343853",
+      "source": "Semantic Scholar",
+      "abstract": "Visual hallucinations (VHs) occur across psychedelic states and diverse psychiatric and neurological conditions, yet their phenomenology remains difficult to characterise. Empirical research on VHs is hindered by the lack of large-scale phenomenological datasets, which limits both mechanistic accounts and the systematic characterisation of when and how they arise. Stroboscopic light stimulation (SLS) viewed with closed eyes provides a reliable, non-pharmacological method of inducing VHs in healthy populations. These hallucinations typically consist of vivid colours and dynamic geometric patterns that resemble simple VHs described in both psychedelic and clinical contexts, suggesting partially overlapping neural mechanisms. We developed and applied an unsupervised computer-vision pipeline to analyse 9,700 drawings made by attendees following Dreamachine sessions. Dreamachine is a large-scale public installation designed to elicit stroboscopically induced visual hallucinations (SIVHs). We extracted feature embeddings with a self-supervised deep vision transformer (DINOv2), then applied dimensionality reduction (principal component analysis and UMAP) and density-based clustering (HDBSCAN) to identify recurrent visual motifs in a data-driven manner. The majority of drawings contained geometric forms, consistent with prior observations of simple VHs under SLS. However, we also identified novel and underreported geometric formations, such as concentric squares, crosses, hyperbolic patterns, and other geometries. Our results show how an unsupervised computer-vision pipeline can organise large, openly shared phenomenological datasets into interpretable classes. By mapping the diversity of simple geometric VHs at scale, this work places new constraints on existing theoretical accounts and motivates targeted experimental work linking SLS parameters, neural dynamics, and geometric visual hallucinations.",
+      "date": "2026-12-23",
+      "authors": [
+        "Ethan J. Grove",
+        "T. Hewitt",
+        "A. K. Seth"
+      ],
+      "doi": "10.1371/journal.pone.0343853"
     },
     {
       "title": "Small Trial, Big Effect? Sandeep Nayak on Psilocybin for Opioid Use Disorder",
@@ -345,6 +455,134 @@
       "date": "2026-12-01",
       "authors": [],
       "doi": ""
+    },
+    {
+      "title": "Masking Influences: A Systematic Review of Placebo Control and Masking in Psychedelic Studies",
+      "url": "https://doi.org/10.1080/02791072.2024.2424272",
+      "source": "SwePub",
+      "abstract": "Psychedelic-assisted therapy is becoming increasingly acknowledged as an effective therapeutic intervention for various psychiatric illnesses. However, the evaluation of masking success is rarely reported in trials. The objective of the present systematic review was to evaluate placebo-control and masking in studies exploring psychedelic-assisted therapy. Nine (k = 9) studies dating between January 2010 and March 2023 were retrieved using six databases, following strict inclusion and exclusion criteria. The results show that almost 78% of the studies had, at best, “poor” masking success. At the same time, 60% of active placebo and 75% of inactive placebo studies showed large effect sizes. In other words, masking influences, including benign unmasking, cannot be excluded. We therefore conclude that efficacy of psilocybin, Ayahuasca, or LSD is only one of the possible interpretations of large, positive changes in symptomatology for patients suffering from, for example, alcohol use disorder, anxiety with or without life-threatening disease, anxiety and/or depression with life-threatening cancer, treatment-resistant depression or major depressive disorder. We recommend care be taken to increase successful masking procedures and discuss alternative treatment designs to better control for potential masking influences.",
+      "date": "2026-12-13",
+      "authors": [
+        "Barstowe, Aleksandra",
+        "Kajonius, Petri J."
+      ],
+      "doi": "10.1080/02791072.2024.2424272"
+    },
+    {
+      "title": "Adverse outcomes following psychedelic use in adolescents and adults: associations with age and personality traits",
+      "url": "https://doi.org/10.1186/s13034-026-01048-x",
+      "source": "SwePub",
+      "abstract": "Background: Adolescents are increasingly using classical psychedelics, yet little is known about how psychedelics use is related to their mental health. Emerging evidence suggests that adolescents may be more vulnerable to adverse outcomes in relation to psychedelic use compared to adults. This descriptive and exploratory study examined differences between adolescents and adults in reported psychedelic experiences, with a focus on adverse outcomes and the potential role of personality traits. Methods: Data were drawn from a community sample (N = 1185), in which participants retrospectively reported on their most significant psychedelic experience and associations with adverse (e.g., confusion) and positive outcomes (e.g., meaningfulness). The sample was divided into adolescents aged 18–24 years and adults aged 25 years or older. Age groups were analysed both dichotomously (< 25 vs. ≥25 years) and continuously. Analyses of covariance (ANCOVA) and linear regressions were used to test the role of age and personality traits as predictors of adverse outcomes. Results: Adolescents reported significantly more adverse outcomes compared to adults, including more negative personality change as well as more fearful experiences. Positive outcomes such as meaningfulness, mystical-type experiences, and improvements in relationships did not differ significantly between age groups. Age group remained a significant predictor of adverse outcomes after adjusting for personality traits. Neuroticism explained a substantially larger share of variance compared to age. Conclusions: These findings suggest that while adolescents may derive similar positive effects from psychedelics as adults, they may be more vulnerable to adverse outcomes. The findings underscore the need for further longitudinal research to understand how developmental stages and individual differences influence psychedelic use outcomes.",
+      "date": "2026-12-12",
+      "authors": [
+        "Sjöström, David",
+        "Claesdotter-Knutsson, Emma",
+        "Kajonius, Petri"
+      ],
+      "doi": "10.1186/s13034-026-01048-x"
+    },
+    {
+      "title": "Adolescent Psychedelic Use and Mental Health Is Associated with User Personality: A Representative National Study on Drug Use",
+      "url": "https://doi.org/10.1007/s11469-025-01481-7",
+      "source": "SwePub",
+      "abstract": "It is still unknown how current trends in psychedelic use among adolescents are related to mental health. This study reports on the prevalence of psychedelic use in a Swedish representative nationwide drug survey and its association with mental health outcomes and user personality. A cross-sectional study using data from the latest 2024 Swedish Council for Information on Alcohol and Other Drugs (CAN) school survey was conducted (N = 10,288 in 9th and 11th grades; response rate: 79%). Psychedelic use was measured along with mental health (General Anxiety, GAD-7, Daily dysfunction, and Satisfaction with Life) and personality traits (Big Five; TIPI). A total of 1.9% reported lifetime psychedelic use. Users had higher GAD-7 scores compared to non-users (M: 9.7 vs. 5.4; Cohen’s d = 0.80) and differed in personality traits with higher neuroticism (d = 0.37) and lower conscientiousness (d = − 0.54). Psychedelic use did not add an explanation to mental health (ΔR2 = 0.01) in addition to user personality (ΔR2 = 0.32).Adolescent psychedelic use in Sweden is associated with poorer mental health, i.e., increased anxiety. Personality traits, particularly neuroticism, play a significant role, emphasizing the importance of individual differences in understanding adolescent psychedelic use. Public health policies should integrate education on psychedelic use and personality risk factors to inform adolescents and caregivers about potential risks and benefits.",
+      "date": "2026-12-12",
+      "authors": [
+        "Sjöström, David",
+        "Claesdotter-Knutsson, Emma",
+        "Gripe, Isabella"
+      ],
+      "doi": "10.1007/s11469-025-01481-7"
+    },
+    {
+      "title": "Psilocybin’s kinematic effect on manual dexterity",
+      "url": "https://doi.org/10.1007/s00213-026-07106-8",
+      "source": "SwePub",
+      "abstract": "Rationale: Clinical interest in psilocybin-assisted rehabilitation for motor disorders is growing. However, psilocybin’s motor effects are under-researched, and quantifying them is essential for assessing treatment risks and outcomes. Objectives: This study aims to clarify whether acute effects of psilocybin disrupt established patterns of manual dexterity and coordination. Specifically, we evaluate the impact of psilocybin on velocity, smoothness and kinematic manifold stability. Methods: In a randomised, blinded trial, healthy participants received three doses of psilocybin (5–20 mg) administered one week apart. Manual dexterity was assessed using the Box and Block Test (BBT) at baseline and 1.5, 3, and 4.5 hours post-drug administration. Task performance was analysed using a Bayesian mixed-effects model. For kinematic analysis, 21 hand landmarks were tracked from video recordings obtained at baseline and 1.5 hours post-administration. Principal component analysis (PCA) was the basis for evaluating the stability and dimensionality of latent structure. Results: BBT performance showed a modest biphasic dose–response pattern at higher doses (10–20 mg), with slight impairment during peak effects and slight improvement 4.5 hours post-administration relative to baseline. Effect sizes were small compared to inter-individual baseline variability. Kinematic analyses revealed no substantial changes in movement smoothness or velocity. Dimensionality metrics indicated a stable coordination structure, although finger movements showed a subtle increase in complexity. Conclusions: Low to moderate doses of psilocybin did not meaningfully disrupt manual dexterity or the latent structure of hand coordination. These findings support the feasibility of combining psilocybin administration with active motor rehabilitation.",
+      "date": "2026-12-12",
+      "authors": [
+        "Klintefors, Pierre",
+        "Bhagavan, Chiranth",
+        "Kanaan, Richard"
+      ],
+      "doi": "10.1007/s00213-026-07106-8"
+    },
+    {
+      "title": "Confronting mortality: A meta-analysis and systematic review of psychedelic experiences and death anxiety",
+      "url": "https://doi.org/10.1177/02698811261424199",
+      "source": "SwePub",
+      "abstract": "This meta-analysis and systematic review examined the effects of psychedelic substances on death anxiety, specifically evaluating whether psychedelic experiences are associated with statistically significant reductions in death anxiety. A systematic search identified 8 studies suitable for meta-analysis and 10 additional studies for systematic review. Using a random-effects model, the meta-analysis revealed a significant overall effect (Cohen’s d = 0.70; 95% confidence interval [0.42, 0.97]), indicating a moderate-to-large reduction in death anxiety following psychedelic administration. Subgroup analyses showed stronger effects in clinically controlled settings compared to the general population. A mixed-effects meta-regression also indicated that particularly mystical experiences were positively associated with reductions in death anxiety (B = 4.90, p = 0.050). Moderator effects by substance type were not significant. The qualitative review reaffirmed these results and identified themes of ego dissolution, emotional catharsis, and living in the present moment. Psychedelic-assisted interventions may be effective for reducing death anxiety, particularly in end-of-life care. However, limitations include a small number of studies, potential publication bias, and high heterogeneity in outcome measurement. Future research should employ more methodologically rigorous trials in order to clarify the mechanisms of psychedelic-assisted approaches to death anxiety.",
+      "date": "2026-12-11",
+      "authors": [
+        "Cohorst, Alicia",
+        "Kajonius, Petri J."
+      ],
+      "doi": "10.1177/02698811261424199"
+    },
+    {
+      "title": "5-MeO-DMT induces NEIL3-independent acute cell proliferation in the adult dentate gyrus",
+      "url": "https://doi.org/10.1186/s13041-026-01337-8",
+      "source": "SwePub",
+      "abstract": "Adult dentate gyrus neurogenesis and cell proliferation are regulated by multiple physiological inputs, including experience-dependent signals that have been linked to the DNA glycosylase NEIL3. Whether NEIL3 also gates psychedelic-induced proliferation is unknown. Here we tested the effect of a single dose of 5-methoxy-N, N-dimethyltryptamine (5-MeO-DMT), a serotonergic agonist with psychedelic properties previously shown to increase dentate gyrus neurogenesis, in wild-type and Neil3 knockout adult mice. Mice received intracerebroventricular 5-MeO-DMT or saline, followed by intraperitoneal BrdU injection. Brains were collected 12 h after BrdU administration, and BrdU-positive cells were quantified in horizontal sections of the ventral dentate gyrus. Baseline BrdU labeling did not differ between genotypes, consistent with NEIL3 being dispensable for na & iuml;ve-state proliferation. 5-MeO-DMT increased acute BrdU labeling in both wild-type and Neil3 knockout mice, with Neil3 knockout mice exhibiting significantly more BrdU-positive cells than wild-type mice after treatment. These results indicate that NEIL3 may not be required for the acute proliferative response to 5-MeO-DMT and suggest genotype-dependent modulation of this effect.",
+      "date": "2026-12-08",
+      "authors": [
+        "Lima da Cruz, Rafael V.",
+        "Leao, Richardson N.",
+        "Moulin, Thiago"
+      ],
+      "doi": "10.1186/s13041-026-01337-8"
+    },
+    {
+      "title": "Selection Bias in Psychedelic Research: Comparing Self-Reported Quality-Of-Life Impact Between Enthusiasts and a General Population Sample",
+      "url": "https://doi.org/10.1080/02791072.2026.2644856",
+      "source": "SwePub",
+      "abstract": "Psychedelic experiences have been associated with improved quality of life, but many studies rely on samples of enthusiasts, raising concerns about selection bias. This study examined whether self-reported quality-of-life impact differed between a convenience sample of psychedelic enthusiasts and a general population sample recruited through Prolific, and whether sample differences persisted after controlling for mindset, setting, motivation, and personality. A total of N = 1,182 participants (N = 583 enthusiasts; N = 599 general sample) with prior psychedelic experience completed an online survey assessing perceived impact, contextual factors, motivation for use, and Big Five personality. Between-group differences were analyzed using Welch’s t-tests, Pearson´s chi-squared tests and Mann-Whitney-Wilcoxon tests. A Type III ANCOVA was used to assess whether sample differences in quality-of-life impact remained after controlling for relevant covariates. Enthusiasts reported significantly greater quality-of-life impact (d = 0.84), higher openness, extraversion and agreeableness, more favorable mindsets and settings, and a higher frequency of personal growth motives. In the ANCOVA, sample membership was the strongest predictor of quality-of-life impact, followed by setting, motivation, openness, and mindset. These findings provide empirical clarification of how enthusiast-leaning recruitment strategies can shape reported outcomes in psychedelic research. Results underscore the need to consider sampling frames when interpreting reported benefits and to prioritize representative recruitment in future psychedelic research.",
+      "date": "2026-12-07",
+      "authors": [
+        "Bendz, Jonathan",
+        "Schäfer, Linus",
+        "Sjöström, David"
+      ],
+      "doi": "10.1080/02791072.2026.2644856"
+    },
+    {
+      "title": "Unveiling Psychedelics: One of the Most Meaningful Events in Life Associated with Improved Well-Being in Swedish Users",
+      "url": "https://doi.org/10.1080/02791072.2024.2444892",
+      "source": "SwePub",
+      "abstract": "In the midst of growing research and societal discourse on psychedelic substances, a consistent finding is reported: A majority of users report profound personal meaning from their experiences. This pioneering study in Sweden, a nation renowned for its strict drug policies, sought to quantify the extent of reported meaningfulness among Swedish psychedelic users. Results revealed that a majority of the sample, 58%, ranked their psychedelic experience among the top 5 most meaningful events in their lives, while 85% among the top 10. These findings align well with previous research from other types of studies and other countries. Participants acknowledged challenging and mystical aspects as part of their psychedelic experiences, and a large majority, 94%, reported positive life improvements. Factors such as a personal growth motive and supportive social networks were associated with improved well-being. Despite many study limitations, including the self-selected sample, self-reported measures, and cross-sectional design, the findings underscore the impact psychedelic experiences potentially can have on individuals’ lives.",
+      "date": "2026-12-06",
+      "authors": [
+        "Kajonius, Petri J.",
+        "Sjöström, David",
+        "Claesdotter-Knutsson, Emma"
+      ],
+      "doi": "10.1080/02791072.2024.2444892"
+    },
+    {
+      "title": "Connectedness as a candidate pathway linking psilocybin retreat experiences to sustained wellbeing: a prospective naturalistic study",
+      "url": "https://doi.org/10.3389/fpsyt.2026.1924069",
+      "source": "SwePub",
+      "abstract": "Background: Psychedelic retreats are increasingly used to promote wellbeing outside clinical settings, yet the psychological processes associated with sustained improvements in wellbeing remain poorly understood. From a public mental health perspective, identifying mechanisms that support positive mental health beyond symptom reduction is of growing importance.Methods: This naturalistic longitudinal study followed 173 participants attending guided psilocybin retreats conducted within a structured framework of preparation, dosing, and integration. Mental wellbeing was reported before the retreat and across a 12-month follow-up period. Longitudinal changes were examined using linear mixed-effects models. Mediation analyses investigated whether changes in connectedness, neuroticism (anxiety facet), spiritual transcendence, and absorption were associated with changes in wellbeing. Mystical-type experiences were examined as potential predictors of these psychological changes.Results: Participants reported substantial and sustained improvements in mental wellbeing over 12 months, moving from levels below Swedish population norms at baseline toward comparable levels at follow-up. Connectedness showed the strongest statistical association with improvements in wellbeing and accounted for the largest proportion of variance in wellbeing change, followed by reductions in the anxiety facet of neuroticism and absorption. Spiritual transcendence was associated with wellbeing improvements when examined separately but did not retain unique effects in the multiple mediation model. More intense mystical-type experiences predicted greater increases in connectedness, spirituality, and absorption, as well as greater reductions in neuroticism (trait anxiety). The association between mystical experiences and wellbeing was substantially attenuated when connectedness was included in the model, suggesting that connectedness may act as a candidate mediator linking mystical-type experiences to longer-term wellbeing, though the observational design precludes causal inference.Conclusions: These findings extend prior work on psychedelic-assisted therapy to naturalistic retreat settings, suggesting that connectedness may represent a key psychological process linking psychedelic retreat experiences to sustained improvements in mental wellbeing. From a public mental health perspective, the results highlight the potential importance of social and relational factors in promoting wellbeing beyond the treatment of mental illness. Future controlled studies are needed to clarify the relative contributions of psychedelic, social, and contextual components.",
+      "date": "2026-11-30",
+      "authors": [
+        "Åkesson, Maria",
+        "Granqvist, Pehr",
+        "Johansson, Robert"
+      ],
+      "doi": "10.3389/fpsyt.2026.1924069"
+    },
+    {
+      "title": "Advancing the Field of Psychedelic Epidemiology",
+      "url": "https://doi.org/10.1177/28314425261430889",
+      "source": "SwePub",
+      "abstract": "",
+      "date": "2026-11-30",
+      "authors": [
+        "Simonsson, O",
+        "Sun, S",
+        "Hendricks, PS"
+      ],
+      "doi": "10.1177/28314425261430889"
     },
     {
       "title": "Continuous light exposure induces circadian rhythm disruption and alters hippocampal BMAL2 gene expression in rats.",
@@ -464,24 +702,24 @@
       "doi": "10.1016/j.omta.2026.201890"
     },
     {
-      "title": "Revisiting the chemistry of Anadenanthera peregrina (L.) Speg., a traditional source of psychedelic snuffs in South America.",
-      "url": "https://doi.org/10.1016/j.jep.2026.122765",
+      "title": "Dissociation features and the relationship to antidepressant efficacy after esketamine infusion in adolescents with major depression: A longitudinal controlled trial.",
+      "url": "https://doi.org/10.1016/j.jad.2026.122866",
       "source": "Europe PMC",
-      "abstract": "<h4>Ethnopharmacological relevance</h4>South American indigenous ethnic groups have long utilized Anadenanthera peregrina (L.) Speg. in the preparation of psychoactive snuffs for ritualistic and medicinal practices. However, most chemical investigations in the literature are based on classical phytochemical studies from the mid-20th century.<h4>Aim of the study</h4>To update the current knowledge on the metabolic profile of A. peregrina seeds and bark using modern analytical approaches, revisiting and expanding upon previous chemical reports.<h4>Materials and methods</h4>Seed and bark extracts from four A. peregrina individuals, representing two varieties collected in Southeast Brazil, were analyzed by ultra-performance liquid chromatography coupled to high-resolution mass spectrometry (UPLC-HRMS) and Nuclear Magnetic Resonance (NMR) spectroscopy. Metabolic profiles were compared through complementary univariate and multivariate statistical analyses.<h4>Results</h4>Distinct metabolic profiles were observed between seed and bark extracts. Non-substituted tryptamine (TR), N-methyltryptamine (NMT), and N,N-dimethyltryptamine (DMT) were found mainly in bark samples. Conversely, 5-hydroxy-N,N-dimethyltryptamine (5-OH-DMT, bufotenine) and its putatively annotated glycosylated derivatives are concentrated in seeds, which may suggest that 5-OH-DMT is accumulated and stored in a specialized manner. Regarding methoxy-substituted derivatives, while 5-methoxy-N,N-dimethyltryptamine (5-MeO-DMT) was annotated in both seed and bark extracts, 5-methoxytryptamine (5-MeO-T) was only detected in bark samples.<h4>Conclusions</h4>This study represents the first report of 5-MeO-T in Anadenanthera spp. and improves the chemical knowledge of A. peregrina. It suggests the occurrence of tryptamine glycosides and the tissue-specific accumulation of 5-substituted tryptamines, providing new insights into their biosynthesis and potential functional roles.",
-      "date": "2026-12-11",
+      "abstract": "<h4>Background</h4>The course of dissociation during repeated esketamine treatment in adolescents and its association with antidepressant response remain unclear.<h4>Methods</h4>In this randomized, double-blind, active-placebo-controlled trial, 74 adolescents aged 13-18 years with major depressive disorder were assigned to receive three intravenous infusions of either esketamine or midazolam. Dissociation was assessed with the Clinician-Administered Dissociative States Scale (CADSS). Separate logistic models examined associations between first-infusion CADSS scores and antidepressant response, adjusting for age, sex, and baseline severity. Post hoc models examined mediation through first-infusion CADSS.<h4>Results</h4>The proportion of participants with dissociative symptoms declined from 62.2% to 36.1% and then to 29.4% across three esketamine infusions, and CADSS elevations resolved by the next day in most of these participants. Among 34 esketamine-treated participants, higher first-infusion CADSS total, depersonalization, and derealization scores were associated with higher odds of Patient Health Questionnaire-9 (PHQ-9) response at Day 33 (odds ratio per 5-point increase in total score, 3.03 [95% CI 1.18-7.78]). No such association was found for response on the Montgomery-Åsberg Depression Rating Scale. Separate post hoc models suggested that esketamine was indirectly associated with lower Day 33 PHQ-9 scores through first-infusion CADSS total and derealization scores.<h4>Limitations</h4>The single-centre design, modest sample size, and exploratory predictive analyses warrant validation in larger multicentre cohorts.<h4>Conclusions</h4>Dissociative symptoms were brief and became less frequent across successive esketamine infusions. More pronounced dissociation after the first infusion was associated with higher odds of patient-reported antidepressant response at Day 33.",
+      "date": "2026-12-13",
       "authors": [
-        "Alves MF",
-        "Katchborian-Neto A",
-        "Gonçalves MM"
+        "Wu Z",
+        "Luo Z",
+        "Li W"
       ],
-      "doi": "10.1016/j.jep.2026.122765"
+      "doi": "10.1016/j.jad.2026.122866"
     },
     {
       "title": "CZ",
       "url": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2018-004480-31/CZ",
       "source": "EU Clinical Trials Register",
       "abstract": "",
-      "date": "2026-12-28",
+      "date": "2026-12-29",
       "authors": [],
       "doi": ""
     },
@@ -490,7 +728,7 @@
       "url": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2020-005037-32/CZ",
       "source": "EU Clinical Trials Register",
       "abstract": "",
-      "date": "2026-12-28",
+      "date": "2026-12-29",
       "authors": [],
       "doi": ""
     },
@@ -499,7 +737,7 @@
       "url": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2021-002909-10/NL",
       "source": "EU Clinical Trials Register",
       "abstract": "",
-      "date": "2026-12-28",
+      "date": "2026-12-29",
       "authors": [],
       "doi": ""
     },
@@ -508,7 +746,7 @@
       "url": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2015-000550-37/NL",
       "source": "EU Clinical Trials Register",
       "abstract": "",
-      "date": "2026-12-28",
+      "date": "2026-12-29",
       "authors": [],
       "doi": ""
     },
@@ -517,7 +755,7 @@
       "url": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2021-000041-40/NL",
       "source": "EU Clinical Trials Register",
       "abstract": "",
-      "date": "2026-12-28",
+      "date": "2026-12-29",
       "authors": [],
       "doi": ""
     },
@@ -526,7 +764,7 @@
       "url": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2020-000829-55/DK",
       "source": "EU Clinical Trials Register",
       "abstract": "",
-      "date": "2026-12-28",
+      "date": "2026-12-29",
       "authors": [],
       "doi": ""
     },
@@ -535,7 +773,7 @@
       "url": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2020-002790-94/SE",
       "source": "EU Clinical Trials Register",
       "abstract": "",
-      "date": "2026-12-28",
+      "date": "2026-12-29",
       "authors": [],
       "doi": ""
     },
@@ -544,7 +782,7 @@
       "url": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2021-006200-33/FI",
       "source": "EU Clinical Trials Register",
       "abstract": "",
-      "date": "2026-12-28",
+      "date": "2026-12-29",
       "authors": [],
       "doi": ""
     },
@@ -553,7 +791,7 @@
       "url": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2019-004812-73/NL",
       "source": "EU Clinical Trials Register",
       "abstract": "",
-      "date": "2026-12-28",
+      "date": "2026-12-29",
       "authors": [],
       "doi": ""
     },
@@ -562,135 +800,9 @@
       "url": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2022-002369-14/BE",
       "source": "EU Clinical Trials Register",
       "abstract": "",
-      "date": "2026-12-28",
+      "date": "2026-12-29",
       "authors": [],
       "doi": ""
-    },
-    {
-      "title": "Feasibility and tolerability of psilocybin for phantom limb pain",
-      "url": "https://doi.org/10.1016/j.jpain.2026.106404",
-      "source": "OpenAIRE",
-      "abstract": "Phantom limb pain (PLP) is a refractory condition defined by pain experienced in a missing limb. Psilocybin, a classical serotonergic psychedelic drug, can alleviate various treatment-resistant disorders but has scantly been investigated for chronic pain. This placebo-controlled, double-blind, randomized clinical pilot trial (NCT05224336) tested the feasibility, tolerability, and preliminary safety of psilocybin in individuals living with PLP. Nine participants (mean±SD 37±13 years) with one amputation and PLP were randomized to receive a single 25-mg oral dose of psilocybin (n=5; 2 female) or 100-mg niacin (n=4; 2 female). The dosing sessions were supervised by two monitors who met with participants during three pre-dosing preparatory sessions and a 1-day post-dosing integration session. Suicidality was assessed across all visits. Blood pressure (BP), heart rate (HR), and adverse drug effects were assessed during the dosing session. Headache was evaluated during the dosing and integration sessions. No emergent suicidality or serious adverse events were observed. In both groups, adverse drug effects (anxiety, psychological/physical discomfort) and transient elevations in BP and HR after drug administration resolved spontaneously prior to discharge. After psilocybin administration, two participants reported nausea and three reported headache. Exploratory self-reported ratings for weekly PLP intensity showed trends toward reduction (>30%) two- and four-weeks post-psilocybin adm",
-      "date": "2027-01-01",
-      "authors": [
-        "Jon G. Dean",
-        "Ethan Hurwitz",
-        "Timothy Furnish"
-      ],
-      "doi": "10.1016/j.jpain.2026.106404"
-    },
-    {
-      "title": "Safety in an evolving psychedelic landscape: Knowledge and use of psilocybin safety strategies, resources, and support in a naturalistic oregon sample",
-      "url": "https://doi.org/10.1016/j.psyche.2026.100042",
-      "source": "OpenAIRE",
-      "abstract": "",
-      "date": "2026-12-01",
-      "authors": [
-        "Christina Chwyl",
-        "Kim A. Hoffman",
-        "Jason B. Luoma"
-      ],
-      "doi": "10.1016/j.psyche.2026.100042"
-    },
-    {
-      "title": "The New Mexico Medical Psilocybin Act and current trends in the United States psychedelic policy",
-      "url": "https://doi.org/10.1016/j.psyche.2026.100043",
-      "source": "OpenAIRE",
-      "abstract": "In April 2025, New Mexico enacted the Medical Psilocybin Act, establishing the first legislated statewide medical psilocybin program and becoming the third state to authorize supervised psilocybin use. The Act directs the New Mexico Department of Health to build a regulated system where licensed clinicians provide psilocybin to qualified patients in approved settings for treatment-resistant depression, post-traumatic stress disorder, substance use disorders, and end-of-life care. It creates producer and clinician licensing, a nine-member advisory board, protections for individuals under community supervision, and two funds to advance equity and research. The law carves medical use out of New Mexico’s Schedule I and sets December 31, 2027 as the statutory deadline for full implementation, a date the Department of Health has since brought forward, opening producer permitting and targeting initial patients by the end of 2026. This health policy paper reviews this Act and situates it within a typology of U.S. psychedelic policy models of decriminalization, regulated non-medical services, and clinician-governed medical programs. It also briefly discusses Oregon’s nonmedical service model, Colorado’s healing centers, pilots in Texas and Utah, local decriminalization in Denver and Washington, FDA psilocybin breakthrough designations, veteran research, MDMA setbacks, and the federal turn marked by President Trump’s Executive Order 14401 of April 2026. It argues that New Mexico’s clin",
-      "date": "2026-12-01",
-      "authors": [
-        "Borbón, Diego"
-      ],
-      "doi": "10.1016/j.psyche.2026.100043"
-    },
-    {
-      "title": "Subacute and long-term changes in cognitive functioning after administration of classic psychedelics, MDMA and ketamine: A systematic review of clinical and preclinical evidence",
-      "url": "https://doi.org/10.1016/j.neubiorev.2026.106911",
-      "source": "OpenAIRE",
-      "abstract": "Psychedelic agents induce a window of heightened neuroplasticity that extends beyond acute intoxication, during which neural circuits are more amenable to change. This period may facilitate changes in cognition relevant to the treatment of psychiatric disorders. This systematic review synthesised clinical and preclinical evidence of subacute and long-term (≥1 day) effects of classic and non-classic psychedelics on cognition. MEDLINE, EMBASE, APA PsycInfo and Web of Science were searched to identify human and animal studies investigating psychedelics and cognition (executive function, attention, decision-making). Sixty-seven (47 clinical, 20 preclinical) articles met inclusion criteria. Psilocybin demonstrated the most consistent evidence of subacute and longer-term cognitive improvement, particularly in cognitive flexibility and attention. Ketamine showed enhancement across cognitive domains, although findings were heterogeneous. LSD and DMT showed no consistent subacute changes, while MDMA was associated with transient cognitive impairments that resolved within days. Risk of bias assessments revealed selective outcome reporting, poor reporting of missing data and inadequate methodological detail, limiting the confidence of findings. Current evidence provides preliminary support for subacute changes in cognition following administration of select psychedelic agents. Cognitive improvements were more frequently seen in psychiatric populations than healthy subjects, which may re",
-      "date": "2026-11-01",
-      "authors": [
-        "Catherine Kelly",
-        "Bart J. Cooley",
-        "Lilith Zeng"
-      ],
-      "doi": "10.1016/j.neubiorev.2026.106911"
-    },
-    {
-      "title": "The Fireside Database: Large-scale evidence from 25,419 psychedelic support interactions",
-      "url": "https://doi.org/10.1126/sciadv.aeg4737",
-      "source": "OpenAIRE",
-      "abstract": "<jats:p>Most psychedelic experiences occur outside clinical settings, yet as policy frameworks rapidly expand to accommodate nonclinical use, no systematic data exist on who seeks psychedelic support, under what circumstances, or what makes that support effective. We present the Fireside Database, a US-based dataset comprising 25,419 peer support interactions conducted by 220 trained volunteers at Fireside Project’s Psychedelic Support Line between April 2021 and February 2026. The released resource integrates structured interaction logs with volunteer-coded metadata and 2777 caller satisfaction surveys across five outcome dimensions. Psilocybin was the most commonly reported substance (59.9% of coded interactions), while cannabis produced the highest distress rate (47.2%). The nested data structure—with 50 supporters each completing ≥10 surveyed interactions—supports multilevel modeling of individual supporter effects on caller outcomes. This resource enables research in psychedelic epidemiology, evidence-based training design, and the investigation of what makes psychedelic psychological support effective.</jats:p>",
-      "date": "2026-10-30",
-      "authors": [
-        "Felix Schoeller",
-        "Marc Santolini",
-        "Dana Xiadani"
-      ],
-      "doi": "10.1126/sciadv.aeg4737"
-    },
-    {
-      "title": "The 'Civilising' of Psychedelics: Pharmaceuticalisation from Below as a Part-Process of American and European Informalisation",
-      "url": "https://doi.org/10.29311/hf.v10i1.5449",
-      "source": "OpenAIRE",
-      "abstract": "<jats:p>In April 2026, US President Donald Trump signed an executive order fast-tracking access to psilocybin and ibogaine for the treatment of serious mental illness. This follows decades in which psychedelics had been vilified as a group of drugs entirely lacking in therapeutic potential, associated with counter-cultural groups such as hippies, and whose use was both criminalised and widely stigmatised. Our central questions are: How have the substances, practices, understandings and relationships that comprise psychedelic use developed, and shifted, over time? And how might we best understand the overall structure and dynamics of such changes? We argue that the recent psychedelic renaissance cannot be understood as the simple ‘discovery’ of a therapeutic potential that previously lay dormant in the substances themselves. It is better grasped as a part-process of longer-term informalisation processes, bound up with shifting balances of power between established and outsider groups and with the changing behavioural and emotional standards – the social canons – through which psychedelic use has become refigured. Drawing on the figurational sociology of Norbert Elias and relational work on substance use and health, we trace the shift in psychedelics from counter-cultural sacrament to therapy and technology of the self. Through dialogue with a multimodal, multi-source evidential base, we develop the concept of ‘pharmaceuticalisation from below’ to characterise both the contempo",
-      "date": "2026-10-30",
-      "authors": [
-        "Michael Dunning",
-        "Jason Hughes",
-        "Hannah Farrimond"
-      ],
-      "doi": "10.29311/hf.v10i1.5449"
-    },
-    {
-      "title": "The role of music therapy in psychedelic treatment: The case for safe, supported sound",
-      "url": "https://doi.org/10.1556/2054.2026.00542",
-      "source": "OpenAIRE",
-      "abstract": "<jats:title>Abstract</jats:title>                   <jats:p>The aim of this position paper is to explore and discuss the intersection of music therapy and psychedelic-assisted therapy, focusing on the safe and effective use of music during psilocybin treatment. Key points include a historical overview of psychedelic therapy, an examination of current research on the use of music in psychedelic therapy, and a rationale for why an advanced-trained music therapist is best suited for providing receptive music experiences during psychedelic therapy. The goals are to bring awareness of the importance of music selection to the therapeutic process and to frame a recommendation of utilizing music therapists as the experts in facilitating music experiences while working in psychedelic therapy settings, ensuring safe, ethical, and supportive musical experiences for participants.</jats:p>",
-      "date": "2026-10-30",
-      "authors": [
-        "Megan M. Druckrey"
-      ],
-      "doi": "10.1556/2054.2026.00542"
-    },
-    {
-      "title": "Psychedelics and Psychedelic-Inspired Compounds for Substance Use Disorders: Are We Treating the Disease or Opening a Learning Window?",
-      "url": "https://doi.org/10.3390/brainsci16111184",
-      "source": "OpenAIRE",
-      "abstract": "<jats:p>Substance use disorders remain a leading cause of preventable death, and existing care is better described as disease management than as cure. Medications for opioid, alcohol, and tobacco use disorders reduce substance use, and opioid agonist treatment reduces mortality, yet retention is poor and functional recovery is rarely measured. This review asks whether psychedelics treat addiction, or temporarily create a brain state in which treatment, learning, and recovery work differently. By evaluating each pharmacologically unique compound individually, we align cellular mechanisms, animal studies and human trial data across the full spectrum of substance use disorders. Relapse prevention is not a single construct: conditioned place preference, operant reinstatement, extinction learning, and clinical abstinence index different processes, and agreement at one level does not imply agreement at another. Translational concordance is therefore indication- and compound-specific rather than a class property, with the strongest human signals for psilocybin in tobacco and alcohol use disorders, though even the alcohol signal rests on two small randomized trials with discordant results. Risk is compound-specific too: ibogaine is gated by cardiotoxicity, and ketamine carries reinforcing properties and organ toxicity of its own. Plasticity is an opportunity, not an outcome.</jats:p>",
-      "date": "2026-10-29",
-      "authors": [
-        "Adela G. Buciuc",
-        "Mark S. Gold",
-        "Brian Fuehrlein"
-      ],
-      "doi": "10.3390/brainsci16111184"
-    },
-    {
-      "title": "Psilocybin, cognitive stability and drinking reduction in co-occurring alcohol use disorder and depression: a pilot secondary analysis of a randomized, placebo-controlled trial",
-      "url": "https://doi.org/10.64898/2026.10.27.26366630",
-      "source": "OpenAIRE",
-      "abstract": "<jats:p>                   Background. Change in cognitive control is a candidate transdiagnostic mechanism of psychedelic therapy. One account predicts that, once acute effects resolve, psilocybin shifts control toward flexibility while sparing inhibition and working memory. A motivational account (PRISM) predicts that psilocybin increases the willingness to exert control rather than the ability to do so. We tested both in patients with co-occurring alcohol use disorder (AUD) and major depression.  Methods. In this secondary analysis of a randomized, double-blind, placebo-controlled trial of psilocybin for AUD with comorbid major depressive disorder (MDD; ClinicalTrials.gov                   <jats:ext-link xmlns:xlink=\"http://www.w3.org/1999/xlink\" ext-link-type=\"clintrialgov\" xlink:href=\"NCT04620759\">NCT04620759</jats:ext-link>                   ), a subset of participants (placebo n=13, psilocybin n=12) completed five cognitive tasks before drug administration and again about one week after it (mean 6.7 days, SD 1.1). Outcome measures spanned the stability-flexibility continuum. Free choice between levels of cognitive demand indexed the participant's willingness to exert control. Effect sizes and Bayes factors were used to estimate drug effects and associations with change in drinking and depressive symptoms across 34 retest measures.  Results. Relative to placebo, psilocybin slowed responding in cued task switching (learning-phase RT d=1.01, BF10=7.7; switch trials d=1.12",
-      "date": "2026-10-29",
-      "authors": [
-        "Ceyda Sayali",
-        "Eli Weisman",
-        "Frederick S Barrett"
-      ],
-      "doi": "10.64898/2026.10.27.26366630"
-    },
-    {
-      "title": "Connectedness as a candidate pathway linking psilocybin retreat experiences to sustained wellbeing: a prospective naturalistic study",
-      "url": "https://doi.org/10.3389/fpsyt.2026.1924069",
-      "source": "OpenAIRE",
-      "abstract": "<jats:sec>                     <jats:title>Background</jats:title>                     <jats:p>Psychedelic retreats are increasingly used to promote wellbeing outside clinical settings, yet the psychological processes associated with sustained improvements in wellbeing remain poorly understood. From a public mental health perspective, identifying mechanisms that support positive mental health beyond symptom reduction is of growing importance.</jats:p>                   </jats:sec>                   <jats:sec>                     <jats:title>Methods</jats:title>                     <jats:p>This naturalistic longitudinal study followed 173 participants attending guided psilocybin retreats conducted within a structured framework of preparation, dosing, and integration. Mental wellbeing was reported before the retreat and across a 12-month follow-up period. Longitudinal changes were examined using linear mixed-effects models. Mediation analyses investigated whether changes in connectedness, neuroticism (anxiety facet), spiritual transcendence, and absorption were associated with changes in wellbeing. Mystical-type experiences were examined as potential predictors of these psychological changes.</jats:p>                   </jats:sec>                   <jats:sec>                     <jats:title>Results</jats:title>                     <jats:p>Participants reported substantial and sustained improvements in mental wellbeing over 12 months, moving from levels below Swedish population ",
-      "date": "2026-10-28",
-      "authors": [
-        "Maria Åkesson",
-        "Pehr Granqvist",
-        "Robert Johansson"
-      ],
-      "doi": "10.3389/fpsyt.2026.1924069"
     }
   ]
 }

@@ -1,7 +1,20 @@
 {
-  "date": "2026-12-29",
-  "cached_at": "2026-12-29T14:31:29.236250+00:00",
+  "date": "2026-12-30",
+  "cached_at": "2026-12-30T13:39:06.257244+00:00",
   "articles": [
+    {
+      "title": "Symptom-Level Antidepressant Response of Psilocybin in the Treatment of Depression: Exploratory Outcomes From a Randomized Controlled Trial.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43251681/",
+      "source": "PubMed",
+      "abstract": "Psilocybin has shown antidepressant effects in randomized controlled trials, but symptom-level changes remain underexplored. This secondary analysis evaluated 6-week symptom-level changes following a single psilocybin dose across multiple validated scales. Data were derived from the PSIPET trial in patients with major depressive disorder (n = 35). Participants received a single dose of 25 mg psilocybin or 100 mg niacin with psychotherapeutic support. The Montgomery-Åsberg Depression Rating Scale (MADRS), MADRS-Self Rated (MADRS-S), Sheehan Disability Scale (SDS), Generalized Anxiety Disorder Scale (GAD-7), and EuroQol 5 Dimensions, 5 Levels (EQ-5D-5L) were assessed. Analysis of covariance evaluated treatment effects at 6 weeks, adjusting for baseline; between-group effects are reported as Cohen's d with 95% confidence intervals. Standardized mean changes in MADRS sum-scores were additionally compared with pooled SSRI trial data (n = 1203). Thirty-five participants were randomized (60% female; mean baseline MADRS score 22.9, SD 5.8). Six weeks after a single dose, psilocybin showed a consistent pattern of numerically greater improvement than control across all MADRS items (Cohen's d range, -1.25 to -0.40), all MADRS-S items (-1.93 to -0.94), all GAD-7 items (-0.78 to -0.28), all SDS items (-1.36 to -1.18), and all EQ-5D-5L items (-1.37 to -0.50). Control did not show greater improvement than psilocybin for any outcome at any time point. In indirect comparisons, mean MADRS item improvement was -0.92 points for psilocybin, -0.91 for SSRI, -0.78 for SSRI control, and -0.30 for PSIPET control. The PSIPET control showed heterogeneous improvement, with several symptoms unchanged or worsening. In this exploratory analysis, psilocybin was associated with broad improvements in depressive symptoms, functioning, and quality of life compared with control, while anxiety symptoms appeared somewhat less responsive. Weak and heterogeneous control-group improvement, together with low power, limits interpretation, and clinically relevant symptom-level differences cannot be excluded. ClinicalTrials.gov, https://clinicaltrials.gov/study/NCT04630964.",
+      "date": "2026-12-28",
+      "authors": [
+        "López Evana Appert",
+        "Hieronymus Fredrik",
+        "Yngwe Hampus"
+      ],
+      "doi": "10.1111/acps.70161"
+    },
     {
       "title": "Meditation as training: a 21-day digital loving-kindness curriculum for independent practice, developed for psychedelic preparation.",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43248483/",
@@ -246,17 +259,16 @@
       "doi": "10.1177/02698811261510977"
     },
     {
-      "title": "Rapid-acting and neuromodulatory interventions for treatment-resistant OCD: clinical implications in stress reduction.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43199415/",
-      "source": "PubMed",
-      "abstract": "Obsessive-compulsive disorder (OCD) is a highly debilitating and often chronic condition. A large percentage of patients do not respond to first-line treatments with selective serotonin reuptake inhibitors (SSRIs) or cognitive behavioral therapy (CBT), underscoring the need for novel therapeutic approaches. In this context, promising innovative treatments have recently emerged for OCD; these include pharmacological options such as ketamine and psilocybin-which may exert rapid-acting effects-as well as neuromodulatory treatments such as repetitive transcranial magnetic stimulation (rTMS) and deep brain stimulation (DBS). In addition, growing evidence links early life stress with neuroinflammatory pathways and dysregulation of the hypothalamic-pituitary-adrenal (HPA) axis in OCD, opening novel treatment targets. While preliminary clinical trials of novel rapid-acting substances in OCD are encouraging, results are mixed and evidence of repeated dosing is scarce. This narrative review synthesizes current evidence on rapid-acting and neuromodulatory treatments for OCD, with a particular focus on stress-related mechanisms, offering new therapeutic possibilities as well as avenues for future research.",
-      "date": "2026-09-28",
+      "title": "Psychedelic-Assisted Psycho therapy for Prolonged Grief: A Theoretical Framework Linking Attachment, the Sense of Self, and Predictive Processing.",
+      "url": "https://doi.org/10.1177/00302228261520759",
+      "source": "Semantic Scholar",
+      "abstract": "",
+      "date": "2026-12-28",
       "authors": [
-        "Saelens Johan",
-        "Stadler Franziska",
-        "Forschauer Victoria"
+        "Tomas Lindegaard",
+        "R. Boehme"
       ],
-      "doi": "10.1038/s41398-026-04480-x"
+      "doi": "10.1177/00302228261520759"
     },
     {
       "title": "Neurochemical Foundations of Psychoactive Drug Action: Receptor Signaling, GABAergic Modulation and Behavioral Effects",
@@ -343,28 +355,13 @@
       "doi": "10.3389/fphar.2026.2037966"
     },
     {
-      "title": "Chasing the Herbal Dream: Breathing, Dreaming, Vegetating Toward Cosmodelia",
-      "url": "https://doi.org/10.1111/anoc.70058",
-      "source": "Semantic Scholar",
-      "abstract": "Within Western herbalist practice, dreaming, or associated states of intuitive and plant‐attuned practice, can serve as important sites of connection and information about medicinal plants. Engaging here with herbs not considered psychedelic, but understood more mundanely as medicinal, I explore herbal dreams and dream states encountered through my own ethnographic/autoethnographic engagement with Western Herbalism. In taking such experiences seriously, herbalists offer a counterpoint to extractive trends within the psychedelic renaissance. Ultimately I propose that the dream experiences and dream‐like trance states (of those who engage with plants medicinally) offer themselves up as gifts that provide herbalists with intuitive medicine “to think with”. Through attuned play and metacommunicative, or “playful” engagement with plants, herbalists comprise part and parcel of a breathing “cosmodelia”. Taking medicinal plant dreams seriously, I seek to make sense of this phenomena through applicable academic literature from the vegetal turn and vitalist thinking concerning dreams, illness, and intuition. I propose ultimately that such herbal dreams and associated states of consciousness might integrate and expand on a more narrow or individualistic experience of psychedelia; one which integrates vitally immersed and intuitive experience into everyday life. This work then corroborates the herbalist view that plants engage affectively through the intuitive and the unconscious process of dreaming to generate both novel experiences and the world itself.",
-      "date": "2026-12-23",
-      "authors": [
-        "Emma Slaney Gose"
-      ],
-      "doi": "10.1111/anoc.70058"
-    },
-    {
-      "title": "A large-scale computer-vision mapping of the geometric structures of stroboscopically-induced visual hallucinations",
-      "url": "https://doi.org/10.1371/journal.pone.0343853",
-      "source": "Semantic Scholar",
-      "abstract": "Visual hallucinations (VHs) occur across psychedelic states and diverse psychiatric and neurological conditions, yet their phenomenology remains difficult to characterise. Empirical research on VHs is hindered by the lack of large-scale phenomenological datasets, which limits both mechanistic accounts and the systematic characterisation of when and how they arise. Stroboscopic light stimulation (SLS) viewed with closed eyes provides a reliable, non-pharmacological method of inducing VHs in healthy populations. These hallucinations typically consist of vivid colours and dynamic geometric patterns that resemble simple VHs described in both psychedelic and clinical contexts, suggesting partially overlapping neural mechanisms. We developed and applied an unsupervised computer-vision pipeline to analyse 9,700 drawings made by attendees following Dreamachine sessions. Dreamachine is a large-scale public installation designed to elicit stroboscopically induced visual hallucinations (SIVHs). We extracted feature embeddings with a self-supervised deep vision transformer (DINOv2), then applied dimensionality reduction (principal component analysis and UMAP) and density-based clustering (HDBSCAN) to identify recurrent visual motifs in a data-driven manner. The majority of drawings contained geometric forms, consistent with prior observations of simple VHs under SLS. However, we also identified novel and underreported geometric formations, such as concentric squares, crosses, hyperbolic patterns, and other geometries. Our results show how an unsupervised computer-vision pipeline can organise large, openly shared phenomenological datasets into interpretable classes. By mapping the diversity of simple geometric VHs at scale, this work places new constraints on existing theoretical accounts and motivates targeted experimental work linking SLS parameters, neural dynamics, and geometric visual hallucinations.",
-      "date": "2026-12-23",
-      "authors": [
-        "Ethan J. Grove",
-        "T. Hewitt",
-        "A. K. Seth"
-      ],
-      "doi": "10.1371/journal.pone.0343853"
+      "title": "Voices From The Field: A Year of The Psychedelic Practitioner",
+      "url": "https://psychedelicalpha.com/news/voices-from-the-field-a-year-of-the-psychedelic-practitioner/",
+      "source": "Psychedelic Alpha",
+      "abstract": "",
+      "date": "2026-12-30",
+      "authors": [],
+      "doi": ""
     },
     {
       "title": "Small Trial, Big Effect? Sandeep Nayak on Psilocybin for Opioid Use Disorder",
@@ -444,15 +441,6 @@
       "source": "Psychedelic Alpha",
       "abstract": "Today, at its Innovation Day investor event, Eli Lilly shared topline data from a Phase 2 trial of VLS-01, the buccal film formulation of DMT that it acquired through its purchase of AtaiBeckley earlier this year, in treatment-resistant depression (TRD). In the trial, dubbed Elumina (NCT06524830), patients received two blinded administrations of the drug (120 […]",
       "date": "2026-12-07",
-      "authors": [],
-      "doi": ""
-    },
-    {
-      "title": "AbbVie Doubles Down: Bretisilocin Advances to Phase 3 as a Single IM Dose Despite Muddied Phase 2 Data",
-      "url": "https://psychedelicalpha.com/news/abbvie-doubles-down-bretisilocin-advances-to-phase-3-as-a-single-im-dose-despite-muddied-phase-2-data/",
-      "source": "Psychedelic Alpha",
-      "abstract": "This morning, AbbVie shared data from a second cohort of the Phase 2 major depressive disorder (MDD) trial of bretisilocin (formerly GM-2505), a short-acting psychedelic that it agreed to acquire from Gilgamesh Pharmaceuticals in August 2025. While this cohort’s high- and low-dose arms did not separate statistically at Day 14 (the study’s lead efficacy endpoint), […]",
-      "date": "2026-12-01",
       "authors": [],
       "doi": ""
     },
@@ -585,6 +573,19 @@
       "doi": "10.1177/28314425261430889"
     },
     {
+      "title": "Twenty-four-hour stimulation of canine visual cortex: Effect of stimulation intensity.",
+      "url": "https://doi.org/10.1016/j.crneur.2026.100172",
+      "source": "Europe PMC",
+      "abstract": "<h4>Background</h4>Reports of chronic stimulation of human cortex with penetrating microelectrodes have shown promising results for a range of cortical stimulation applications, but the question of the current thresholds to accomplish both functional adequacy and safe stimulation has not been conclusively addressed.<h4>Objective</h4>This study is an attempt to address this problem for an intracortical visual prosthesis by studying the pathological tissue changes resulting from a variety of different stimulus levels.<h4>Methods</h4>Continuous direct intracortical stimulation of the visual cortex of three lightly sedated adult canines was administered for 24 h. Four stimulus intensities were utilized: 20, 40, 63 and 80 μA, (biphasic pulses, maximum stimulation current of 16 nC/phase, presented at 200 Hz, 200 μsec pulse duration) and compared to a 0 μA control condition. To assess neuronal damage, histopathologic studies were conducted after two days of repeated neurologic and visual assessment testing before histopathological studies were obtained.<h4>Results</h4>No visual deficits were observed after the stimulation. There were mild reactive inflammatory changes with stimulation of 0-63 μA, and moderate changes at the maximum stimulation current of 80 μA (p < .001). There was mild gliosis under 20, 40, and 80 μA stimulation. Most importantly though, there was virtually no neuronal loss (mild loss for 8/152 electrodes) related to stimulation current (p = .98).<h4>Conclusions</h4>The clinical implication for human stimulation is that continuous stimulation of cortex for prosthetic cortical implants with intracortical penetration is tenable, but high stimulation currents need to be managed to avoid local inflammation.",
+      "date": "2026-12-03",
+      "authors": [
+        "Towle VL",
+        "Troyk PR",
+        "Roitberg B"
+      ],
+      "doi": "10.1016/j.crneur.2026.100172"
+    },
+    {
       "title": "Continuous light exposure induces circadian rhythm disruption and alters hippocampal BMAL2 gene expression in rats.",
       "url": "https://doi.org/10.1016/j.ibneur.2026.11.013",
       "source": "Europe PMC",
@@ -702,24 +703,11 @@
       "doi": "10.1016/j.omta.2026.201890"
     },
     {
-      "title": "Dissociation features and the relationship to antidepressant efficacy after esketamine infusion in adolescents with major depression: A longitudinal controlled trial.",
-      "url": "https://doi.org/10.1016/j.jad.2026.122866",
-      "source": "Europe PMC",
-      "abstract": "<h4>Background</h4>The course of dissociation during repeated esketamine treatment in adolescents and its association with antidepressant response remain unclear.<h4>Methods</h4>In this randomized, double-blind, active-placebo-controlled trial, 74 adolescents aged 13-18 years with major depressive disorder were assigned to receive three intravenous infusions of either esketamine or midazolam. Dissociation was assessed with the Clinician-Administered Dissociative States Scale (CADSS). Separate logistic models examined associations between first-infusion CADSS scores and antidepressant response, adjusting for age, sex, and baseline severity. Post hoc models examined mediation through first-infusion CADSS.<h4>Results</h4>The proportion of participants with dissociative symptoms declined from 62.2% to 36.1% and then to 29.4% across three esketamine infusions, and CADSS elevations resolved by the next day in most of these participants. Among 34 esketamine-treated participants, higher first-infusion CADSS total, depersonalization, and derealization scores were associated with higher odds of Patient Health Questionnaire-9 (PHQ-9) response at Day 33 (odds ratio per 5-point increase in total score, 3.03 [95% CI 1.18-7.78]). No such association was found for response on the Montgomery-Åsberg Depression Rating Scale. Separate post hoc models suggested that esketamine was indirectly associated with lower Day 33 PHQ-9 scores through first-infusion CADSS total and derealization scores.<h4>Limitations</h4>The single-centre design, modest sample size, and exploratory predictive analyses warrant validation in larger multicentre cohorts.<h4>Conclusions</h4>Dissociative symptoms were brief and became less frequent across successive esketamine infusions. More pronounced dissociation after the first infusion was associated with higher odds of patient-reported antidepressant response at Day 33.",
-      "date": "2026-12-13",
-      "authors": [
-        "Wu Z",
-        "Luo Z",
-        "Li W"
-      ],
-      "doi": "10.1016/j.jad.2026.122866"
-    },
-    {
       "title": "CZ",
       "url": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2018-004480-31/CZ",
       "source": "EU Clinical Trials Register",
       "abstract": "",
-      "date": "2026-12-29",
+      "date": "2026-12-30",
       "authors": [],
       "doi": ""
     },
@@ -728,7 +716,7 @@
       "url": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2020-005037-32/CZ",
       "source": "EU Clinical Trials Register",
       "abstract": "",
-      "date": "2026-12-29",
+      "date": "2026-12-30",
       "authors": [],
       "doi": ""
     },
@@ -737,7 +725,7 @@
       "url": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2021-002909-10/NL",
       "source": "EU Clinical Trials Register",
       "abstract": "",
-      "date": "2026-12-29",
+      "date": "2026-12-30",
       "authors": [],
       "doi": ""
     },
@@ -746,7 +734,7 @@
       "url": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2015-000550-37/NL",
       "source": "EU Clinical Trials Register",
       "abstract": "",
-      "date": "2026-12-29",
+      "date": "2026-12-30",
       "authors": [],
       "doi": ""
     },
@@ -755,7 +743,7 @@
       "url": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2021-000041-40/NL",
       "source": "EU Clinical Trials Register",
       "abstract": "",
-      "date": "2026-12-29",
+      "date": "2026-12-30",
       "authors": [],
       "doi": ""
     },
@@ -764,7 +752,7 @@
       "url": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2020-000829-55/DK",
       "source": "EU Clinical Trials Register",
       "abstract": "",
-      "date": "2026-12-29",
+      "date": "2026-12-30",
       "authors": [],
       "doi": ""
     },
@@ -773,7 +761,7 @@
       "url": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2020-002790-94/SE",
       "source": "EU Clinical Trials Register",
       "abstract": "",
-      "date": "2026-12-29",
+      "date": "2026-12-30",
       "authors": [],
       "doi": ""
     },
@@ -782,7 +770,7 @@
       "url": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2021-006200-33/FI",
       "source": "EU Clinical Trials Register",
       "abstract": "",
-      "date": "2026-12-29",
+      "date": "2026-12-30",
       "authors": [],
       "doi": ""
     },
@@ -791,7 +779,7 @@
       "url": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2019-004812-73/NL",
       "source": "EU Clinical Trials Register",
       "abstract": "",
-      "date": "2026-12-29",
+      "date": "2026-12-30",
       "authors": [],
       "doi": ""
     },
@@ -800,9 +788,122 @@
       "url": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2022-002369-14/BE",
       "source": "EU Clinical Trials Register",
       "abstract": "",
-      "date": "2026-12-29",
+      "date": "2026-12-30",
       "authors": [],
       "doi": ""
+    },
+    {
+      "title": "Feasibility and tolerability of psilocybin for phantom limb pain",
+      "url": "https://doi.org/10.1016/j.jpain.2026.106404",
+      "source": "OpenAIRE",
+      "abstract": "Phantom limb pain (PLP) is a refractory condition defined by pain experienced in a missing limb. Psilocybin, a classical serotonergic psychedelic drug, can alleviate various treatment-resistant disorders but has scantly been investigated for chronic pain. This placebo-controlled, double-blind, randomized clinical pilot trial (NCT05224336) tested the feasibility, tolerability, and preliminary safety of psilocybin in individuals living with PLP. Nine participants (mean±SD 37±13 years) with one amputation and PLP were randomized to receive a single 25-mg oral dose of psilocybin (n=5; 2 female) or 100-mg niacin (n=4; 2 female). The dosing sessions were supervised by two monitors who met with participants during three pre-dosing preparatory sessions and a 1-day post-dosing integration session. Suicidality was assessed across all visits. Blood pressure (BP), heart rate (HR), and adverse drug effects were assessed during the dosing session. Headache was evaluated during the dosing and integration sessions. No emergent suicidality or serious adverse events were observed. In both groups, adverse drug effects (anxiety, psychological/physical discomfort) and transient elevations in BP and HR after drug administration resolved spontaneously prior to discharge. After psilocybin administration, two participants reported nausea and three reported headache. Exploratory self-reported ratings for weekly PLP intensity showed trends toward reduction (>30%) two- and four-weeks post-psilocybin adm",
+      "date": "2027-01-01",
+      "authors": [
+        "Jon G. Dean",
+        "Ethan Hurwitz",
+        "Timothy Furnish"
+      ],
+      "doi": "10.1016/j.jpain.2026.106404"
+    },
+    {
+      "title": "Safety in an evolving psychedelic landscape: Knowledge and use of psilocybin safety strategies, resources, and support in a naturalistic oregon sample",
+      "url": "https://doi.org/10.1016/j.psyche.2026.100042",
+      "source": "OpenAIRE",
+      "abstract": "",
+      "date": "2026-12-01",
+      "authors": [
+        "Christina Chwyl",
+        "Kim A. Hoffman",
+        "Jason B. Luoma"
+      ],
+      "doi": "10.1016/j.psyche.2026.100042"
+    },
+    {
+      "title": "The New Mexico Medical Psilocybin Act and current trends in the United States psychedelic policy",
+      "url": "https://doi.org/10.1016/j.psyche.2026.100043",
+      "source": "OpenAIRE",
+      "abstract": "In April 2025, New Mexico enacted the Medical Psilocybin Act, establishing the first legislated statewide medical psilocybin program and becoming the third state to authorize supervised psilocybin use. The Act directs the New Mexico Department of Health to build a regulated system where licensed clinicians provide psilocybin to qualified patients in approved settings for treatment-resistant depression, post-traumatic stress disorder, substance use disorders, and end-of-life care. It creates producer and clinician licensing, a nine-member advisory board, protections for individuals under community supervision, and two funds to advance equity and research. The law carves medical use out of New Mexico’s Schedule I and sets December 31, 2027 as the statutory deadline for full implementation, a date the Department of Health has since brought forward, opening producer permitting and targeting initial patients by the end of 2026. This health policy paper reviews this Act and situates it within a typology of U.S. psychedelic policy models of decriminalization, regulated non-medical services, and clinician-governed medical programs. It also briefly discusses Oregon’s nonmedical service model, Colorado’s healing centers, pilots in Texas and Utah, local decriminalization in Denver and Washington, FDA psilocybin breakthrough designations, veteran research, MDMA setbacks, and the federal turn marked by President Trump’s Executive Order 14401 of April 2026. It argues that New Mexico’s clin",
+      "date": "2026-12-01",
+      "authors": [
+        "Borbón, Diego"
+      ],
+      "doi": "10.1016/j.psyche.2026.100043"
+    },
+    {
+      "title": "Subacute and long-term changes in cognitive functioning after administration of classic psychedelics, MDMA and ketamine: A systematic review of clinical and preclinical evidence",
+      "url": "https://doi.org/10.1016/j.neubiorev.2026.106911",
+      "source": "OpenAIRE",
+      "abstract": "Psychedelic agents induce a window of heightened neuroplasticity that extends beyond acute intoxication, during which neural circuits are more amenable to change. This period may facilitate changes in cognition relevant to the treatment of psychiatric disorders. This systematic review synthesised clinical and preclinical evidence of subacute and long-term (≥1 day) effects of classic and non-classic psychedelics on cognition. MEDLINE, EMBASE, APA PsycInfo and Web of Science were searched to identify human and animal studies investigating psychedelics and cognition (executive function, attention, decision-making). Sixty-seven (47 clinical, 20 preclinical) articles met inclusion criteria. Psilocybin demonstrated the most consistent evidence of subacute and longer-term cognitive improvement, particularly in cognitive flexibility and attention. Ketamine showed enhancement across cognitive domains, although findings were heterogeneous. LSD and DMT showed no consistent subacute changes, while MDMA was associated with transient cognitive impairments that resolved within days. Risk of bias assessments revealed selective outcome reporting, poor reporting of missing data and inadequate methodological detail, limiting the confidence of findings. Current evidence provides preliminary support for subacute changes in cognition following administration of select psychedelic agents. Cognitive improvements were more frequently seen in psychiatric populations than healthy subjects, which may re",
+      "date": "2026-11-01",
+      "authors": [
+        "Catherine Kelly",
+        "Bart J. Cooley",
+        "Lilith Zeng"
+      ],
+      "doi": "10.1016/j.neubiorev.2026.106911"
+    },
+    {
+      "title": "The Fireside Database: Large-scale evidence from 25,419 psychedelic support interactions",
+      "url": "https://doi.org/10.1126/sciadv.aeg4737",
+      "source": "OpenAIRE",
+      "abstract": "<jats:p>Most psychedelic experiences occur outside clinical settings, yet as policy frameworks rapidly expand to accommodate nonclinical use, no systematic data exist on who seeks psychedelic support, under what circumstances, or what makes that support effective. We present the Fireside Database, a US-based dataset comprising 25,419 peer support interactions conducted by 220 trained volunteers at Fireside Project’s Psychedelic Support Line between April 2021 and February 2026. The released resource integrates structured interaction logs with volunteer-coded metadata and 2777 caller satisfaction surveys across five outcome dimensions. Psilocybin was the most commonly reported substance (59.9% of coded interactions), while cannabis produced the highest distress rate (47.2%). The nested data structure—with 50 supporters each completing ≥10 surveyed interactions—supports multilevel modeling of individual supporter effects on caller outcomes. This resource enables research in psychedelic epidemiology, evidence-based training design, and the investigation of what makes psychedelic psychological support effective.</jats:p>",
+      "date": "2026-10-30",
+      "authors": [
+        "Felix Schoeller",
+        "Marc Santolini",
+        "Dana Xiadani"
+      ],
+      "doi": "10.1126/sciadv.aeg4737"
+    },
+    {
+      "title": "The 'Civilising' of Psychedelics: Pharmaceuticalisation from Below as a Part-Process of American and European Informalisation",
+      "url": "https://doi.org/10.29311/hf.v10i1.5449",
+      "source": "OpenAIRE",
+      "abstract": "<jats:p>In April 2026, US President Donald Trump signed an executive order fast-tracking access to psilocybin and ibogaine for the treatment of serious mental illness. This follows decades in which psychedelics had been vilified as a group of drugs entirely lacking in therapeutic potential, associated with counter-cultural groups such as hippies, and whose use was both criminalised and widely stigmatised. Our central questions are: How have the substances, practices, understandings and relationships that comprise psychedelic use developed, and shifted, over time? And how might we best understand the overall structure and dynamics of such changes? We argue that the recent psychedelic renaissance cannot be understood as the simple ‘discovery’ of a therapeutic potential that previously lay dormant in the substances themselves. It is better grasped as a part-process of longer-term informalisation processes, bound up with shifting balances of power between established and outsider groups and with the changing behavioural and emotional standards – the social canons – through which psychedelic use has become refigured. Drawing on the figurational sociology of Norbert Elias and relational work on substance use and health, we trace the shift in psychedelics from counter-cultural sacrament to therapy and technology of the self. Through dialogue with a multimodal, multi-source evidential base, we develop the concept of ‘pharmaceuticalisation from below’ to characterise both the contempo",
+      "date": "2026-10-30",
+      "authors": [
+        "Michael Dunning",
+        "Jason Hughes",
+        "Hannah Farrimond"
+      ],
+      "doi": "10.29311/hf.v10i1.5449"
+    },
+    {
+      "title": "The role of music therapy in psychedelic treatment: The case for safe, supported sound",
+      "url": "https://doi.org/10.1556/2054.2026.00542",
+      "source": "OpenAIRE",
+      "abstract": "<jats:title>Abstract</jats:title>                   <jats:p>The aim of this position paper is to explore and discuss the intersection of music therapy and psychedelic-assisted therapy, focusing on the safe and effective use of music during psilocybin treatment. Key points include a historical overview of psychedelic therapy, an examination of current research on the use of music in psychedelic therapy, and a rationale for why an advanced-trained music therapist is best suited for providing receptive music experiences during psychedelic therapy. The goals are to bring awareness of the importance of music selection to the therapeutic process and to frame a recommendation of utilizing music therapists as the experts in facilitating music experiences while working in psychedelic therapy settings, ensuring safe, ethical, and supportive musical experiences for participants.</jats:p>",
+      "date": "2026-10-30",
+      "authors": [
+        "Megan M. Druckrey"
+      ],
+      "doi": "10.1556/2054.2026.00542"
+    },
+    {
+      "title": "Psychedelics and Psychedelic-Inspired Compounds for Substance Use Disorders: Are We Treating the Disease or Opening a Learning Window?",
+      "url": "https://doi.org/10.3390/brainsci16111184",
+      "source": "OpenAIRE",
+      "abstract": "<jats:p>Substance use disorders remain a leading cause of preventable death, and existing care is better described as disease management than as cure. Medications for opioid, alcohol, and tobacco use disorders reduce substance use, and opioid agonist treatment reduces mortality, yet retention is poor and functional recovery is rarely measured. This review asks whether psychedelics treat addiction, or temporarily create a brain state in which treatment, learning, and recovery work differently. By evaluating each pharmacologically unique compound individually, we align cellular mechanisms, animal studies and human trial data across the full spectrum of substance use disorders. Relapse prevention is not a single construct: conditioned place preference, operant reinstatement, extinction learning, and clinical abstinence index different processes, and agreement at one level does not imply agreement at another. Translational concordance is therefore indication- and compound-specific rather than a class property, with the strongest human signals for psilocybin in tobacco and alcohol use disorders, though even the alcohol signal rests on two small randomized trials with discordant results. Risk is compound-specific too: ibogaine is gated by cardiotoxicity, and ketamine carries reinforcing properties and organ toxicity of its own. Plasticity is an opportunity, not an outcome.</jats:p>",
+      "date": "2026-10-29",
+      "authors": [
+        "Adela G. Buciuc",
+        "Mark S. Gold",
+        "Brian Fuehrlein"
+      ],
+      "doi": "10.3390/brainsci16111184"
+    },
+    {
+      "title": "Psilocybin, cognitive stability and drinking reduction in co-occurring alcohol use disorder and depression: a pilot secondary analysis of a randomized, placebo-controlled trial",
+      "url": "https://doi.org/10.64898/2026.10.27.26366630",
+      "source": "OpenAIRE",
+      "abstract": "<jats:p>                   Background. Change in cognitive control is a candidate transdiagnostic mechanism of psychedelic therapy. One account predicts that, once acute effects resolve, psilocybin shifts control toward flexibility while sparing inhibition and working memory. A motivational account (PRISM) predicts that psilocybin increases the willingness to exert control rather than the ability to do so. We tested both in patients with co-occurring alcohol use disorder (AUD) and major depression.  Methods. In this secondary analysis of a randomized, double-blind, placebo-controlled trial of psilocybin for AUD with comorbid major depressive disorder (MDD; ClinicalTrials.gov                   <jats:ext-link xmlns:xlink=\"http://www.w3.org/1999/xlink\" ext-link-type=\"clintrialgov\" xlink:href=\"NCT04620759\">NCT04620759</jats:ext-link>                   ), a subset of participants (placebo n=13, psilocybin n=12) completed five cognitive tasks before drug administration and again about one week after it (mean 6.7 days, SD 1.1). Outcome measures spanned the stability-flexibility continuum. Free choice between levels of cognitive demand indexed the participant's willingness to exert control. Effect sizes and Bayes factors were used to estimate drug effects and associations with change in drinking and depressive symptoms across 34 retest measures.  Results. Relative to placebo, psilocybin slowed responding in cued task switching (learning-phase RT d=1.01, BF10=7.7; switch trials d=1.12",
+      "date": "2026-10-29",
+      "authors": [
+        "Ceyda Sayali",
+        "Eli Weisman",
+        "Frederick S Barrett"
+      ],
+      "doi": "10.64898/2026.10.27.26366630"
     }
   ]
 }

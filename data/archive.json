@@ -1,6 +1,45 @@
 {
   "items": [
     {
+      "title": "Symptom-Level Antidepressant Response of Psilocybin in the Treatment of Depression: Exploratory Outcomes From a Randomized Controlled Trial.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43251681/",
+      "source": "PubMed",
+      "date": "2026-12-28",
+      "authors": [
+        "López Evana Appert",
+        "Hieronymus Fredrik",
+        "Yngwe Hampus"
+      ],
+      "doi": "10.1111/acps.70161",
+      "summary_en": "Secondary analysis of the PSIPET randomized controlled trial (n=35) examined symptom-level changes 6 weeks after a single 25 mg psilocybin dose versus niacin control in major depressive disorder. Psilocybin showed consistent, numerically greater improvement across all measured scales (MADRS, MADRS-S, GAD-7, SDS, EQ-5D-5L), with effect sizes ranging from d=-0.28 to d=-1.93. Control showed no superior outcomes.",
+      "notable": false,
+      "notable_reason": null,
+      "study_type": "rct",
+      "substances": [
+        "psilocybin"
+      ],
+      "added_at": "2026-12-30T14:36:08.390479+00:00"
+    },
+    {
+      "title": "Psychedelic-Assisted Psycho therapy for Prolonged Grief: A Theoretical Framework Linking Attachment, the Sense of Self, and Predictive Processing.",
+      "url": "https://doi.org/10.1177/00302228261520759",
+      "source": "Semantic Scholar",
+      "date": "2026-12-28",
+      "authors": [
+        "Tomas Lindegaard",
+        "R. Boehme"
+      ],
+      "doi": "10.1177/00302228261520759",
+      "summary_en": "Theoretical framework examining how psychedelic-assisted psychotherapy may treat prolonged grief by integrating attachment theory, sense of self, and predictive processing models. The study explores mechanistic pathways through which psychedelics could address maladaptive grief responses.",
+      "notable": false,
+      "notable_reason": null,
+      "study_type": "other",
+      "substances": [
+        "other"
+      ],
+      "added_at": "2026-12-30T14:36:08.390479+00:00"
+    },
+    {
       "title": "One dose of intranasal mebufotenin safe and effective for treatment‐resistant depression",
       "url": "https://doi.org/10.1002/pu.31540",
       "source": "Semantic Scholar",

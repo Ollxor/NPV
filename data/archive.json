@@ -1,6 +1,67 @@
 {
   "items": [
     {
+      "title": "Effects of ketamine and esketamine on death, suicidal behaviour and suicidal ideation in psychiatric disorders: a systematic review and meta-analysis.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43258971/",
+      "source": "PubMed",
+      "date": "2026-12-30",
+      "authors": [
+        "Plöderl Martin",
+        "Cooper Ruth",
+        "Walker Thomas"
+      ],
+      "doi": "10.1136/bmjebm-2025-114143",
+      "summary_en": "Systematic review and meta-analysis of 73 randomised controlled trials (5671 participants) examining ketamine and esketamine effects on suicide-related outcomes in psychiatric disorders. Ketamine trials (56) and esketamine trials (16) compared active/inert placebo. Suicidal behaviour rates were 1.63% (ketamine/esketamine) versus 1.72% (placebo), showing no significant reduction in death, suicide attempts, or suicidal ideation.",
+      "notable": true,
+      "notable_reason": "Large meta-analysis of 73 RCTs (n=5671) examining clinical efficacy of ketamine and esketamine on suicide-related outcomes, addressing a central claim in the field.",
+      "study_type": "review",
+      "substances": [
+        "ketamine"
+      ],
+      "added_at": "2026-12-31T14:47:10.726076+00:00"
+    },
+    {
+      "title": "Clinician-Patient Communication in Esketamine and Psychedelic-Assisted Treatments: A Scoping Review.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43256178/",
+      "source": "PubMed",
+      "date": "2026-11-30",
+      "authors": [
+        "Raffone Fabiola",
+        "d'Andrea Giacomo",
+        "Cavallotto Clara"
+      ],
+      "doi": "10.31083/AP54227",
+      "summary_en": "Scoping review examining clinician-patient communication in esketamine and psychedelic-assisted treatments. Searched PubMed/Scopus through April 2024 for studies addressing communication domains in adults receiving esketamine, ketamine, psilocybin, MDMA, or LSD for psychiatric conditions. Analyzed 589 reports across six domains: informed consent, therapeutic alliance, preparation, intra-session monitoring, integration, and access barriers. Addresses communication relevance given acute consciousness alterations during treatment.",
+      "notable": false,
+      "notable_reason": null,
+      "study_type": "review",
+      "substances": [
+        "ketamine",
+        "psilocybin",
+        "mdma",
+        "lsd"
+      ],
+      "added_at": "2026-12-31T14:47:10.726076+00:00"
+    },
+    {
+      "title": "Psilocybin for anhedonia in treatment-resistant depression: Interpretation of the conclusions, safety with concurrent serotonergic agents, and reporting discrepancies.",
+      "url": "https://doi.org/10.1016/j.jad.2026.122942",
+      "source": "Semantic Scholar",
+      "date": "2026-12-29",
+      "authors": [
+        "Nikoo Zamaniforoushani"
+      ],
+      "doi": "10.1016/j.jad.2026.122942",
+      "summary_en": "This article examines psilocybin treatment for anhedonia in treatment-resistant depression, addressing interpretation of study conclusions, safety considerations when combined with serotonergic medications, and inconsistencies in reported findings.",
+      "notable": false,
+      "notable_reason": null,
+      "study_type": "other",
+      "substances": [
+        "psilocybin"
+      ],
+      "added_at": "2026-12-31T14:47:10.726076+00:00"
+    },
+    {
       "title": "Symptom-Level Antidepressant Response of Psilocybin in the Treatment of Depression: Exploratory Outcomes From a Randomized Controlled Trial.",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43251681/",
       "source": "PubMed",

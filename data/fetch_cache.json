@@ -1,7 +1,46 @@
 {
-  "date": "2026-12-31",
-  "cached_at": "2026-12-31T13:53:12.110865+00:00",
+  "date": "2027-01-01",
+  "cached_at": "2027-01-01T14:29:08.121457+00:00",
   "articles": [
+    {
+      "title": "Can we conduct psilocybin-assisted therapy in the psychiatric clinic? A systematic review.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43263059/",
+      "source": "PubMed",
+      "abstract": "This systematic review evaluated the implementation readiness of psilocybin for depressive disorders. PubMed, Embase, Web of Science, and Scopus were searched through March 26, 2026, using MeSH/Emtree terms with free-text synonyms for psilocybin, depression, and clinical trial. From 4,510 unique records screened by three independent reviewers using Rayyan, 28 articles were included: 23 interventional clinical trials and five follow-up studies of adults with a depressive disorder treated with psilocybin, reporting on feasibility and/or safety. Data were extracted following PRISMA and SWiM guidelines (PROSPERO: CRD420250621944), and methodological quality was appraised with the Hawker tool (mean 30.6/36); heterogeneity precluded meta-analysis. Across 1,009 participants (783 receiving at least one moderate-to-high psilocybin dose), studies consistently applied a preparation-dosing-integration framework, though treatment setting varied substantially. Most trials used active recruitment, excluded participants at high suicidality or somatic risk, and required antidepressant tapering. Adverse events were generally mild-to-moderate (headache, nausea, transient anxiety, elevated blood pressure), with no prolonged psychoses. Sixteen panic attacks during dosing and increased suicidality post-dosing in 11.1% of dosed participants emerged as notable safety signals, with several serious adverse events in the largest trials, possibly reflecting both psilocybin's effects and an inherent vulnerability in this population. In highly selected ambulatory trial populations, psilocybin-assisted therapy appears broadly feasible and safe. However, generalizability to clinical practice remains uncertain given restrictive eligibility, non-standardized adverse event reporting, and a post-dosing suicidality signal warranting structured monitoring. Real-world effectiveness trials are needed to address these gaps.",
+      "date": "2026-12-22",
+      "authors": [
+        "Geleyn Cisse",
+        "Baeken Chris",
+        "Meerschaert Fleur"
+      ],
+      "doi": "10.1016/j.psychres.2026.117733"
+    },
+    {
+      "title": "First, Do No Harm: A Narrative Review of Ketamine Safety in Children and Adolescents.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43262298/",
+      "source": "PubMed",
+      "abstract": "Ketamine has long been used in pediatric procedural sedation and analgesia and is increasingly being explored for the treatment of psychiatric disorders in youth. However, safety evidence varies considerably across clinical indications, dosing regimens, and administration routes, with limited data specific to pediatric psychiatric treatment. To synthesize published evidence on ketamine-associated adverse events (AEs) in children and adolescents, emphasizing psychiatric applications while considering safety findings from nonpsychiatric settings. PubMed, MEDLINE, EMBASE, CINAHL, and All EBM Reviews were searched from inception to October 27, 2020, with subsequent manual searches and reference screening through September 7, 2026. English- and French-language studies involving pediatric populations receiving ketamine or its enantiomers were considered, including experimental, observational, case-based, and review designs. AEs were synthesized narratively, accounting for differences in indication, dose, administration rate, route, and exposure duration. Pediatric psychiatric studies, primarily involving adolescents with depression, generally reported transient dissociation, dizziness, nausea, and hemodynamic changes following subanesthetic intravenous racemic ketamine (most commonly 0.5 mg/kg administered over 40 minutes) or repeated intranasal esketamine. Serious AEs were uncommon, although psychiatric symptoms and suicidality-related events warrant careful monitoring. Evidence remains limited by small samples, heterogeneous protocols, and short follow-up. In contrast, the larger procedural sedation and analgesia literature predominantly reported transient gastrointestinal, neurobehavioral, and respiratory AEs, with serious cardiorespiratory complications occurring infrequently. Prolonged or repeated administration, particularly in critically ill patients, was associated with additional concerns, including delirium and withdrawal symptoms. Differences in dosing, patient populations, and AE ascertainment limit comparisons across settings. Available evidence supports a favorable short-term safety profile for ketamine in pediatric populations when administered with appropriate monitoring. However, extensive procedural sedation experience cannot establish the safety of repeated psychiatric treatment. Larger prospective studies with standardized AE assessment and long-term follow-up are needed, particularly in children and adolescents receiving ketamine for psychiatric indications.",
+      "date": "2026-12-31",
+      "authors": [
+        "Cohen Casey G",
+        "Antoniades Nicolas",
+        "Fox Danielle"
+      ],
+      "doi": "10.1177/10445463261519983"
+    },
+    {
+      "title": "Ketamine-Assisted Psychotherapy for a Patient with Advanced Amyotrophic Lateral Sclerosis and Existential Distress: A Case Report.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43262221/",
+      "source": "PubMed",
+      "abstract": "Amyotrophic lateral sclerosis (ALS) is a progressive neurodegenerative disease characterized by worsening muscle weakness, paralysis, and eventual death. We present the case of a 38-year-old man with advanced ALS who was quadriplegic and who communicated using an eye gaze device. The patient sought relief of demoralization and depressive symptoms through psychedelic-assisted therapy, along with peace and meaning, prior to his death via Medical Assistance in Dying. The patient underwent two sessions of 75 mg (0.67 mg/kg) intramuscular ketamine, along with preparation and integration therapy sessions, in his hospital room with ongoing ventilation and continuous monitoring of his vital signs. There were no complications, and the intervention led to improvements in his psychological symptoms. To the best of our knowledge, this represents the first documented case of ketamine-assisted psychotherapy for a patient with advanced ALS, which warrants further study as part of holistic palliative care for this population.",
+      "date": "2026-12-31",
+      "authors": [
+        "Prosserman Alexander",
+        "Russek Sheila",
+        "Hapke Emma"
+      ],
+      "doi": "10.1177/10966218261520905"
+    },
     {
       "title": "Effects of ketamine and esketamine on death, suicidal behaviour and suicidal ideation in psychiatric disorders: a systematic review and meta-analysis.",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43258971/",
@@ -220,43 +259,42 @@
       "doi": "10.1177/20451253261518424"
     },
     {
-      "title": "Reconciling discrepancies in psychedelic neuroimaging: A multi-site examination.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43212850/",
-      "source": "PubMed",
-      "abstract": "Randomized clinical trials have renewed interest in psychedelic compounds such as psilocybin and LSD, prompting efforts to understand their neural mechanisms. Pharmacological resting-state fMRI (ph-rsfMRI) offers a powerful means of identifying systems-level signatures of psychedelic neurobiology, but conflicting findings have raised concerns about reliability-particularly regarding 'global brain connectivity' (GBC), which has yielded nearly opposite effects across two leading sites. We applied multiple preprocessing and analysis pipelines to four datasets-LSD and psilocybin from both Imperial College London (ICL; n = 20 LSD, n = 15 psilocybin) and the University of Zurich (UZH; n = 24 LSD, n = 23 psilocybin)-and compared group- and subject-level effects. To further investigate, we conducted principal component analysis (PCA) on pooled drug-specific datasets to assess latent structure in interindividual variability. While differences in preprocessing strategy accounted for part of the divergence, inconsistencies persisted. PCA revealed substantial interindividual variability and shared spatial patterns across sites, despite divergent group-level effects. These findings suggest that, beyond methodological variation, insufficient recognition of individual differences and sampling variability are key contributors to reported inconsistencies. Findings were more consistent for LSD than psilocybin; the latter should be considered preliminary given methodological differences in scan design across datasets. While limited to voxel-wise GBC, our findings highlight the need to complement group-level averages with study designs that also explicitly characterize and account for interindividual variability. Larger and more richly phenotyped ph-rsfMRI studies are needed to systematically characterize the diversity of responses to psychedelics, thereby advancing towards precision psychiatry approaches to therapy.",
-      "date": "2026-12-18",
+      "title": "Patients' experiences of psychotherapy as a fundamental component of real-world psychedelic-assisted therapy: a qualitative interview study in Switzerland",
+      "url": "https://doi.org/10.1016/j.eclinm.2026.104442",
+      "source": "Semantic Scholar",
+      "abstract": "",
+      "date": "2027-01-01",
       "authors": [
-        "Moujaes Flora",
-        "Girn Manesh",
-        "Roseman Leor"
+        "E. Gallacher",
+        "Maria Arnold",
+        "U. Herwig"
       ],
-      "doi": "10.1002/bcp.70970"
+      "doi": "10.1016/j.eclinm.2026.104442"
     },
     {
-      "title": "CSF diagnostics in psychiatry: from CSF biology to emerging diagnostic methods.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43212183/",
-      "source": "PubMed",
-      "abstract": "Cerebrospinal fluid (CSF) forms a dynamic interface between the central nervous system and the peripheral immune system, thus providing direct insight into neuroimmune processes. CSF analysis is an essential diagnostic tool to detect inflammatory, autoimmune, infectious, and neurodegenerative processes that may underlie neuropsychiatric syndromes. Differences in inflammatory and metabolic CSF composition can help to identify psychiatric syndromes with a specific immune, inflammatory, or metabolic aetiology. Recent methodological advances including expansion of immunological biomarkers, detection of autoantibodies, and high-dimensional molecular analyses have expanded the potential of CSF diagnostics to detect subtle inflammatory processes relevant to psychiatry. In this consensus review, experts in psychiatry, neurology, and immunology outline current concepts of CSF physiology, discuss diagnostic and methodological considerations, and propose future directions for integrating CSF diagnostics into precision-oriented research and clinical practice in severe mental disorders.",
-      "date": "2026-12-15",
+      "title": "The effects of serotonergic interventions on cognitive flexibility and perseverative thinking: A comparison between SSRIs, classical psychedelics, and acute tryptophan depletion in a multilevel meta-analysis.",
+      "url": "https://doi.org/10.1016/j.neubiorev.2026.107163",
+      "source": "Semantic Scholar",
+      "abstract": "Perseverative thinking (rumination, worry, obsessions) is a transdiagnostic feature of psychopathology linked to reduced cognitive flexibility. Serotonin is implicated in both, but evidence spans pharmacologically distinct manipulations. In this preregistered multilevel meta-analysis (PubMed, Scopus and PsycINFO, through November 2026), we examined effects of acute tryptophan depletion (ATD) on cognitive flexibility (Analysis A) and of serotonergic interventions on cognitive flexibility (B) and perseverative thinking (C), grouping interventions as serotonin-availability (SSRIs, tryptophan enrichment) or direct receptor-agonist (psilocybin, LSD). Controlled studies formed the primary analyses; uncontrolled pre-post studies were analyzed separately, and risk of bias was assessed with design-specific tools. Sixty-five studies (2766 participants) were included. In controlled studies, ATD did not significantly affect flexibility (13 studies, N = 334; g = 0.12, 95% CI [-0.09, 0.34]), nor did serotonergic interventions (17 studies, N = 829; g = 0.06 [-0.12, 0.25]; serotonin-availability g = -0.01, direct agonists g = 0.18). Serotonergic interventions reduced perseverative thinking (9 studies, N = 837; g = -0.41 [-0.55, -0.27]), mainly from chronic SSRI treatment of clinical samples and robust to excluding high-risk studies. Uncontrolled studies showed larger improvements in flexibility (10 studies, N = 211; g = -0.42) and perseverative thinking (17 studies, N = 621; g = -0.74), consistent with nonspecific influences. Pharmacological groups did not differ detectably, but power was limited and groups differed in population and dosing. This reduction may partly reflect clinical improvement, and the pattern does not establish a dissociation between domains; trials measuring both in the same participants are needed.",
+      "date": "2026-12-30",
       "authors": [
-        "Bechter Karl",
-        "Skripuletz Thomas",
-        "Tebartz van Elst Ludger"
+        "Roi Basch",
+        "Maya Cohen",
+        "L. Peled-Avron"
       ],
-      "doi": "10.1016/j.ebiom.2026.106590"
+      "doi": "10.1016/j.neubiorev.2026.107163"
     },
     {
-      "title": "Prior ayahuasca experience is associated with improved mental health: observational data from ritualistic settings.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43206512/",
-      "source": "PubMed",
-      "abstract": "This observational survey study investigated the relationship between prior ayahuasca experience and mental health and mindset outcomes. Participants planning to attend an ayahuasca ceremony completed a survey before their upcoming ayahuasca use. Measures included substance use, depression, anxiety, stress, spiritual well-being, aberrant salience, and metaphysical beliefs. Participants were categorized into three groups according to their prior ayahuasca experience: naïve, low/moderate, and high-experience users. High-experience users reported significantly lower alcohol use, depression, stress, and anxiety, as well as higher spiritual well-being and stronger metaphysical beliefs. Aberrant salience scores were higher in both low- and high-experience groups compared to naïve users, with no differences observed between the two experienced groups. Tobacco use differences were modest, and other cognitive measures showed smaller effects. These findings suggest that greater prior experience with ayahuasca is associated with improved psychological and spiritual well-being and stronger metaphysical beliefs, with more limited effects on substance use and cognitive variables, highlighting areas for further investigation into its potential therapeutic applications.",
-      "date": "2026-09-10",
+      "title": "Recovered Memory Experiences During Psychedelic Use: Assessing Prevalence, Correlates, and Psychosocial Outcomes.",
+      "url": "https://doi.org/10.1177/28314425261517708",
+      "source": "Semantic Scholar",
+      "abstract": "Background\nPsychedelic-assisted therapies show promise as treatments for a range of mental health conditions, and this raises critical clinical and ethical questions. Psychedelics have long been associated with the apparent emergence of previously inaccessible memories, with a growing number of case reports having documented recovered memory experiences (RMEs) occurring during psychedelic use. The present study assessed the prevalence, correlates, and psychosocial sequelae of RMEs among individuals using psychedelics to address an emotional or psychological issue.\n\n\nMethods\nWe recruited 520 adults for an online, cross-sectional survey on psychedelic use and RMEs.\n\n\nResults\nA total of 78 (15.0%) respondents reported at least one RME, and 41 (7.9%) reported RMEs related to childhood abuse. In demographic-adjusted logistic regression models, trait dissociation emerged as the most robust predictor of both general RMEs (adjusted odds ratio [aOR] = 1.47, p = 0.009) and child abuse RMEs (aOR = 1.80, p = 0.002), while suggestibility was associated with child abuse RMEs (aOR = 1.44, p = 0.026), but not with general RMEs. Current PTSD, depression symptoms, and childhood trauma history were all associated with higher rates of child abuse RMEs, but these associations did not remain significant after controlling for dissociation, suggestibility, age, and sex. Further analyses indicated substantial variability in perceived mental health outcomes following RMEs. Notably, over half of those who experienced child abuse RMEs sought corroborating evidence, with most reporting at least partial confirmation.\n\n\nDiscussion\nThese findings highlight the clinical relevance of RMEs in psychedelic contexts and underscore the need for further research on the factors that shape these experiences and their sequelae.",
+      "date": "2026-12-29",
       "authors": [
-        "Cruz Lucas V M",
-        "Longo Marcio S C",
-        "Rodrigues Rafael"
+        "James M. Zech",
+        "J. Cougle"
       ],
-      "doi": "10.1038/s44184-026-00235-0"
+      "doi": "10.1177/28314425261517708"
     },
     {
       "title": "Psilocybin for anhedonia in treatment-resistant depression: Interpretation of the conclusions, safety with concurrent serotonergic agents, and reporting discrepancies.",
@@ -282,6 +320,32 @@
       "doi": "10.1177/00302228261520759"
     },
     {
+      "title": "DRUG RESISTANCE UNDER CHRONIC STRESS",
+      "url": "https://doi.org/10.31612/2616-4868.8.2026.24",
+      "source": "Semantic Scholar",
+      "abstract": "Introduction. Chronic psychosocial stress is among the most widely distributed exposures in clinical medicine, and one of the few that pharmacotherapy has been content to leave unmeasured. Work published between 2020 and 2026 suggests that this is no longer defensible. Sustained activation of the hypothalamic–pituitary–adrenal (HPA) axis, of the sympathetic–adrenal system and of the neuro-immune interface generates a recognisable pharmacological phenotype: reduced, delayed or unstable response to drugs given at an adequate dose.Aim. To bring the pharmacokinetic, pharmacodynamic and microenvironmental mechanisms of stress-associated drug resistance into a single framework; to state plainly how certain the evidence for each of them is; and to set out what follows for prescribing and for pharmacovigilance.Materials and methods. Analytical narrative review, reported against the SANRA criteria [1]. PubMed/MEDLINE, Scopus, Web of Science and ClinicalTrials.gov were searched for English-language records published between 1 January 2020 and 31 August 2026. Studies retained were assigned to one mechanistic layer and one clinical domain. Each clinical question was then framed in PICO terms, given an Oxford Centre for Evidence-Based Medicine 2011 level for study design and a GRADE certainty rating [2]. Pooled estimates were not computed, and no instrument-based risk-of-bias scoring was applied.Results. Three axes recur throughout the literature. Glucocorticoid excess induces glucocorticoid-receptor (GR) resistance together with FKBP5 up-regulation, amplifies intracellular cortisol through tissue 11β-hydroxysteroid dehydrogenase type 1, and drives ABCB1 (P-glycoprotein) expression at the blood–brain barrier and in tumour cells. β-Adrenergic signalling activates cAMP/PKA, Src/STAT3 and LDHA-dependent programmes that sustain anti-apoptotic, epithelial–mesenchymal and stem-like states; within the immune compartment, β1-adrenergic input drives T-cell exhaustion while β2-adrenergic signalling expands regulatory T cells and myeloid-derived suppressor cells. Low-grade inflammation predicts non-response to monoaminergic antidepressants and marks out the subgroup in which anti-inflammatory augmentation has shown a signal. One pattern deserves attention in its own right: certainty falls as mechanistic novelty rises. Randomised evidence for glutamatergic and psychedelic agents in resistant depression is of moderate to high certainty, whereas target-site pharmacokinetic resistance rests on rodent and in-vitro work alone.Conclusions. Chronic stress is better treated as a measurable and partly modifiable modifier of drug response than as an incidental comorbidity. Target-site (compartmental) pharmacokinetic resistance remains a plausible hypothesis that has yet to be tested in human tissue. Structured documentation of stress exposure, inflammatory phenotyping and exposure-stratified aggregate analysis are proposed as elements of a stress-informed approach to pharmacotherapy and pharmacovigilance that could be adopted within existing instruments.",
+      "date": "2026-12-28",
+      "authors": [
+        "Galyna A. Cordero",
+        "M. Khaitovych",
+        "V. V. Udovytskyi"
+      ],
+      "doi": "10.31612/2616-4868.8.2026.24"
+    },
+    {
+      "title": "Catatonia Temporally Associated With First Recreational Ingestion of Psilocybin-Containing Mushrooms: A Case Report",
+      "url": "https://doi.org/10.7759/cureus.121739",
+      "source": "Semantic Scholar",
+      "abstract": "",
+      "date": "2026-12-26",
+      "authors": [
+        "Miguel Pires",
+        "Gustavo Araújo",
+        "Diogo M. Rodrigues"
+      ],
+      "doi": "10.7759/cureus.121739"
+    },
+    {
       "title": "Neurochemical Foundations of Psychoactive Drug Action: Receptor Signaling, GABAergic Modulation and Behavioral Effects",
       "url": "https://doi.org/10.3390/ijms0004750020",
       "source": "Semantic Scholar",
@@ -302,55 +366,6 @@
       "date": "2026-12-24",
       "authors": [],
       "doi": "10.1002/pu.31540"
-    },
-    {
-      "title": "Treatment in quotation marks: Ketamine, psychedelics and the bypass of psychopathology in the contemporary treatment of depression",
-      "url": "https://doi.org/10.33448/rsd-v15i12.52448",
-      "source": "Semantic Scholar",
-      "abstract": "Ketamine, esketamine, psilocybin and other psychoactive substances have been presented as an evolution of psychiatry in the treatment of depression. This article aims to propose a psychopathological critique of the use of these agents when prescribed without diagnostic criteria, without a formulation of the underlying psychopathology and without psychotherapy, a practice the authors call treatment in quotation marks. A narrative review was carried out, articulating 25 studies published between 2021 and 2026 with previous work by the authors. The efficacy of psychedelics rests on small trials with pervasive functional unblinding and expectancy effects. Supervised ketamine studies report little dependence, but short follow-ups, fixed doses and the exclusion of vulnerable patients prevent the expression of a reinforcing potential that pharmacovigilance and recreational data reveal; misuse grows in unsupervised settings and in patients with a history of substance use. Psychedelics may precipitate mania, and much of what is treated as depression conceals bipolarity, toxicomania, a personality organization or a family nucleus that sustains the disorder. The decline of psychotherapy in psychiatric practice favors this shortcut. A five-step framework is proposed: formulation, formal indication, supervised setting, systematic monitoring and reassessment. It is concluded that depression must be understood before it is medicated. Psychopathology and psychotherapy conducted by the psychiatrist remain the axis of treatment, and rapid-acting agents can only have a limited place within an integral, psychopathologically guided psychiatry.",
-      "date": "2026-12-24",
-      "authors": [
-        "Giovanna Azevedo Rodrigues",
-        "M. Caixeta"
-      ],
-      "doi": "10.33448/rsd-v15i12.52448"
-    },
-    {
-      "title": "Real-Time Detection of Drug-Contaminated Dust Particles Using Single-Particle Mass Spectrometry.",
-      "url": "https://doi.org/10.1021/jasms.6c00464",
-      "source": "Semantic Scholar",
-      "abstract": "The worldwide distribution of illicit drugs via postal and courier services presents significant detection challenges and potential exposure risks for customs officers and personnel handling shipments, particularly because of the growing prevalence of highly potent synthetic opioids. Here, we present a detection approach based on single-particle mass spectrometry (SPMS) for continuous monitoring of airborne drug-containing particles released during routine package inspections. The method combines high-flow particle sampling, aerosol concentration, an inlet optimized for coarse particles, and laser desorption/ionization at 248 nm, exploiting resonant absorption by aromatic structures to facilitate the detection of characteristic molecular ions and fragments. Laboratory experiments with four representative drugs from different chemical classes (cocaine, ketamine, MDMA, and benzylone) demonstrate the ability of SPMS to distinguish chemically diverse substances on the basis of their single-particle mass spectra. Field deployment during customs inspections at the Leipzig/Halle air freight logistics hub enabled the detection of ketamine- and cocaine-containing particles released during package handling and opening, with no false-positive detection events observed in the investigated data set. The results demonstrate the feasibility of continuous, automated single-particle mass spectral acquisition under operational conditions and provide a basis for future real-time drug identification and early warning of potentially hazardous airborne releases.",
-      "date": "2026-12-24",
-      "authors": [
-        "H. Hakkim",
-        "Petra Hehet",
-        "Marco Schmidt"
-      ],
-      "doi": "10.1021/jasms.6c00464"
-    },
-    {
-      "title": "Nursing Monitoring and Safety in Psychedelic-Assisted Therapy for Treatment-Resistant Depression",
-      "url": "https://doi.org/10.17762/jidmis.v2.7297",
-      "source": "Semantic Scholar",
-      "abstract": "Psychedelic-assisted therapy has emerged as a promising investigational intervention for treatment-resistant depression, particularly through the administration of psilocybin in combination with structured psychological support. Unlike conventional pharmacological antidepressant treatments, psychedelic-assisted interventions involve profound alterations in perception, cognition, emotional processing, and consciousness, creating distinctive clinical monitoring requirements. Although emerging clinical trials have demonstrated encouraging antidepressant effects, concerns remain regarding acute psychological distress, cardiovascular responses, suicidality, medication interactions, psychological destabilization, and the possibility of delayed adverse events. Consequently, patient safety requires a comprehensive, multidisciplinary approach extending from initial assessment and preparation through medication administration, acute monitoring, psychological integration, and longitudinal follow-up. Nursing professionals have an important role in maintaining clinical stability, identifying emerging complications, supporting therapeutic engagement, and ensuring continuity of care throughout the treatment process. Their responsibilities include comprehensive physical and psychiatric assessment, medication reconciliation, informed-consent support, cardiovascular and neurological observation, recognition of psychological emergencies, accurate adverse-event documentation, and coordination of post-treatment care. Particular attention is required when treating individuals with severe depressive symptoms, previous suicidal behavior, psychiatric comorbidities, or complex medication histories. Integrating evidence-based nursing protocols with appropriately trained psychological and medical supervision may improve treatment safety, patient experience, and clinical accountability. Nevertheless, the limited number of large-scale trials, inconsistent safety-reporting practices, and evolving regulatory frameworks emphasize the need for standardized nursing competencies and further investigation before widespread clinical implementation.",
-      "date": "2026-12-23",
-      "authors": [
-        "Hussain Hmdan Zubaid"
-      ],
-      "doi": "10.17762/jidmis.v2.7297"
-    },
-    {
-      "title": "Clinical implementation of psychedelic-assisted therapies: a systematic review and roadmap for future implementation research",
-      "url": "https://doi.org/10.3389/frhs.2026.2055415",
-      "source": "Semantic Scholar",
-      "abstract": "Mental health disorders are prevalent and can lead to profound functional impairment of affected individuals and society each year. Psychedelic-assisted therapy (PAT) is an emerging integrated treatment paradigm in mental health that combines medication with psychosocial therapy. Despite rapidly growing efficacy data and political and public support for PAT, little is known about how to effectively implement it in real-world clinical settings. To help bridge this gap, we conducted an update to our 2026 systematic review of the implementation related research for PAT to develop a roadmap for the future of PAT implementation science.\n \n \n \n We conducted a systematic review of articles on PAT implementation following the extended version of the Preferred Reporting Items for Systematic Reviews and Meta-Analyses (PRISMA) 2020 procedures. A deductive thematic analysis guided by the Practical, Robust Implementation and Sustainability Model (PRISM), categorizing themes, patterns, and trends across its domains.\n \n \n \n \n 3,510 articles were identified. 2,244 were screened after duplicates were removed. Of the articles screened, full text review was conducted on 237 articles, leading to the inclusion of 94 for abstraction. Articles were organized by PRISM domains and most frequently addressed organizational perspectives (\n n\n  = 47), implementation and sustainability infrastructure (\n n\n  = 37), patient perspectives (\n n\n  = 34), patient characteristics (\n n\n  = 20), external environment (\n n\n  = 19), and organizational characteristics (\n n\n  = 15); articles could address multiple domains. We used these learnings to propose a futures roadmap for PAT implementation science.\n \n \n \n \n The findings highlight growing research relevant to PAT implementation along with ample need for PAT related implementation science.",
-      "date": "2026-12-23",
-      "authors": [
-        "Stephanie R. Rodriguez",
-        "E. Almklov",
-        "John D. Gault"
-      ],
-      "doi": "10.3389/frhs.2026.2055415"
     },
     {
       "title": "Voices From The Field: A Year of The Psychedelic Practitioner",
@@ -571,6 +586,32 @@
       "doi": "10.1177/28314425261430889"
     },
     {
+      "title": "Corrigendum to \"Metabolic patterns of new psychoactive substances: Methyl-ketamine and 2-oxo-PCE in rats using UHPLC-QTOF analysis\" [Forensic Sci. Int.: Synerg. 11, (2025), 100623].",
+      "url": "https://doi.org/10.1016/j.fsisyn.2026.100766",
+      "source": "Europe PMC",
+      "abstract": "[This corrects the article DOI: 10.1016/j.fsisyn.2025.100623.].",
+      "date": "2026-12-18",
+      "authors": [
+        "Cai YG",
+        "Wang YJ",
+        "Wu YF"
+      ],
+      "doi": "10.1016/j.fsisyn.2026.100766"
+    },
+    {
+      "title": "Recreational nitrous oxide use and co-use of other substances among medical students: prevalence, adverse effects, and sex-related differences.",
+      "url": "https://doi.org/10.1016/j.abrep.2026.100777",
+      "source": "Europe PMC",
+      "abstract": "Recreational use of nitrous oxide (N₂O) is rising among young people in Europe, including medical students, despite risks of serious neurological and psychiatric complications. Medical students may be particularly exposed given social contexts and limited training on its risks. This study assessed the prevalence and patterns of N₂O use, co-use with other substances, health effects, and sex-based differences among medical students. An anonymous, cross-sectional online survey was conducted in 2022 among medical students in France's Limousin region, covering lifetime and past-year N₂O use, frequency, context, co-use with other substances, immediate and delayed effects, and risk awareness. Of the 1808 students invited, 709 participated (39.2%), 46.3% reported lifetime use, mainly during festive events, more often among older, male, senior-level students. N₂O was typically used at parties and nightclubs, and combined with other substances by 90.2% of users, mainly alcohol (87.2%), poppers (50.9%), tobacco (30.8%) and cannabis (20.1%). Immediate effects, often several per user, included euphoria (88.8%), dizziness (51.1%), and paresthesia (30.5%); euphoria and the number of effects were higher with co-use. Delayed effects (8.2%) were mainly paresthesia and headaches. Only 11.4% of respondents had received formal education on N₂O misuse. Male students used N₂O more frequently and heavily, with greater co-use of cannabis and poppers, while, among those with delayed effects, female students reported more of them. Recreational N₂O use is widespread among medical students, with significant health implications and sex-related differences, underscoring the need for targeted prevention and enhanced substance-misuse education in medical curricula.",
+      "date": "2026-12-16",
+      "authors": [
+        "Virevialle AL",
+        "Vinais T",
+        "Herbert M"
+      ],
+      "doi": "10.1016/j.abrep.2026.100777"
+    },
+    {
       "title": "Twenty-four-hour stimulation of canine visual cortex: Effect of stimulation intensity.",
       "url": "https://doi.org/10.1016/j.crneur.2026.100172",
       "source": "Europe PMC",
@@ -675,37 +716,11 @@
       "doi": "10.1016/j.bioactmat.2026.10.008"
     },
     {
-      "title": "Update on Sedation for Upper Gastrointestinal Endoscopy in Japan: Current Evidence on Remimazolam.",
-      "url": "https://doi.org/10.1002/deo2.70402",
-      "source": "Europe PMC",
-      "abstract": "Sedation is an essential component of upper gastrointestinal endoscopy because it reduces patient discomfort and anxiety while improving patient acceptance and procedural quality. In Japan, benzodiazepines such as midazolam and opioid analgesics have long been widely used in routine clinical practice; however, many of these agents historically lacked formal insurance approval for sedation during gastrointestinal endoscopy. Propofol is also a useful sedative because of its rapid onset and recovery, but its use in Japan has been limited because of concerns regarding respiratory and cardiovascular depression and the need for management by anesthesia-trained personnel. Against this background, the approval of remimazolam for sedation during gastrointestinal endoscopy in June 2025 represented a major turning point in Japanese endoscopic sedation practice. Remimazolam is an ultra-short-acting benzodiazepine rapidly metabolized by carboxylesterases and reversible with flumazenil. Japanese phase III trials demonstrated high sedation success rates and rapid recovery during upper gastrointestinal endoscopy, including in elderly patients. Compared with midazolam, remimazolam shortened awakening and ambulation times, whereas compared with propofol, it may cause fewer respiratory and cardiovascular adverse events. This review summarizes the current status of upper gastrointestinal endoscopic sedation in Japan, focusing on the clinical evidence and positioning of the newly approved ultra-short-acting benzodiazepine, remimazolam.",
-      "date": "2026-08-12",
-      "authors": [
-        "Ichijima R",
-        "Toyama M",
-        "Shishido T"
-      ],
-      "doi": "10.1002/deo2.70402"
-    },
-    {
-      "title": "Combination TLR7/8 and RIG-I agonist adjuvant reverses allergic sensitization in mice and prevents aggravated influenza infection.",
-      "url": "https://doi.org/10.1016/j.omta.2026.201890",
-      "source": "Europe PMC",
-      "abstract": "Allergen-specific immunotherapy (AIT) can benefit from adjuvants as most allergens are poorly immunogenic. We previously evaluated an amphiphilic TLR7/8 agonist (IMDQ) and a RIG-I agonist (SDI) for adjuvant activity for influenza and SARS-CoV-2 vaccines. Here, we use these adjuvants for sensitization using the ovalbumin (OVA) asthmatic allergic model followed by in-depth immune profiling. We assess their immune skewing and tolerance-inducing capacities in OVA-sensitized mice with different genetic backgrounds (C57BL/6 <i>vs.</i> BALB/c). We also evaluate their effect in an antigenically unrelated influenza virus challenge. Finally, we investigate the role of IgG subclasses and T cell subpopulations in protection during OVA challenge conferred by the combination of IMDQ and SDI. OVA immunization in combination with IMDQ+SDI prevents allergic sensitization via induction of a balanced type 1/type 2 response and can revert the allergic phenotype in mice previously sensitized with OVA-Alum, by reducing lung eosinophilia and type 2 cytokines. However, this was dependent on genetic background. IMDQ+SDI OVA sensitization also led to reduced morbidity during secondary influenza challenge. Finally, we demonstrated that IgG2c transfer, alone did not protect during OVA challenge and that CD4<sup>+</sup> T cells are required to prevent eosinophil recruitment, while CD8<sup>+</sup> T cells are required to prevent eosinophil activation upon intranasal OVA challenge.",
-      "date": "2026-11-10",
-      "authors": [
-        "García-Bernalt Diego J",
-        "Burgess E",
-        "Chang LA"
-      ],
-      "doi": "10.1016/j.omta.2026.201890"
-    },
-    {
       "title": "CZ",
       "url": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2018-004480-31/CZ",
       "source": "EU Clinical Trials Register",
       "abstract": "",
-      "date": "2026-12-31",
+      "date": "2027-01-01",
       "authors": [],
       "doi": ""
     },
@@ -714,7 +729,7 @@
       "url": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2020-005037-32/CZ",
       "source": "EU Clinical Trials Register",
       "abstract": "",
-      "date": "2026-12-31",
+      "date": "2027-01-01",
       "authors": [],
       "doi": ""
     },
@@ -723,7 +738,7 @@
       "url": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2021-002909-10/NL",
       "source": "EU Clinical Trials Register",
       "abstract": "",
-      "date": "2026-12-31",
+      "date": "2027-01-01",
       "authors": [],
       "doi": ""
     },
@@ -732,7 +747,7 @@
       "url": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2015-000550-37/NL",
       "source": "EU Clinical Trials Register",
       "abstract": "",
-      "date": "2026-12-31",
+      "date": "2027-01-01",
       "authors": [],
       "doi": ""
     },
@@ -741,7 +756,7 @@
       "url": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2021-000041-40/NL",
       "source": "EU Clinical Trials Register",
       "abstract": "",
-      "date": "2026-12-31",
+      "date": "2027-01-01",
       "authors": [],
       "doi": ""
     },
@@ -750,7 +765,7 @@
       "url": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2020-000829-55/DK",
       "source": "EU Clinical Trials Register",
       "abstract": "",
-      "date": "2026-12-31",
+      "date": "2027-01-01",
       "authors": [],
       "doi": ""
     },
@@ -759,7 +774,7 @@
       "url": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2020-002790-94/SE",
       "source": "EU Clinical Trials Register",
       "abstract": "",
-      "date": "2026-12-31",
+      "date": "2027-01-01",
       "authors": [],
       "doi": ""
     },
@@ -768,7 +783,7 @@
       "url": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2021-006200-33/FI",
       "source": "EU Clinical Trials Register",
       "abstract": "",
-      "date": "2026-12-31",
+      "date": "2027-01-01",
       "authors": [],
       "doi": ""
     },
@@ -777,7 +792,7 @@
       "url": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2019-004812-73/NL",
       "source": "EU Clinical Trials Register",
       "abstract": "",
-      "date": "2026-12-31",
+      "date": "2027-01-01",
       "authors": [],
       "doi": ""
     },
@@ -786,7 +801,7 @@
       "url": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2022-002369-14/BE",
       "source": "EU Clinical Trials Register",
       "abstract": "",
-      "date": "2026-12-31",
+      "date": "2027-01-01",
       "authors": [],
       "doi": ""
     },

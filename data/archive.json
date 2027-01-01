@@ -1,6 +1,146 @@
 {
   "items": [
     {
+      "title": "Can we conduct psilocybin-assisted therapy in the psychiatric clinic? A systematic review.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43263059/",
+      "source": "PubMed",
+      "date": "2026-12-22",
+      "authors": [
+        "Geleyn Cisse",
+        "Baeken Chris",
+        "Meerschaert Fleur"
+      ],
+      "doi": "10.1016/j.psychres.2026.117733",
+      "summary_en": "Systematic review of 28 clinical trials (1,009 participants) examining psilocybin-assisted therapy for depression in psychiatric settings. Studies used preparation-dosing-integration framework with varying settings and strict inclusion criteria. Adverse events were predominantly mild-to-moderate (headache, nausea, anxiety, hypertension). Safety concerns included panic attacks during dosing (16 cases) and increased suicidality in 11.1% post-dosing, with serious events in larger trials.",
+      "notable": true,
+      "notable_reason": "Systematic review synthesizing 28 clinical trials across 1,009 participants with safety and feasibility data directly relevant to clinical implementation of psilocybin-assisted therapy.",
+      "study_type": "review",
+      "substances": [
+        "psilocybin"
+      ],
+      "added_at": "2027-01-01T15:13:28.502124+00:00"
+    },
+    {
+      "title": "First, Do No Harm: A Narrative Review of Ketamine Safety in Children and Adolescents.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43262298/",
+      "source": "PubMed",
+      "date": "2026-12-31",
+      "authors": [
+        "Cohen Casey G",
+        "Antoniades Nicolas",
+        "Fox Danielle"
+      ],
+      "doi": "10.1177/10445463261519983",
+      "summary_en": "Narrative review synthesizing evidence on ketamine-related adverse events in pediatric populations. Analysis of studies through 2026 shows psychiatric applications in adolescents with depression typically produce transient dissociation, dizziness, nausea, and hemodynamic changes with subanesthetic IV racemic ketamine (0.5 mg/kg over 40 minutes) or intranasal esketamine. Serious adverse events were uncommon, though psychiatric symptoms and suicidality require close monitoring.",
+      "notable": false,
+      "notable_reason": null,
+      "study_type": "review",
+      "substances": [
+        "ketamine"
+      ],
+      "added_at": "2027-01-01T15:13:28.502124+00:00"
+    },
+    {
+      "title": "Ketamine-Assisted Psychotherapy for a Patient with Advanced Amyotrophic Lateral Sclerosis and Existential Distress: A Case Report.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43262221/",
+      "source": "PubMed",
+      "date": "2026-12-31",
+      "authors": [
+        "Prosserman Alexander",
+        "Russek Sheila",
+        "Hapke Emma"
+      ],
+      "doi": "10.1177/10966218261520905",
+      "summary_en": "Case report of a 38-year-old quadriplegic ALS patient receiving ketamine-assisted psychotherapy for existential distress and depression. Two 75 mg IM ketamine sessions with preparation and integration therapy were conducted safely in hospital with continuous monitoring. Psychological symptoms improved. First documented case of this intervention in advanced ALS, suggesting potential as part of palliative care.",
+      "notable": true,
+      "notable_reason": "First documented case of ketamine-assisted psychotherapy in advanced ALS patients, addressing an underexplored clinical population and demonstrating safety in complex medical circumstances.",
+      "study_type": "case_report",
+      "substances": [
+        "ketamine"
+      ],
+      "added_at": "2027-01-01T15:13:28.502124+00:00"
+    },
+    {
+      "title": "The effects of serotonergic interventions on cognitive flexibility and perseverative thinking: A comparison between SSRIs, classical psychedelics, and acute tryptophan depletion in a multilevel meta-analysis.",
+      "url": "https://doi.org/10.1016/j.neubiorev.2026.107163",
+      "source": "Semantic Scholar",
+      "date": "2026-12-30",
+      "authors": [
+        "Roi Basch",
+        "Maya Cohen",
+        "L. Peled-Avron"
+      ],
+      "doi": "10.1016/j.neubiorev.2026.107163",
+      "summary_en": "The effects of serotonergic interventions on cognitive flexibility and perseverative thinking: A comparison between SSRIs, classical psychedelics, and acute tryptophan depletion in a multilevel meta-analysis.",
+      "notable": true,
+      "notable_reason": "Large preregistered multilevel meta-analysis (65 studies, N=2766) comparing serotonergic mechanisms across psychedelics and conventional treatments on transdiagnostic psychiatric symptoms.",
+      "study_type": "review",
+      "substances": [
+        "psilocybin",
+        "lsd"
+      ],
+      "added_at": "2027-01-01T15:13:28.502124+00:00"
+    },
+    {
+      "title": "Recovered Memory Experiences During Psychedelic Use: Assessing Prevalence, Correlates, and Psychosocial Outcomes.",
+      "url": "https://doi.org/10.1177/28314425261517708",
+      "source": "Semantic Scholar",
+      "date": "2026-12-29",
+      "authors": [
+        "James M. Zech",
+        "J. Cougle"
+      ],
+      "doi": "10.1177/28314425261517708",
+      "summary_en": "Cross-sectional survey of 520 adults examining recovered memory experiences (RMEs) during psychedelic use for emotional/psychological issues. 15% reported RMEs; 7.9% reported childhood abuse-related RMEs. Trait dissociation was the strongest predictor of both general RMEs (aOR=1.47) and abuse-related RMEs (aOR=1.80). Suggestibility predicted abuse-related RMEs. Mental health outcomes following RMEs showed substantial variability.",
+      "notable": false,
+      "notable_reason": null,
+      "study_type": "observational",
+      "substances": [
+        "other"
+      ],
+      "added_at": "2027-01-01T15:13:28.502124+00:00"
+    },
+    {
+      "title": "Patients' experiences of psychotherapy as a fundamental component of real-world psychedelic-assisted therapy: a qualitative interview study in Switzerland",
+      "url": "https://doi.org/10.1016/j.eclinm.2026.104442",
+      "source": "Semantic Scholar",
+      "date": "2027-01-01",
+      "authors": [
+        "E. Gallacher",
+        "Maria Arnold",
+        "U. Herwig"
+      ],
+      "doi": "10.1016/j.eclinm.2026.104442",
+      "summary_en": "Swiss qualitative interview study examining patients' experiences of psychotherapy as an essential component in real-world psychedelic-assisted therapy. The research explores how therapeutic support integrates with psychedelic treatment in clinical practice.",
+      "notable": false,
+      "notable_reason": null,
+      "study_type": "qualitative",
+      "substances": [
+        "other"
+      ],
+      "added_at": "2027-01-01T15:13:28.502124+00:00"
+    },
+    {
+      "title": "Catatonia Temporally Associated With First Recreational Ingestion of Psilocybin-Containing Mushrooms: A Case Report",
+      "url": "https://doi.org/10.7759/cureus.121739",
+      "source": "Semantic Scholar",
+      "date": "2026-12-26",
+      "authors": [
+        "Miguel Pires",
+        "Gustavo Araújo",
+        "Diogo M. Rodrigues"
+      ],
+      "doi": "10.7759/cureus.121739",
+      "summary_en": "Case report documenting catatonia following first recreational use of psilocybin mushrooms. The patient presented with catatonic symptoms temporally associated with psilocybin ingestion. This single case observation contributes to understanding rare psychiatric adverse effects potentially linked to psilocybin exposure.",
+      "notable": false,
+      "notable_reason": null,
+      "study_type": "case_report",
+      "substances": [
+        "psilocybin"
+      ],
+      "added_at": "2027-01-01T15:13:28.502124+00:00"
+    },
+    {
       "title": "Effects of ketamine and esketamine on death, suicidal behaviour and suicidal ideation in psychiatric disorders: a systematic review and meta-analysis.",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43258971/",
       "source": "PubMed",

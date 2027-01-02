@@ -1,6 +1,66 @@
 {
   "items": [
     {
+      "title": "Chronic 5-HT2B receptor agonism and drug-induced valvular heart disease risk in repeated psychedelic microdosing: A translational systematic review",
+      "url": "https://doi.org/10.33448/rsd-v15i12.52486",
+      "source": "Semantic Scholar",
+      "date": "2026-12-29",
+      "authors": [
+        "Dandara Virginia Guia Semedo Sales",
+        "Manuela Queiroz Luna",
+        "Carla Andressa Machinski dos Santos"
+      ],
+      "doi": "10.33448/rsd-v15i12.52486",
+      "summary_en": "Chronic 5-HT2B receptor agonism and drug-induced valvular heart disease risk in repeated psychedelic microdosing: A translational systematic review",
+      "notable": true,
+      "notable_reason": "Systematic review (PRISMA 2020 compliant) synthesizing preclinical, clinical, and population-level evidence across multiple databases including regulatory repositories (FDA/EMA), with large sample sizes in epidemiological analysis (N=286,842 All of Us).",
+      "study_type": "review",
+      "substances": [
+        "psilocybin",
+        "lsd",
+        "other"
+      ],
+      "added_at": "2027-01-02T13:57:14.127729+00:00"
+    },
+    {
+      "title": "Hallucinogen persisting perception disorder following datura stramonium exposure in an adolescent: a case report.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43266189/",
+      "source": "PubMed",
+      "date": "2026-12-18",
+      "authors": [
+        "Gaizauskaite Ginte"
+      ],
+      "doi": "10.3389/fpsyt.2026.2019102",
+      "summary_en": "Case report of a 15-year-old developing hallucinogen persisting perception disorder (HPPD) after single exposure to datura stramonium. HPPD involves recurrent visual disturbances without ongoing substance use. While typically associated with classical hallucinogens like LSD and psilocybin, this case highlights adolescent vulnerability to atypical substances and emphasizes differential diagnosis from psychotic disorders.",
+      "notable": false,
+      "notable_reason": null,
+      "study_type": "case_report",
+      "substances": [
+        "other"
+      ],
+      "added_at": "2027-01-02T13:57:14.127729+00:00"
+    },
+    {
+      "title": "Magic mushroom &lt;i&gt;(Psilocybe azurescens)&lt;/i&gt; impaired memory and cognitive functions in rats: The role of factors involved in apoptosis, ferroptosis, and insulin signaling in the hippocampus.",
+      "url": "https://doi.org/10.1016/j.ibneur.2026.12.004",
+      "source": "Europe PMC",
+      "date": "2026-12-16",
+      "authors": [
+        "Fallahi M",
+        "Moradkhani F",
+        "Nabavifard S"
+      ],
+      "doi": "10.1016/j.ibneur.2026.12.004",
+      "summary_en": "Rat study (Wistar males, 14 days gavage) examined Psilocybe azurescens effects on memory and cognition using behavioral tests and hippocampal protein analysis. High dose (250 mg/kg) impaired short- and long-term cognitive and aversive memory without affecting working memory. Mechanistically, high-dose exposure increased apoptotic markers (cleaved caspase 3, BAX) and ferroptosis indicators (decreased GPX4), suggesting hippocampal cell stress as a potential mechanism underlying cognitive impairment.",
+      "notable": false,
+      "notable_reason": null,
+      "study_type": "preclinical",
+      "substances": [
+        "psilocybin"
+      ],
+      "added_at": "2027-01-02T13:57:14.127729+00:00"
+    },
+    {
       "title": "Can we conduct psilocybin-assisted therapy in the psychiatric clinic? A systematic review.",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43263059/",
       "source": "PubMed",
